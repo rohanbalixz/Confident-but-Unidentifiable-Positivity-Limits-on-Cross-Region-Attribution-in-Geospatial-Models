@@ -1,0 +1,452 @@
+[
+  {
+    "tile_id": "wuhan_00000_00000",
+    "city": "wuhan",
+    "region": "east_asia",
+    "i": 0,
+    "j": 0,
+    "bbox_utm": [
+      191565.9684098576,
+      3409707.9279180504,
+      223511.5155821642,
+      3441657.344884154
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 1.6337340383257413,
+    "intersection_density": 1.7451171875,
+    "grid_entropy": 2.829765194060802,
+    "osm_completeness": 0.3150689957854394
+  },
+  {
+    "tile_id": "wuhan_00000_00064",
+    "city": "wuhan",
+    "region": "east_asia",
+    "i": 0,
+    "j": 64,
+    "bbox_utm": [
+      207538.7419960109,
+      3409707.9279180504,
+      239484.2891683175,
+      3441657.344884154
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 1.4582073839502228,
+    "intersection_density": 1.4169921875,
+    "grid_entropy": 2.8392391107859485,
+    "osm_completeness": 0.28121831664775837
+  },
+  {
+    "tile_id": "wuhan_00000_00128",
+    "city": "wuhan",
+    "region": "east_asia",
+    "i": 0,
+    "j": 128,
+    "bbox_utm": [
+      223511.5155821642,
+      3409707.9279180504,
+      255457.06275447083,
+      3441657.344884154
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 1.466629062522161,
+    "intersection_density": 1.541015625,
+    "grid_entropy": 2.8506598350437864,
+    "osm_completeness": 0.28284245481727804
+  },
+  {
+    "tile_id": "wuhan_00000_00192",
+    "city": "wuhan",
+    "region": "east_asia",
+    "i": 0,
+    "j": 192,
+    "bbox_utm": [
+      239484.2891683175,
+      3409707.9279180504,
+      271429.83634062414,
+      3441657.344884154
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 1.8337058339223888,
+    "intersection_density": 2.4951171875,
+    "grid_entropy": 2.8641098536625775,
+    "osm_completeness": 0.3536339710788566
+  },
+  {
+    "tile_id": "wuhan_00000_00256",
+    "city": "wuhan",
+    "region": "east_asia",
+    "i": 0,
+    "j": 256,
+    "bbox_utm": [
+      255457.06275447083,
+      3409707.9279180504,
+      287402.6099267774,
+      3441657.344884154
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 2.7204801443701663,
+    "intersection_density": 4.853515625,
+    "grid_entropy": 2.873430818554902,
+    "osm_completeness": 0.5246502350035723
+  },
+  {
+    "tile_id": "wuhan_00064_00000",
+    "city": "wuhan",
+    "region": "east_asia",
+    "i": 64,
+    "j": 0,
+    "bbox_utm": [
+      191565.9684098576,
+      3393733.2194349985,
+      223511.5155821642,
+      3425682.636401102
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 1.680965718448278,
+    "intersection_density": 1.701171875,
+    "grid_entropy": 2.845449307208699,
+    "osm_completeness": 0.32417772320151084
+  },
+  {
+    "tile_id": "wuhan_00064_00064",
+    "city": "wuhan",
+    "region": "east_asia",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      207538.7419960109,
+      3393733.2194349985,
+      239484.2891683175,
+      3425682.636401102
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 2.407852116761208,
+    "intersection_density": 3.0146484375,
+    "grid_entropy": 2.854046131472354,
+    "osm_completeness": 0.4643592718465093
+  },
+  {
+    "tile_id": "wuhan_00064_00128",
+    "city": "wuhan",
+    "region": "east_asia",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      223511.5155821642,
+      3393733.2194349985,
+      255457.06275447083,
+      3425682.636401102
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 2.9710931081890095,
+    "intersection_density": 4.0712890625,
+    "grid_entropy": 2.8645202487650883,
+    "osm_completeness": 0.5729814645604558
+  },
+  {
+    "tile_id": "wuhan_00064_00192",
+    "city": "wuhan",
+    "region": "east_asia",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      239484.2891683175,
+      3393733.2194349985,
+      271429.83634062414,
+      3425682.636401102
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 2.9248381947090603,
+    "intersection_density": 4.2353515625,
+    "grid_entropy": 2.8592845767044657,
+    "osm_completeness": 0.5640611086161034
+  },
+  {
+    "tile_id": "wuhan_00064_00256",
+    "city": "wuhan",
+    "region": "east_asia",
+    "i": 64,
+    "j": 256,
+    "bbox_utm": [
+      255457.06275447083,
+      3393733.2194349985,
+      287402.6099267774,
+      3425682.636401102
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 3.2381733053368493,
+    "intersection_density": 5.5810546875,
+    "grid_entropy": 2.858407584231552,
+    "osm_completeness": 0.6244884341990287
+  },
+  {
+    "tile_id": "wuhan_00128_00000",
+    "city": "wuhan",
+    "region": "east_asia",
+    "i": 128,
+    "j": 0,
+    "bbox_utm": [
+      191565.9684098576,
+      3377758.510951947,
+      223511.5155821642,
+      3409707.9279180504
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 2.48998601820186,
+    "intersection_density": 3.509765625,
+    "grid_entropy": 2.8640341815779617,
+    "osm_completeness": 0.480198964991035
+  },
+  {
+    "tile_id": "wuhan_00128_00064",
+    "city": "wuhan",
+    "region": "east_asia",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      207538.7419960109,
+      3377758.510951947,
+      239484.2891683175,
+      3409707.9279180504
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 4.7531566213230025,
+    "intersection_density": 9.6904296875,
+    "grid_entropy": 2.8748184704105526,
+    "osm_completeness": 0.91665610702821
+  },
+  {
+    "tile_id": "wuhan_00128_00128",
+    "city": "wuhan",
+    "region": "east_asia",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      223511.5155821642,
+      3377758.510951947,
+      255457.06275447083,
+      3409707.9279180504
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 5.859486335459846,
+    "intersection_density": 14.6416015625,
+    "grid_entropy": 2.8759898229585383,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "wuhan_00128_00192",
+    "city": "wuhan",
+    "region": "east_asia",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      239484.2891683175,
+      3377758.510951947,
+      271429.83634062414,
+      3409707.9279180504
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 4.2543824552562395,
+    "intersection_density": 9.7744140625,
+    "grid_entropy": 2.871187344647567,
+    "osm_completeness": 0.8204664752155428
+  },
+  {
+    "tile_id": "wuhan_00128_00256",
+    "city": "wuhan",
+    "region": "east_asia",
+    "i": 128,
+    "j": 256,
+    "bbox_utm": [
+      255457.06275447083,
+      3377758.510951947,
+      287402.6099267774,
+      3409707.9279180504
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 2.810573359764151,
+    "intersection_density": 4.0048828125,
+    "grid_entropy": 2.8620993019781076,
+    "osm_completeness": 0.5420248983425047
+  },
+  {
+    "tile_id": "wuhan_00192_00000",
+    "city": "wuhan",
+    "region": "east_asia",
+    "i": 192,
+    "j": 0,
+    "bbox_utm": [
+      191565.9684098576,
+      3361783.802468895,
+      223511.5155821642,
+      3393733.2194349985
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 2.711622462159445,
+    "intersection_density": 4.322265625,
+    "grid_entropy": 2.870655366945619,
+    "osm_completeness": 0.522942012628541
+  },
+  {
+    "tile_id": "wuhan_00192_00064",
+    "city": "wuhan",
+    "region": "east_asia",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      207538.7419960109,
+      3361783.802468895,
+      239484.2891683175,
+      3393733.2194349985
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 5.214857183499838,
+    "intersection_density": 10.96875,
+    "grid_entropy": 2.8752019164561085,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "wuhan_00192_00128",
+    "city": "wuhan",
+    "region": "east_asia",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      223511.5155821642,
+      3361783.802468895,
+      255457.06275447083,
+      3393733.2194349985
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 6.683559810748595,
+    "intersection_density": 18.3916015625,
+    "grid_entropy": 2.858822668545667,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "wuhan_00192_00192",
+    "city": "wuhan",
+    "region": "east_asia",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      239484.2891683175,
+      3361783.802468895,
+      271429.83634062414,
+      3393733.2194349985
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 5.141017978686626,
+    "intersection_density": 13.8330078125,
+    "grid_entropy": 2.84291208592738,
+    "osm_completeness": 0.9914559737762693
+  },
+  {
+    "tile_id": "wuhan_00192_00256",
+    "city": "wuhan",
+    "region": "east_asia",
+    "i": 192,
+    "j": 256,
+    "bbox_utm": [
+      255457.06275447083,
+      3361783.802468895,
+      287402.6099267774,
+      3393733.2194349985
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 2.8218415206694747,
+    "intersection_density": 4.2880859375,
+    "grid_entropy": 2.8518647230973464,
+    "osm_completeness": 0.5441979865303638
+  },
+  {
+    "tile_id": "wuhan_00256_00000",
+    "city": "wuhan",
+    "region": "east_asia",
+    "i": 256,
+    "j": 0,
+    "bbox_utm": [
+      191565.9684098576,
+      3345809.0939858435,
+      223511.5155821642,
+      3377758.510951947
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 1.8150151986207,
+    "intersection_density": 2.28125,
+    "grid_entropy": 2.8746432435146776,
+    "osm_completeness": 0.3500294433179427
+  },
+  {
+    "tile_id": "wuhan_00256_00064",
+    "city": "wuhan",
+    "region": "east_asia",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      207538.7419960109,
+      3345809.0939858435,
+      239484.2891683175,
+      3377758.510951947
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 3.190507056179898,
+    "intersection_density": 4.92578125,
+    "grid_entropy": 2.874734799236691,
+    "osm_completeness": 0.6152958992438716
+  },
+  {
+    "tile_id": "wuhan_00256_00128",
+    "city": "wuhan",
+    "region": "east_asia",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      223511.5155821642,
+      3345809.0939858435,
+      255457.06275447083,
+      3377758.510951947
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 4.167630172871632,
+    "intersection_density": 8.810546875,
+    "grid_entropy": 2.8504485280891707,
+    "osm_completeness": 0.8037361177327397
+  },
+  {
+    "tile_id": "wuhan_00256_00192",
+    "city": "wuhan",
+    "region": "east_asia",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      239484.2891683175,
+      3345809.0939858435,
+      271429.83634062414,
+      3377758.510951947
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 3.4666269740592295,
+    "intersection_density": 7.8740234375,
+    "grid_entropy": 2.815811525700556,
+    "osm_completeness": 0.6685461977635462
+  },
+  {
+    "tile_id": "wuhan_00256_00256",
+    "city": "wuhan",
+    "region": "east_asia",
+    "i": 256,
+    "j": 256,
+    "bbox_utm": [
+      255457.06275447083,
+      3345809.0939858435,
+      287402.6099267774,
+      3377758.510951947
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 2.1278641565254013,
+    "intersection_density": 3.0322265625,
+    "grid_entropy": 2.8257171097037346,
+    "osm_completeness": 0.4103630133404964
+  }
+]

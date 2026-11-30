@@ -1,0 +1,380 @@
+[
+  {
+    "tile_id": "chongqing_00000_00000",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 0,
+    "j": 0,
+    "bbox_utm": [
+      602213.8570215745,
+      3295243.1001622267,
+      634182.3638839722,
+      3327205.224024048
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 2.8379210713153515,
+    "intersection_density": 4.5791015625,
+    "grid_entropy": 2.888594671375257,
+    "osm_completeness": 0.45399213375775516
+  },
+  {
+    "tile_id": "chongqing_00000_00064",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 0,
+    "j": 64,
+    "bbox_utm": [
+      618198.1104527733,
+      3295243.1001622267,
+      650166.6173151709,
+      3327205.224024048
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 3.1192612597893175,
+    "intersection_density": 5.3544921875,
+    "grid_entropy": 2.8842166074613984,
+    "osm_completeness": 0.4989991051524546
+  },
+  {
+    "tile_id": "chongqing_00000_00128",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 0,
+    "j": 128,
+    "bbox_utm": [
+      634182.3638839722,
+      3295243.1001622267,
+      666150.8707463698,
+      3327205.224024048
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 2.5127568571639394,
+    "intersection_density": 4.0107421875,
+    "grid_entropy": 2.879274288204257,
+    "osm_completeness": 0.4019744800969922
+  },
+  {
+    "tile_id": "chongqing_00064_00000",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 64,
+    "j": 0,
+    "bbox_utm": [
+      602213.8570215745,
+      3279262.038231316,
+      634182.3638839722,
+      3311224.1620931374
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 2.906224144238154,
+    "intersection_density": 4.724609375,
+    "grid_entropy": 2.8865186554142483,
+    "osm_completeness": 0.46491881460588114
+  },
+  {
+    "tile_id": "chongqing_00064_00064",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      618198.1104527733,
+      3279262.038231316,
+      650166.6173151709,
+      3311224.1620931374
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 3.981482089163276,
+    "intersection_density": 7.748046875,
+    "grid_entropy": 2.881084553157825,
+    "osm_completeness": 0.6369315790518908
+  },
+  {
+    "tile_id": "chongqing_00064_00128",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      634182.3638839722,
+      3279262.038231316,
+      666150.8707463698,
+      3311224.1620931374
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 4.721166957953883,
+    "intersection_density": 10.4501953125,
+    "grid_entropy": 2.8733603295105237,
+    "osm_completeness": 0.7552615478747824
+  },
+  {
+    "tile_id": "chongqing_00064_00192",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      650166.6173151709,
+      3279262.038231316,
+      682135.1241775686,
+      3311224.1620931374
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 3.866138844346633,
+    "intersection_density": 7.59375,
+    "grid_entropy": 2.8682825425217318,
+    "osm_completeness": 0.6184797178080613
+  },
+  {
+    "tile_id": "chongqing_00128_00000",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 128,
+    "j": 0,
+    "bbox_utm": [
+      602213.8570215745,
+      3263280.9763004053,
+      634182.3638839722,
+      3295243.1001622267
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 3.9328616915556625,
+    "intersection_density": 7.9365234375,
+    "grid_entropy": 2.8695323734242426,
+    "osm_completeness": 0.6291536044361978
+  },
+  {
+    "tile_id": "chongqing_00128_00064",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      618198.1104527733,
+      3263280.9763004053,
+      650166.6173151709,
+      3295243.1001622267
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 6.048480675728745,
+    "intersection_density": 15.5732421875,
+    "grid_entropy": 2.861787669360705,
+    "osm_completeness": 0.9675965535905169
+  },
+  {
+    "tile_id": "chongqing_00128_00128",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      634182.3638839722,
+      3263280.9763004053,
+      666150.8707463698,
+      3295243.1001622267
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 6.963176734661533,
+    "intersection_density": 18.7587890625,
+    "grid_entropy": 2.872855668266004,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "chongqing_00128_00192",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      650166.6173151709,
+      3263280.9763004053,
+      682135.1241775686,
+      3295243.1001622267
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 5.303045961426026,
+    "intersection_density": 11.9033203125,
+    "grid_entropy": 2.8696649153349063,
+    "osm_completeness": 0.8483467619229359
+  },
+  {
+    "tile_id": "chongqing_00192_00000",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 192,
+    "j": 0,
+    "bbox_utm": [
+      602213.8570215745,
+      3247299.9143694947,
+      634182.3638839722,
+      3279262.038231316
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 4.1933377610527,
+    "intersection_density": 8.43359375,
+    "grid_entropy": 2.8592066484881107,
+    "osm_completeness": 0.6708228699344746
+  },
+  {
+    "tile_id": "chongqing_00192_00064",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      618198.1104527733,
+      3247299.9143694947,
+      650166.6173151709,
+      3279262.038231316
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 6.260410006836717,
+    "intersection_density": 16.552734375,
+    "grid_entropy": 2.849823390408334,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "chongqing_00192_00128",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      634182.3638839722,
+      3247299.9143694947,
+      666150.8707463698,
+      3279262.038231316
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 6.251035778583848,
+    "intersection_density": 16.650390625,
+    "grid_entropy": 2.8728441651774697,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "chongqing_00192_00192",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      650166.6173151709,
+      3247299.9143694947,
+      682135.1241775686,
+      3279262.038231316
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 3.579783302887129,
+    "intersection_density": 7.384765625,
+    "grid_entropy": 2.8740394176144872,
+    "osm_completeness": 0.5726704229003977
+  },
+  {
+    "tile_id": "chongqing_00256_00000",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 256,
+    "j": 0,
+    "bbox_utm": [
+      602213.8570215745,
+      3231318.852438584,
+      634182.3638839722,
+      3263280.9763004053
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 3.5361222278840643,
+    "intersection_density": 6.173828125,
+    "grid_entropy": 2.882784326813012,
+    "osm_completeness": 0.5656858084221622
+  },
+  {
+    "tile_id": "chongqing_00256_00064",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      618198.1104527733,
+      3231318.852438584,
+      650166.6173151709,
+      3263280.9763004053
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 4.0886604484222095,
+    "intersection_density": 8.412109375,
+    "grid_entropy": 2.8697591526695354,
+    "osm_completeness": 0.6540772750701617
+  },
+  {
+    "tile_id": "chongqing_00256_00128",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      634182.3638839722,
+      3231318.852438584,
+      666150.8707463698,
+      3263280.9763004053
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 3.3393683906971345,
+    "intersection_density": 6.291015625,
+    "grid_entropy": 2.8770778662194845,
+    "osm_completeness": 0.5342104107191109
+  },
+  {
+    "tile_id": "chongqing_00256_00192",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      650166.6173151709,
+      3231318.852438584,
+      682135.1241775686,
+      3263280.9763004053
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 1.8881258666271694,
+    "intersection_density": 2.3486328125,
+    "grid_entropy": 2.881088897180249,
+    "osm_completeness": 0.3020500815394338
+  },
+  {
+    "tile_id": "chongqing_00320_00000",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 320,
+    "j": 0,
+    "bbox_utm": [
+      602213.8570215745,
+      3215337.7905076738,
+      634182.3638839722,
+      3247299.9143694947
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 2.9146590199697853,
+    "intersection_density": 4.4609375,
+    "grid_entropy": 2.88821247311029,
+    "osm_completeness": 0.46626817110141255
+  },
+  {
+    "tile_id": "chongqing_00320_00064",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 320,
+    "j": 64,
+    "bbox_utm": [
+      618198.1104527733,
+      3215337.7905076738,
+      650166.6173151709,
+      3247299.9143694947
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 2.6669443811187774,
+    "intersection_density": 3.935546875,
+    "grid_entropy": 2.8846267228460105,
+    "osm_completeness": 0.42664039618134536
+  }
+]

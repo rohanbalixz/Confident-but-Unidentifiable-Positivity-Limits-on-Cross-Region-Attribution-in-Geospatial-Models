@@ -1,0 +1,218 @@
+[
+  {
+    "tile_id": "kinshasa_00064_00064",
+    "city": "kinshasa",
+    "region": "ssa",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      496596.7842819641,
+      9523647.348333173,
+      528596.6987264105,
+      9555645.750773022
+    ],
+    "utm_crs": "EPSG:32733",
+    "road_density": 0.0,
+    "intersection_density": 0.0,
+    "grid_entropy": 0.0,
+    "osm_completeness": 0.0
+  },
+  {
+    "tile_id": "kinshasa_00064_00128",
+    "city": "kinshasa",
+    "region": "ssa",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      512596.74150418735,
+      9523647.348333173,
+      544596.6559486337,
+      9555645.750773022
+    ],
+    "utm_crs": "EPSG:32733",
+    "road_density": 0.08581344504247504,
+    "intersection_density": 0.3544921875,
+    "grid_entropy": 2.758502662815904,
+    "osm_completeness": 0.01431589287020037
+  },
+  {
+    "tile_id": "kinshasa_00064_00192",
+    "city": "kinshasa",
+    "region": "ssa",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      528596.6987264105,
+      9523647.348333173,
+      560596.6131708568,
+      9555645.750773022
+    ],
+    "utm_crs": "EPSG:32733",
+    "road_density": 0.17142948975560873,
+    "intersection_density": 0.5712890625,
+    "grid_entropy": 2.8594646435284305,
+    "osm_completeness": 0.028598854281163853
+  },
+  {
+    "tile_id": "kinshasa_00128_00064",
+    "city": "kinshasa",
+    "region": "ssa",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      496596.7842819641,
+      9507648.147113249,
+      528596.6987264105,
+      9539646.549553096
+    ],
+    "utm_crs": "EPSG:32733",
+    "road_density": 1.2255082867656597,
+    "intersection_density": 6.77734375,
+    "grid_entropy": 2.877059570086124,
+    "osm_completeness": 0.20444634679561124
+  },
+  {
+    "tile_id": "kinshasa_00128_00128",
+    "city": "kinshasa",
+    "region": "ssa",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      512596.74150418735,
+      9507648.147113249,
+      544596.6559486337,
+      9539646.549553096
+    ],
+    "utm_crs": "EPSG:32733",
+    "road_density": 4.95622358110503,
+    "intersection_density": 28.64453125,
+    "grid_entropy": 2.8669350662704467,
+    "osm_completeness": 0.8268257473259696
+  },
+  {
+    "tile_id": "kinshasa_00128_00192",
+    "city": "kinshasa",
+    "region": "ssa",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      528596.6987264105,
+      9507648.147113249,
+      560596.6131708568,
+      9539646.549553096
+    ],
+    "utm_crs": "EPSG:32733",
+    "road_density": 5.696740714185848,
+    "intersection_density": 33.4892578125,
+    "grid_entropy": 2.874586770506997,
+    "osm_completeness": 0.9503630781077096
+  },
+  {
+    "tile_id": "kinshasa_00128_00256",
+    "city": "kinshasa",
+    "region": "ssa",
+    "i": 128,
+    "j": 256,
+    "bbox_utm": [
+      544596.6559486337,
+      9507648.147113249,
+      576596.5703930801,
+      9539646.549553096
+    ],
+    "utm_crs": "EPSG:32733",
+    "road_density": 2.343164114305594,
+    "intersection_density": 12.6572265625,
+    "grid_entropy": 2.8434912003386237,
+    "osm_completeness": 0.3909001255117228
+  },
+  {
+    "tile_id": "kinshasa_00192_00064",
+    "city": "kinshasa",
+    "region": "ssa",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      496596.7842819641,
+      9491648.945893323,
+      528596.6987264105,
+      9523647.348333173
+    ],
+    "utm_crs": "EPSG:32733",
+    "road_density": 1.9485587965187707,
+    "intersection_density": 9.7587890625,
+    "grid_entropy": 2.8860348812454153,
+    "osm_completeness": 0.32506979493064203
+  },
+  {
+    "tile_id": "kinshasa_00192_00128",
+    "city": "kinshasa",
+    "region": "ssa",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      512596.74150418735,
+      9491648.945893323,
+      544596.6559486337,
+      9523647.348333173
+    ],
+    "utm_crs": "EPSG:32733",
+    "road_density": 6.027337959227655,
+    "intersection_density": 33.330078125,
+    "grid_entropy": 2.8757463964234065,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "kinshasa_00192_00192",
+    "city": "kinshasa",
+    "region": "ssa",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      528596.6987264105,
+      9491648.945893323,
+      560596.6131708568,
+      9523647.348333173
+    ],
+    "utm_crs": "EPSG:32733",
+    "road_density": 6.599969130678575,
+    "intersection_density": 36.8857421875,
+    "grid_entropy": 2.8781346766304825,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "kinshasa_00192_00256",
+    "city": "kinshasa",
+    "region": "ssa",
+    "i": 192,
+    "j": 256,
+    "bbox_utm": [
+      544596.6559486337,
+      9491648.945893323,
+      576596.5703930801,
+      9523647.348333173
+    ],
+    "utm_crs": "EPSG:32733",
+    "road_density": 2.5823520335589283,
+    "intersection_density": 13.505859375,
+    "grid_entropy": 2.8525496655144496,
+    "osm_completeness": 0.4308028310397668
+  },
+  {
+    "tile_id": "kinshasa_00256_00128",
+    "city": "kinshasa",
+    "region": "ssa",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      512596.74150418735,
+      9475649.7446734,
+      544596.6559486337,
+      9507648.147113249
+    ],
+    "utm_crs": "EPSG:32733",
+    "road_density": 1.449058577505947,
+    "intersection_density": 5.27734375,
+    "grid_entropy": 2.8889511959595056,
+    "osm_completeness": 0.24174029312017656
+  }
+]

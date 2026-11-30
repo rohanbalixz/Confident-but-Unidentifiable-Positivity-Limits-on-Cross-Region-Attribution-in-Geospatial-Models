@@ -1,0 +1,452 @@
+[
+  {
+    "tile_id": "kolkata_00000_00000",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 0,
+    "j": 0,
+    "bbox_utm": [
+      588728.7023318402,
+      2520507.973134735,
+      620669.6764922456,
+      2552480.98707372
+    ],
+    "utm_crs": "EPSG:32645",
+    "builtup_frac": 0.0286379586905241,
+    "fragmentation": 0.0009765625,
+    "compactness": 0.0,
+    "contiguity": 0.5
+  },
+  {
+    "tile_id": "kolkata_00000_00064",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 0,
+    "j": 64,
+    "bbox_utm": [
+      604699.189412043,
+      2520507.973134735,
+      636640.1635724484,
+      2552480.98707372
+    ],
+    "utm_crs": "EPSG:32645",
+    "builtup_frac": 0.03120567463338375,
+    "fragmentation": 0.006591796875,
+    "compactness": 1.0,
+    "contiguity": 0.4666666666666667
+  },
+  {
+    "tile_id": "kolkata_00000_00128",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 0,
+    "j": 128,
+    "bbox_utm": [
+      620669.6764922456,
+      2520507.973134735,
+      652610.6506526512,
+      2552480.98707372
+    ],
+    "utm_crs": "EPSG:32645",
+    "builtup_frac": 0.06276121735572815,
+    "fragmentation": 0.157470703125,
+    "compactness": 0.8143403006213416,
+    "contiguity": 0.33476394849785407
+  },
+  {
+    "tile_id": "kolkata_00000_00192",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 0,
+    "j": 192,
+    "bbox_utm": [
+      636640.1635724484,
+      2520507.973134735,
+      668581.1377328539,
+      2552480.98707372
+    ],
+    "utm_crs": "EPSG:32645",
+    "builtup_frac": 0.05897936224937439,
+    "fragmentation": 0.1533203125,
+    "compactness": 0.8097082814778657,
+    "contiguity": 0.3436123348017621
+  },
+  {
+    "tile_id": "kolkata_00000_00256",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 0,
+    "j": 256,
+    "bbox_utm": [
+      652610.6506526512,
+      2520507.973134735,
+      684551.6248130567,
+      2552480.98707372
+    ],
+    "utm_crs": "EPSG:32645",
+    "builtup_frac": 0.018982842564582825,
+    "fragmentation": 0.005126953125,
+    "compactness": 1.0,
+    "contiguity": 0.6956521739130435
+  },
+  {
+    "tile_id": "kolkata_00064_00000",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 64,
+    "j": 0,
+    "bbox_utm": [
+      588728.7023318402,
+      2504521.4661652427,
+      620669.6764922456,
+      2536494.4801042276
+    ],
+    "utm_crs": "EPSG:32645",
+    "builtup_frac": 0.030128810554742813,
+    "fragmentation": 0.0009765625,
+    "compactness": 0.0,
+    "contiguity": 0.5
+  },
+  {
+    "tile_id": "kolkata_00064_00064",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      604699.189412043,
+      2504521.4661652427,
+      636640.1635724484,
+      2536494.4801042276
+    ],
+    "utm_crs": "EPSG:32645",
+    "builtup_frac": 0.043293118476867676,
+    "fragmentation": 0.038818359375,
+    "compactness": 0.9052710700824737,
+    "contiguity": 0.3065326633165829
+  },
+  {
+    "tile_id": "kolkata_00064_00128",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      620669.6764922456,
+      2504521.4661652427,
+      652610.6506526512,
+      2536494.4801042276
+    ],
+    "utm_crs": "EPSG:32645",
+    "builtup_frac": 0.1150343120098114,
+    "fragmentation": 0.315185546875,
+    "compactness": 0.7879160609930238,
+    "contiguity": 0.5435424354243542
+  },
+  {
+    "tile_id": "kolkata_00064_00192",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      636640.1635724484,
+      2504521.4661652427,
+      668581.1377328539,
+      2536494.4801042276
+    ],
+    "utm_crs": "EPSG:32645",
+    "builtup_frac": 0.10298613458871841,
+    "fragmentation": 0.287109375,
+    "compactness": 0.7292865320459196,
+    "contiguity": 0.5952566096423018
+  },
+  {
+    "tile_id": "kolkata_00064_00256",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 64,
+    "j": 256,
+    "bbox_utm": [
+      652610.6506526512,
+      2504521.4661652427,
+      684551.6248130567,
+      2536494.4801042276
+    ],
+    "utm_crs": "EPSG:32645",
+    "builtup_frac": 0.02222791127860546,
+    "fragmentation": 0.01318359375,
+    "compactness": 0.7811919350435308,
+    "contiguity": 0.7435897435897436
+  },
+  {
+    "tile_id": "kolkata_00128_00000",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 128,
+    "j": 0,
+    "bbox_utm": [
+      588728.7023318402,
+      2488534.9591957503,
+      620669.6764922456,
+      2520507.973134735
+    ],
+    "utm_crs": "EPSG:32645",
+    "builtup_frac": 0.029369667172431946,
+    "fragmentation": 0.00146484375,
+    "compactness": 0.0,
+    "contiguity": 0.5
+  },
+  {
+    "tile_id": "kolkata_00128_00064",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      604699.189412043,
+      2488534.9591957503,
+      636640.1635724484,
+      2520507.973134735
+    ],
+    "utm_crs": "EPSG:32645",
+    "builtup_frac": 0.08795635402202606,
+    "fragmentation": 0.179931640625,
+    "compactness": 0.8515398517363714,
+    "contiguity": 0.3773851590106007
+  },
+  {
+    "tile_id": "kolkata_00128_00128",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      620669.6764922456,
+      2488534.9591957503,
+      652610.6506526512,
+      2520507.973134735
+    ],
+    "utm_crs": "EPSG:32645",
+    "builtup_frac": 0.19736534357070923,
+    "fragmentation": 0.4638671875,
+    "compactness": 0.8440083637097847,
+    "contiguity": 0.6899353647276085
+  },
+  {
+    "tile_id": "kolkata_00128_00192",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      636640.1635724484,
+      2488534.9591957503,
+      668581.1377328539,
+      2520507.973134735
+    ],
+    "utm_crs": "EPSG:32645",
+    "builtup_frac": 0.14479127526283264,
+    "fragmentation": 0.315673828125,
+    "compactness": 0.7280906759520955,
+    "contiguity": 0.8201668302257115
+  },
+  {
+    "tile_id": "kolkata_00128_00256",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 128,
+    "j": 256,
+    "bbox_utm": [
+      652610.6506526512,
+      2488534.9591957503,
+      684551.6248130567,
+      2520507.973134735
+    ],
+    "utm_crs": "EPSG:32645",
+    "builtup_frac": 0.023685511201620102,
+    "fragmentation": 0.01171875,
+    "compactness": 0.5623838700870617,
+    "contiguity": 0.8285714285714286
+  },
+  {
+    "tile_id": "kolkata_00192_00000",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 192,
+    "j": 0,
+    "bbox_utm": [
+      588728.7023318402,
+      2472548.452226258,
+      620669.6764922456,
+      2504521.4661652427
+    ],
+    "utm_crs": "EPSG:32645",
+    "builtup_frac": 0.034603431820869446,
+    "fragmentation": 0.0078125,
+    "compactness": 1.0,
+    "contiguity": 0.28125
+  },
+  {
+    "tile_id": "kolkata_00192_00064",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      604699.189412043,
+      2472548.452226258,
+      636640.1635724484,
+      2504521.4661652427
+    ],
+    "utm_crs": "EPSG:32645",
+    "builtup_frac": 0.08953721821308136,
+    "fragmentation": 0.175537109375,
+    "compactness": 0.8500340003376622,
+    "contiguity": 0.4713656387665198
+  },
+  {
+    "tile_id": "kolkata_00192_00128",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      620669.6764922456,
+      2472548.452226258,
+      652610.6506526512,
+      2504521.4661652427
+    ],
+    "utm_crs": "EPSG:32645",
+    "builtup_frac": 0.17332905530929565,
+    "fragmentation": 0.364990234375,
+    "compactness": 0.8384412165365898,
+    "contiguity": 0.7278987116836961
+  },
+  {
+    "tile_id": "kolkata_00192_00192",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      636640.1635724484,
+      2472548.452226258,
+      668581.1377328539,
+      2504521.4661652427
+    ],
+    "utm_crs": "EPSG:32645",
+    "builtup_frac": 0.11454291641712189,
+    "fragmentation": 0.2177734375,
+    "compactness": 0.7668091732292049,
+    "contiguity": 0.8580645161290322
+  },
+  {
+    "tile_id": "kolkata_00192_00256",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 192,
+    "j": 256,
+    "bbox_utm": [
+      652610.6506526512,
+      2472548.452226258,
+      684551.6248130567,
+      2504521.4661652427
+    ],
+    "utm_crs": "EPSG:32645",
+    "builtup_frac": 0.01643519103527069,
+    "fragmentation": 0.004150390625,
+    "compactness": 1.0,
+    "contiguity": 0.4117647058823529
+  },
+  {
+    "tile_id": "kolkata_00256_00000",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 256,
+    "j": 0,
+    "bbox_utm": [
+      588728.7023318402,
+      2456561.945256766,
+      620669.6764922456,
+      2488534.9591957503
+    ],
+    "utm_crs": "EPSG:32645",
+    "builtup_frac": 0.03217174857854843,
+    "fragmentation": 0.0087890625,
+    "compactness": 1.0,
+    "contiguity": 0.25
+  },
+  {
+    "tile_id": "kolkata_00256_00064",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      604699.189412043,
+      2456561.945256766,
+      636640.1635724484,
+      2488534.9591957503
+    ],
+    "utm_crs": "EPSG:32645",
+    "builtup_frac": 0.039889633655548096,
+    "fragmentation": 0.035400390625,
+    "compactness": 0.8782454146958225,
+    "contiguity": 0.8567335243553008
+  },
+  {
+    "tile_id": "kolkata_00256_00128",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      620669.6764922456,
+      2456561.945256766,
+      652610.6506526512,
+      2488534.9591957503
+    ],
+    "utm_crs": "EPSG:32645",
+    "builtup_frac": 0.06389978528022766,
+    "fragmentation": 0.099609375,
+    "compactness": 0.8271451741731333,
+    "contiguity": 0.8561967833491012
+  },
+  {
+    "tile_id": "kolkata_00256_00192",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      636640.1635724484,
+      2456561.945256766,
+      668581.1377328539,
+      2488534.9591957503
+    ],
+    "utm_crs": "EPSG:32645",
+    "builtup_frac": 0.04729501157999039,
+    "fragmentation": 0.070556640625,
+    "compactness": 0.7346677780174479,
+    "contiguity": 0.8358620689655173
+  },
+  {
+    "tile_id": "kolkata_00256_00256",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 256,
+    "j": 256,
+    "bbox_utm": [
+      652610.6506526512,
+      2456561.945256766,
+      684551.6248130567,
+      2488534.9591957503
+    ],
+    "utm_crs": "EPSG:32645",
+    "builtup_frac": 0.01446059811860323,
+    "fragmentation": 0.001953125,
+    "compactness": 1.0,
+    "contiguity": 0.875
+  }
+]

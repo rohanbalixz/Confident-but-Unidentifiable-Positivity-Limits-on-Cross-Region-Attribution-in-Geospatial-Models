@@ -1,0 +1,308 @@
+[
+  {
+    "tile_id": "santiago_00064_00064",
+    "city": "santiago",
+    "region": "andes",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      317307.7089792289,
+      6305727.382162142,
+      349286.684090206,
+      6337688.628570888
+    ],
+    "utm_crs": "EPSG:32719",
+    "road_density": 3.0918222343609796,
+    "intersection_density": 16.5107421875,
+    "grid_entropy": 2.8721089809882243,
+    "osm_completeness": 0.34899717817154235
+  },
+  {
+    "tile_id": "santiago_00064_00128",
+    "city": "santiago",
+    "region": "andes",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      333297.19653471746,
+      6305727.382162142,
+      365276.1716456945,
+      6337688.628570888
+    ],
+    "utm_crs": "EPSG:32719",
+    "road_density": 2.975452748291462,
+    "intersection_density": 17.2548828125,
+    "grid_entropy": 2.8769476029081753,
+    "osm_completeness": 0.33586168098409547
+  },
+  {
+    "tile_id": "santiago_00128_00000",
+    "city": "santiago",
+    "region": "andes",
+    "i": 128,
+    "j": 0,
+    "bbox_utm": [
+      301318.2214237404,
+      6289746.758957768,
+      333297.19653471746,
+      6321708.005366515
+    ],
+    "utm_crs": "EPSG:32719",
+    "road_density": 1.2948464969839275,
+    "intersection_density": 4.2578125,
+    "grid_entropy": 2.8753961504099137,
+    "osm_completeness": 0.14615904128980295
+  },
+  {
+    "tile_id": "santiago_00128_00064",
+    "city": "santiago",
+    "region": "andes",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      317307.7089792289,
+      6289746.758957768,
+      349286.684090206,
+      6321708.005366515
+    ],
+    "utm_crs": "EPSG:32719",
+    "road_density": 7.073818598948351,
+    "intersection_density": 48.095703125,
+    "grid_entropy": 2.8267885758580276,
+    "osm_completeness": 0.798474990733285
+  },
+  {
+    "tile_id": "santiago_00128_00128",
+    "city": "santiago",
+    "region": "andes",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      333297.19653471746,
+      6289746.758957768,
+      365276.1716456945,
+      6321708.005366515
+    ],
+    "utm_crs": "EPSG:32719",
+    "road_density": 9.652703133583227,
+    "intersection_density": 68.0205078125,
+    "grid_entropy": 2.831811466841645,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "santiago_00128_00192",
+    "city": "santiago",
+    "region": "andes",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      349286.684090206,
+      6289746.758957768,
+      381265.65920118307,
+      6321708.005366515
+    ],
+    "utm_crs": "EPSG:32719",
+    "road_density": 3.4391056864225873,
+    "intersection_density": 23.2587890625,
+    "grid_entropy": 2.8476218626458287,
+    "osm_completeness": 0.38819766759431895
+  },
+  {
+    "tile_id": "santiago_00192_00000",
+    "city": "santiago",
+    "region": "andes",
+    "i": 192,
+    "j": 0,
+    "bbox_utm": [
+      301318.2214237404,
+      6273766.135753394,
+      333297.19653471746,
+      6305727.382162142
+    ],
+    "utm_crs": "EPSG:32719",
+    "road_density": 1.909869344833817,
+    "intersection_density": 7.744140625,
+    "grid_entropy": 2.8816345029531605,
+    "osm_completeness": 0.21558128556543463
+  },
+  {
+    "tile_id": "santiago_00192_00064",
+    "city": "santiago",
+    "region": "andes",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      317307.7089792289,
+      6273766.135753394,
+      349286.684090206,
+      6305727.382162142
+    ],
+    "utm_crs": "EPSG:32719",
+    "road_density": 8.330133122950052,
+    "intersection_density": 59.509765625,
+    "grid_entropy": 2.8011795019435284,
+    "osm_completeness": 0.940284639069402
+  },
+  {
+    "tile_id": "santiago_00192_00128",
+    "city": "santiago",
+    "region": "andes",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      333297.19653471746,
+      6273766.135753394,
+      365276.1716456945,
+      6305727.382162142
+    ],
+    "utm_crs": "EPSG:32719",
+    "road_density": 11.98146177310055,
+    "intersection_density": 91.9501953125,
+    "grid_entropy": 2.7825997689789714,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "santiago_00192_00192",
+    "city": "santiago",
+    "region": "andes",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      349286.684090206,
+      6273766.135753394,
+      381265.65920118307,
+      6305727.382162142
+    ],
+    "utm_crs": "EPSG:32719",
+    "road_density": 5.126154354571277,
+    "intersection_density": 39.3154296875,
+    "grid_entropy": 2.7697358605219913,
+    "osm_completeness": 0.5786275112245883
+  },
+  {
+    "tile_id": "santiago_00256_00000",
+    "city": "santiago",
+    "region": "andes",
+    "i": 256,
+    "j": 0,
+    "bbox_utm": [
+      301318.2214237404,
+      6257785.512549021,
+      333297.19653471746,
+      6289746.758957768
+    ],
+    "utm_crs": "EPSG:32719",
+    "road_density": 2.092751254334674,
+    "intersection_density": 8.99609375,
+    "grid_entropy": 2.8751697415424515,
+    "osm_completeness": 0.23622453912804248
+  },
+  {
+    "tile_id": "santiago_00256_00064",
+    "city": "santiago",
+    "region": "andes",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      317307.7089792289,
+      6257785.512549021,
+      349286.684090206,
+      6289746.758957768
+    ],
+    "utm_crs": "EPSG:32719",
+    "road_density": 4.902758348040174,
+    "intersection_density": 30.501953125,
+    "grid_entropy": 2.8191319101280436,
+    "osm_completeness": 0.5534111274921452
+  },
+  {
+    "tile_id": "santiago_00256_00128",
+    "city": "santiago",
+    "region": "andes",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      333297.19653471746,
+      6257785.512549021,
+      365276.1716456945,
+      6289746.758957768
+    ],
+    "utm_crs": "EPSG:32719",
+    "road_density": 5.74625835361455,
+    "intersection_density": 42.5654296875,
+    "grid_entropy": 2.77153253522903,
+    "osm_completeness": 0.6486233031669152
+  },
+  {
+    "tile_id": "santiago_00256_00192",
+    "city": "santiago",
+    "region": "andes",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      349286.684090206,
+      6257785.512549021,
+      381265.65920118307,
+      6289746.758957768
+    ],
+    "utm_crs": "EPSG:32719",
+    "road_density": 2.6308133237383813,
+    "intersection_density": 20.19140625,
+    "grid_entropy": 2.6417393446709716,
+    "osm_completeness": 0.2969596427883101
+  },
+  {
+    "tile_id": "santiago_00320_00000",
+    "city": "santiago",
+    "region": "andes",
+    "i": 320,
+    "j": 0,
+    "bbox_utm": [
+      301318.2214237404,
+      6241804.8893446475,
+      333297.19653471746,
+      6273766.135753394
+    ],
+    "utm_crs": "EPSG:32719",
+    "road_density": 1.2224438963473803,
+    "intersection_density": 3.953125,
+    "grid_entropy": 2.8722307368017868,
+    "osm_completeness": 0.13798641641065668
+  },
+  {
+    "tile_id": "santiago_00320_00064",
+    "city": "santiago",
+    "region": "andes",
+    "i": 320,
+    "j": 64,
+    "bbox_utm": [
+      317307.7089792289,
+      6241804.8893446475,
+      349286.684090206,
+      6273766.135753394
+    ],
+    "utm_crs": "EPSG:32719",
+    "road_density": 2.2161844882765753,
+    "intersection_density": 8.4716796875,
+    "grid_entropy": 2.8691380514377496,
+    "osm_completeness": 0.2501573745477395
+  },
+  {
+    "tile_id": "santiago_00320_00128",
+    "city": "santiago",
+    "region": "andes",
+    "i": 320,
+    "j": 128,
+    "bbox_utm": [
+      333297.19653471746,
+      6241804.8893446475,
+      365276.1716456945,
+      6273766.135753394
+    ],
+    "utm_crs": "EPSG:32719",
+    "road_density": 1.6072741580535301,
+    "intersection_density": 6.1162109375,
+    "grid_entropy": 2.8486942918870715,
+    "osm_completeness": 0.1814250960080368
+  }
+]

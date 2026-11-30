@@ -1,0 +1,290 @@
+[
+  {
+    "tile_id": "lima_00000_00064",
+    "city": "lima",
+    "region": "andes",
+    "i": 0,
+    "j": 64,
+    "bbox_utm": [
+      241594.78962009682,
+      8690776.957212018,
+      273545.06208538346,
+      8722762.49798234
+    ],
+    "utm_crs": "EPSG:32718",
+    "road_density": 1.1394929264721156,
+    "intersection_density": 8.0634765625,
+    "grid_entropy": 2.8487788338356794,
+    "osm_completeness": 0.11452982945722391
+  },
+  {
+    "tile_id": "lima_00000_00128",
+    "city": "lima",
+    "region": "andes",
+    "i": 0,
+    "j": 128,
+    "bbox_utm": [
+      257569.92585274013,
+      8690776.957212018,
+      289520.1983180267,
+      8722762.49798234
+    ],
+    "utm_crs": "EPSG:32718",
+    "road_density": 1.6116224010243971,
+    "intersection_density": 10.5458984375,
+    "grid_entropy": 2.857794955818054,
+    "osm_completeness": 0.1619833124460231
+  },
+  {
+    "tile_id": "lima_00064_00064",
+    "city": "lima",
+    "region": "andes",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      241594.78962009682,
+      8674784.186826857,
+      273545.06208538346,
+      8706769.727597179
+    ],
+    "utm_crs": "EPSG:32718",
+    "road_density": 2.6878304507252526,
+    "intersection_density": 20.919921875,
+    "grid_entropy": 2.8650119252172535,
+    "osm_completeness": 0.2701524125161206
+  },
+  {
+    "tile_id": "lima_00064_00128",
+    "city": "lima",
+    "region": "andes",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      257569.92585274013,
+      8674784.186826857,
+      289520.1983180267,
+      8706769.727597179
+    ],
+    "utm_crs": "EPSG:32718",
+    "road_density": 6.692801863744626,
+    "intersection_density": 49.310546875,
+    "grid_entropy": 2.874911821614321,
+    "osm_completeness": 0.6726899643149474
+  },
+  {
+    "tile_id": "lima_00064_00192",
+    "city": "lima",
+    "region": "andes",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      273545.06208538346,
+      8674784.186826857,
+      305495.33455067006,
+      8706769.727597179
+    ],
+    "utm_crs": "EPSG:32718",
+    "road_density": 4.414908299250682,
+    "intersection_density": 29.9599609375,
+    "grid_entropy": 2.8702157476901857,
+    "osm_completeness": 0.4437400907331007
+  },
+  {
+    "tile_id": "lima_00128_00064",
+    "city": "lima",
+    "region": "andes",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      241594.78962009682,
+      8658791.416441696,
+      273545.06208538346,
+      8690776.957212018
+    ],
+    "utm_crs": "EPSG:32718",
+    "road_density": 2.9214657799574386,
+    "intersection_density": 23.34765625,
+    "grid_entropy": 2.876970813001185,
+    "osm_completeness": 0.293634975496997
+  },
+  {
+    "tile_id": "lima_00128_00128",
+    "city": "lima",
+    "region": "andes",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      257569.92585274013,
+      8658791.416441696,
+      289520.1983180267,
+      8690776.957212018
+    ],
+    "utm_crs": "EPSG:32718",
+    "road_density": 10.62260396044941,
+    "intersection_density": 78.162109375,
+    "grid_entropy": 2.876682942459637,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "lima_00128_00192",
+    "city": "lima",
+    "region": "andes",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      273545.06208538346,
+      8658791.416441696,
+      305495.33455067006,
+      8690776.957212018
+    ],
+    "utm_crs": "EPSG:32718",
+    "road_density": 9.94333404123189,
+    "intersection_density": 69.2958984375,
+    "grid_entropy": 2.877068673538482,
+    "osm_completeness": 0.9993992288344099
+  },
+  {
+    "tile_id": "lima_00128_00256",
+    "city": "lima",
+    "region": "andes",
+    "i": 128,
+    "j": 256,
+    "bbox_utm": [
+      289520.1983180267,
+      8658791.416441696,
+      321470.4707833134,
+      8690776.957212018
+    ],
+    "utm_crs": "EPSG:32718",
+    "road_density": 2.758974364491374,
+    "intersection_density": 16.7802734375,
+    "grid_entropy": 2.8770327392716593,
+    "osm_completeness": 0.27730304954181934
+  },
+  {
+    "tile_id": "lima_00192_00064",
+    "city": "lima",
+    "region": "andes",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      241594.78962009682,
+      8642798.646056537,
+      273545.06208538346,
+      8674784.186826857
+    ],
+    "utm_crs": "EPSG:32718",
+    "road_density": 1.3443184599566234,
+    "intersection_density": 10.4912109375,
+    "grid_entropy": 2.8117706697787974,
+    "osm_completeness": 0.13511673515315817
+  },
+  {
+    "tile_id": "lima_00192_00128",
+    "city": "lima",
+    "region": "andes",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      257569.92585274013,
+      8642798.646056537,
+      289520.1983180267,
+      8674784.186826857
+    ],
+    "utm_crs": "EPSG:32718",
+    "road_density": 7.75767579290191,
+    "intersection_density": 56.5732421875,
+    "grid_entropy": 2.873561265943406,
+    "osm_completeness": 0.779719877942772
+  },
+  {
+    "tile_id": "lima_00192_00192",
+    "city": "lima",
+    "region": "andes",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      273545.06208538346,
+      8642798.646056537,
+      305495.33455067006,
+      8674784.186826857
+    ],
+    "utm_crs": "EPSG:32718",
+    "road_density": 9.955288559925622,
+    "intersection_density": 68.642578125,
+    "grid_entropy": 2.8788519736328215,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "lima_00192_00256",
+    "city": "lima",
+    "region": "andes",
+    "i": 192,
+    "j": 256,
+    "bbox_utm": [
+      289520.1983180267,
+      8642798.646056537,
+      321470.4707833134,
+      8674784.186826857
+    ],
+    "utm_crs": "EPSG:32718",
+    "road_density": 3.807017118359295,
+    "intersection_density": 23.609375,
+    "grid_entropy": 2.8818662507208277,
+    "osm_completeness": 0.3826412706714523
+  },
+  {
+    "tile_id": "lima_00256_00128",
+    "city": "lima",
+    "region": "andes",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      257569.92585274013,
+      8626805.875671376,
+      289520.1983180267,
+      8658791.416441696
+    ],
+    "utm_crs": "EPSG:32718",
+    "road_density": 2.257027627888649,
+    "intersection_density": 17.17578125,
+    "grid_entropy": 2.831459708201602,
+    "osm_completeness": 0.22685264936452
+  },
+  {
+    "tile_id": "lima_00256_00192",
+    "city": "lima",
+    "region": "andes",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      273545.06208538346,
+      8626805.875671376,
+      305495.33455067006,
+      8658791.416441696
+    ],
+    "utm_crs": "EPSG:32718",
+    "road_density": 4.329307040903305,
+    "intersection_density": 29.142578125,
+    "grid_entropy": 2.852193024198024,
+    "osm_completeness": 0.4351363536741952
+  },
+  {
+    "tile_id": "lima_00256_00256",
+    "city": "lima",
+    "region": "andes",
+    "i": 256,
+    "j": 256,
+    "bbox_utm": [
+      289520.1983180267,
+      8626805.875671376,
+      321470.4707833134,
+      8658791.416441696
+    ],
+    "utm_crs": "EPSG:32718",
+    "road_density": 2.5634984654916626,
+    "intersection_density": 14.232421875,
+    "grid_entropy": 2.869402213119748,
+    "osm_completeness": 0.2576558706473023
+  }
+]

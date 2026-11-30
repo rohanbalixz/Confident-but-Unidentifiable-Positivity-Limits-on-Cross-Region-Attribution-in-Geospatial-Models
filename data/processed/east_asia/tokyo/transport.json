@@ -1,0 +1,362 @@
+[
+  {
+    "tile_id": "tokyo_00000_00000",
+    "city": "tokyo",
+    "region": "east_asia",
+    "i": 0,
+    "j": 0,
+    "bbox_utm": [
+      335207.91567713127,
+      3973337.468435106,
+      367195.2152094487,
+      4005326.545404858
+    ],
+    "utm_crs": "EPSG:32654",
+    "road_density": 9.226014044612002,
+    "intersection_density": 56.66015625,
+    "grid_entropy": 2.8812997657678334,
+    "osm_completeness": 0.5102251748436993
+  },
+  {
+    "tile_id": "tokyo_00000_00064",
+    "city": "tokyo",
+    "region": "east_asia",
+    "i": 0,
+    "j": 64,
+    "bbox_utm": [
+      351201.56544329,
+      3973337.468435106,
+      383188.8649756074,
+      4005326.545404858
+    ],
+    "utm_crs": "EPSG:32654",
+    "road_density": 13.164911388488402,
+    "intersection_density": 91.3017578125,
+    "grid_entropy": 2.885322976249156,
+    "osm_completeness": 0.728057553621011
+  },
+  {
+    "tile_id": "tokyo_00000_00128",
+    "city": "tokyo",
+    "region": "east_asia",
+    "i": 0,
+    "j": 128,
+    "bbox_utm": [
+      367195.2152094487,
+      3973337.468435106,
+      399182.5147417661,
+      4005326.545404858
+    ],
+    "utm_crs": "EPSG:32654",
+    "road_density": 12.633898936906169,
+    "intersection_density": 84.470703125,
+    "grid_entropy": 2.885329914038466,
+    "osm_completeness": 0.6986910341638948
+  },
+  {
+    "tile_id": "tokyo_00000_00192",
+    "city": "tokyo",
+    "region": "east_asia",
+    "i": 0,
+    "j": 192,
+    "bbox_utm": [
+      383188.8649756074,
+      3973337.468435106,
+      415176.1645079248,
+      4005326.545404858
+    ],
+    "utm_crs": "EPSG:32654",
+    "road_density": 9.81028603086729,
+    "intersection_density": 55.4970703125,
+    "grid_entropy": 2.8842321643521536,
+    "osm_completeness": 0.5425371001130389
+  },
+  {
+    "tile_id": "tokyo_00064_00000",
+    "city": "tokyo",
+    "region": "east_asia",
+    "i": 64,
+    "j": 0,
+    "bbox_utm": [
+      335207.91567713127,
+      3957342.92995023,
+      367195.2152094487,
+      3989332.006919982
+    ],
+    "utm_crs": "EPSG:32654",
+    "road_density": 9.388686743607531,
+    "intersection_density": 65.244140625,
+    "grid_entropy": 2.880591730047214,
+    "osm_completeness": 0.5192214440761055
+  },
+  {
+    "tile_id": "tokyo_00064_00064",
+    "city": "tokyo",
+    "region": "east_asia",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      351201.56544329,
+      3957342.92995023,
+      383188.8649756074,
+      3989332.006919982
+    ],
+    "utm_crs": "EPSG:32654",
+    "road_density": 15.892008602589653,
+    "intersection_density": 125.6591796875,
+    "grid_entropy": 2.8724427603985228,
+    "osm_completeness": 0.8788738916573892
+  },
+  {
+    "tile_id": "tokyo_00064_00128",
+    "city": "tokyo",
+    "region": "east_asia",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      367195.2152094487,
+      3957342.92995023,
+      399182.5147417661,
+      3989332.006919982
+    ],
+    "utm_crs": "EPSG:32654",
+    "road_density": 17.461313209551857,
+    "intersection_density": 138.7587890625,
+    "grid_entropy": 2.8656439442022146,
+    "osm_completeness": 0.9656609606558286
+  },
+  {
+    "tile_id": "tokyo_00064_00192",
+    "city": "tokyo",
+    "region": "east_asia",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      383188.8649756074,
+      3957342.92995023,
+      415176.1645079248,
+      3989332.006919982
+    ],
+    "utm_crs": "EPSG:32654",
+    "road_density": 14.662466272427364,
+    "intersection_density": 108.8662109375,
+    "grid_entropy": 2.8757026800505976,
+    "osm_completeness": 0.8108766560850943
+  },
+  {
+    "tile_id": "tokyo_00128_00000",
+    "city": "tokyo",
+    "region": "east_asia",
+    "i": 128,
+    "j": 0,
+    "bbox_utm": [
+      335207.91567713127,
+      3941348.391465354,
+      367195.2152094487,
+      3973337.468435106
+    ],
+    "utm_crs": "EPSG:32654",
+    "road_density": 11.335828783321798,
+    "intersection_density": 83.55078125,
+    "grid_entropy": 2.880461692960118,
+    "osm_completeness": 0.626904012393777
+  },
+  {
+    "tile_id": "tokyo_00128_00064",
+    "city": "tokyo",
+    "region": "east_asia",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      351201.56544329,
+      3941348.391465354,
+      383188.8649756074,
+      3973337.468435106
+    ],
+    "utm_crs": "EPSG:32654",
+    "road_density": 17.995485564371897,
+    "intersection_density": 145.8271484375,
+    "grid_entropy": 2.8718842661611155,
+    "osm_completeness": 0.9952022318718522
+  },
+  {
+    "tile_id": "tokyo_00128_00128",
+    "city": "tokyo",
+    "region": "east_asia",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      367195.2152094487,
+      3941348.391465354,
+      399182.5147417661,
+      3973337.468435106
+    ],
+    "utm_crs": "EPSG:32654",
+    "road_density": 19.98296587592682,
+    "intersection_density": 161.52734375,
+    "grid_entropy": 2.8543002910812008,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "tokyo_00128_00192",
+    "city": "tokyo",
+    "region": "east_asia",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      383188.8649756074,
+      3941348.391465354,
+      415176.1645079248,
+      3973337.468435106
+    ],
+    "utm_crs": "EPSG:32654",
+    "road_density": 17.00738573328767,
+    "intersection_density": 132.2734375,
+    "grid_entropy": 2.8735867479212898,
+    "osm_completeness": 0.9405574625662596
+  },
+  {
+    "tile_id": "tokyo_00192_00000",
+    "city": "tokyo",
+    "region": "east_asia",
+    "i": 192,
+    "j": 0,
+    "bbox_utm": [
+      335207.91567713127,
+      3925353.8529804777,
+      367195.2152094487,
+      3957342.92995023
+    ],
+    "utm_crs": "EPSG:32654",
+    "road_density": 12.182022230614095,
+    "intersection_density": 89.83203125,
+    "grid_entropy": 2.8801970452587105,
+    "osm_completeness": 0.6737009495660596
+  },
+  {
+    "tile_id": "tokyo_00192_00064",
+    "city": "tokyo",
+    "region": "east_asia",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      351201.56544329,
+      3925353.8529804777,
+      383188.8649756074,
+      3957342.92995023
+    ],
+    "utm_crs": "EPSG:32654",
+    "road_density": 18.863029509976734,
+    "intersection_density": 149.1796875,
+    "grid_entropy": 2.8709259334728268,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "tokyo_00192_00128",
+    "city": "tokyo",
+    "region": "east_asia",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      367195.2152094487,
+      3925353.8529804777,
+      399182.5147417661,
+      3957342.92995023
+    ],
+    "utm_crs": "EPSG:32654",
+    "road_density": 16.02772559494274,
+    "intersection_density": 124.4580078125,
+    "grid_entropy": 2.859835830380159,
+    "osm_completeness": 0.8863794326003985
+  },
+  {
+    "tile_id": "tokyo_00192_00192",
+    "city": "tokyo",
+    "region": "east_asia",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      383188.8649756074,
+      3925353.8529804777,
+      415176.1645079248,
+      3957342.92995023
+    ],
+    "utm_crs": "EPSG:32654",
+    "road_density": 9.22767347985739,
+    "intersection_density": 67.5107421875,
+    "grid_entropy": 2.8724939184492864,
+    "osm_completeness": 0.5103169463968452
+  },
+  {
+    "tile_id": "tokyo_00256_00000",
+    "city": "tokyo",
+    "region": "east_asia",
+    "i": 256,
+    "j": 0,
+    "bbox_utm": [
+      335207.91567713127,
+      3909359.3144956017,
+      367195.2152094487,
+      3941348.391465354
+    ],
+    "utm_crs": "EPSG:32654",
+    "road_density": 12.906190952805334,
+    "intersection_density": 97.3232421875,
+    "grid_entropy": 2.880659960253596,
+    "osm_completeness": 0.7137495676485506
+  },
+  {
+    "tile_id": "tokyo_00256_00064",
+    "city": "tokyo",
+    "region": "east_asia",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      351201.56544329,
+      3909359.3144956017,
+      383188.8649756074,
+      3941348.391465354
+    ],
+    "utm_crs": "EPSG:32654",
+    "road_density": 16.693895260532763,
+    "intersection_density": 131.0,
+    "grid_entropy": 2.882003925990964,
+    "osm_completeness": 0.9232205356442139
+  },
+  {
+    "tile_id": "tokyo_00256_00128",
+    "city": "tokyo",
+    "region": "east_asia",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      367195.2152094487,
+      3909359.3144956017,
+      399182.5147417661,
+      3941348.391465354
+    ],
+    "utm_crs": "EPSG:32654",
+    "road_density": 9.303271794381303,
+    "intersection_density": 69.365234375,
+    "grid_entropy": 2.8822373364393443,
+    "osm_completeness": 0.5144977511365019
+  },
+  {
+    "tile_id": "tokyo_00256_00192",
+    "city": "tokyo",
+    "region": "east_asia",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      383188.8649756074,
+      3909359.3144956017,
+      415176.1645079248,
+      3941348.391465354
+    ],
+    "utm_crs": "EPSG:32654",
+    "road_density": 3.7907218414586734,
+    "intersection_density": 22.2177734375,
+    "grid_entropy": 2.8670418018679915,
+    "osm_completeness": 0.20963784631041288
+  }
+]

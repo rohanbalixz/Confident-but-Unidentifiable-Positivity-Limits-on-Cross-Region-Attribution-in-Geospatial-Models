@@ -1,0 +1,344 @@
+[
+  {
+    "tile_id": "mumbai_00000_00064",
+    "city": "mumbai",
+    "region": "south_asia",
+    "i": 0,
+    "j": 64,
+    "bbox_utm": [
+      241562.36262227982,
+      2133251.8932288447,
+      273512.1657981522,
+      2165237.185265134
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 0.9772728409366539,
+    "intersection_density": 4.494140625,
+    "grid_entropy": 2.8580858826692253,
+    "osm_completeness": 0.18589053328098745
+  },
+  {
+    "tile_id": "mumbai_00000_00128",
+    "city": "mumbai",
+    "region": "south_asia",
+    "i": 0,
+    "j": 128,
+    "bbox_utm": [
+      257537.264210216,
+      2133251.8932288447,
+      289487.0673860884,
+      2165237.185265134
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 2.1274641846358917,
+    "intersection_density": 9.513671875,
+    "grid_entropy": 2.876284227026992,
+    "osm_completeness": 0.4046725082824659
+  },
+  {
+    "tile_id": "mumbai_00000_00192",
+    "city": "mumbai",
+    "region": "south_asia",
+    "i": 0,
+    "j": 192,
+    "bbox_utm": [
+      273512.1657981522,
+      2133251.8932288447,
+      305461.9689740246,
+      2165237.185265134
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 2.4897397749361114,
+    "intersection_density": 9.6630859375,
+    "grid_entropy": 2.8718956321050166,
+    "osm_completeness": 0.47358223323813725
+  },
+  {
+    "tile_id": "mumbai_00000_00256",
+    "city": "mumbai",
+    "region": "south_asia",
+    "i": 0,
+    "j": 256,
+    "bbox_utm": [
+      289487.0673860884,
+      2133251.8932288447,
+      321436.8705619608,
+      2165237.185265134
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 2.3185811969430112,
+    "intersection_density": 7.0087890625,
+    "grid_entropy": 2.8688285688339046,
+    "osm_completeness": 0.44102555305017815
+  },
+  {
+    "tile_id": "mumbai_00064_00064",
+    "city": "mumbai",
+    "region": "south_asia",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      241562.36262227982,
+      2117259.2472107,
+      273512.1657981522,
+      2149244.5392469894
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 1.1724253628586865,
+    "intersection_density": 7.8017578125,
+    "grid_entropy": 2.8339215533635684,
+    "osm_completeness": 0.22301118664576022
+  },
+  {
+    "tile_id": "mumbai_00064_00128",
+    "city": "mumbai",
+    "region": "south_asia",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      257537.264210216,
+      2117259.2472107,
+      289487.0673860884,
+      2149244.5392469894
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 3.8603106151476294,
+    "intersection_density": 27.4697265625,
+    "grid_entropy": 2.8556958533899786,
+    "osm_completeness": 0.7342833739166231
+  },
+  {
+    "tile_id": "mumbai_00064_00192",
+    "city": "mumbai",
+    "region": "south_asia",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      273512.1657981522,
+      2117259.2472107,
+      305461.9689740246,
+      2149244.5392469894
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 5.247423611626463,
+    "intersection_density": 34.1318359375,
+    "grid_entropy": 2.8635401090118706,
+    "osm_completeness": 0.9981310568106907
+  },
+  {
+    "tile_id": "mumbai_00064_00256",
+    "city": "mumbai",
+    "region": "south_asia",
+    "i": 64,
+    "j": 256,
+    "bbox_utm": [
+      289487.0673860884,
+      2117259.2472107,
+      321436.8705619608,
+      2149244.5392469894
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 4.3470239503268,
+    "intersection_density": 22.2890625,
+    "grid_entropy": 2.8692471481752007,
+    "osm_completeness": 0.8268628436834377
+  },
+  {
+    "tile_id": "mumbai_00128_00064",
+    "city": "mumbai",
+    "region": "south_asia",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      241562.36262227982,
+      2101266.6011925554,
+      273512.1657981522,
+      2133251.8932288447
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 1.502542300724207,
+    "intersection_density": 13.4765625,
+    "grid_entropy": 2.8005527260381347,
+    "osm_completeness": 0.2858039002610216
+  },
+  {
+    "tile_id": "mumbai_00128_00128",
+    "city": "mumbai",
+    "region": "south_asia",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      257537.264210216,
+      2101266.6011925554,
+      289487.0673860884,
+      2133251.8932288447
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 5.296551111234113,
+    "intersection_density": 43.08203125,
+    "grid_entropy": 2.839603300786721,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "mumbai_00128_00192",
+    "city": "mumbai",
+    "region": "south_asia",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      273512.1657981522,
+      2101266.6011925554,
+      305461.9689740246,
+      2133251.8932288447
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 7.284006735998081,
+    "intersection_density": 51.3212890625,
+    "grid_entropy": 2.860062718826635,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "mumbai_00128_00256",
+    "city": "mumbai",
+    "region": "south_asia",
+    "i": 128,
+    "j": 256,
+    "bbox_utm": [
+      289487.0673860884,
+      2101266.6011925554,
+      321436.8705619608,
+      2133251.8932288447
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 4.976299247828966,
+    "intersection_density": 28.703125,
+    "grid_entropy": 2.86658302553931,
+    "osm_completeness": 0.9465595299446822
+  },
+  {
+    "tile_id": "mumbai_00192_00064",
+    "city": "mumbai",
+    "region": "south_asia",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      241562.36262227982,
+      2085273.9551744107,
+      273512.1657981522,
+      2117259.2472107
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 1.357238037887568,
+    "intersection_density": 12.001953125,
+    "grid_entropy": 2.832324431603359,
+    "osm_completeness": 0.2581650610594578
+  },
+  {
+    "tile_id": "mumbai_00192_00128",
+    "city": "mumbai",
+    "region": "south_asia",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      257537.264210216,
+      2085273.9551744107,
+      289487.0673860884,
+      2117259.2472107
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 3.6161992103774097,
+    "intersection_density": 27.2880859375,
+    "grid_entropy": 2.8502697254537672,
+    "osm_completeness": 0.6878500777971738
+  },
+  {
+    "tile_id": "mumbai_00192_00192",
+    "city": "mumbai",
+    "region": "south_asia",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      273512.1657981522,
+      2085273.9551744107,
+      305461.9689740246,
+      2117259.2472107
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 4.800834829570111,
+    "intersection_density": 28.83203125,
+    "grid_entropy": 2.864868966888853,
+    "osm_completeness": 0.913183820607753
+  },
+  {
+    "tile_id": "mumbai_00192_00256",
+    "city": "mumbai",
+    "region": "south_asia",
+    "i": 192,
+    "j": 256,
+    "bbox_utm": [
+      289487.0673860884,
+      2085273.9551744107,
+      321436.8705619608,
+      2117259.2472107
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 3.38256926847433,
+    "intersection_density": 15.826171875,
+    "grid_entropy": 2.8662235877372892,
+    "osm_completeness": 0.6434104979054978
+  },
+  {
+    "tile_id": "mumbai_00256_00128",
+    "city": "mumbai",
+    "region": "south_asia",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      257537.264210216,
+      2069281.309156266,
+      289487.0673860884,
+      2101266.6011925554
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 1.3515371950979558,
+    "intersection_density": 6.5107421875,
+    "grid_entropy": 2.860740007828969,
+    "osm_completeness": 0.2570806835326083
+  },
+  {
+    "tile_id": "mumbai_00256_00192",
+    "city": "mumbai",
+    "region": "south_asia",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      273512.1657981522,
+      2069281.309156266,
+      305461.9689740246,
+      2101266.6011925554
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 2.1384686314249657,
+    "intersection_density": 7.2001953125,
+    "grid_entropy": 2.870971649046569,
+    "osm_completeness": 0.40676570313695776
+  },
+  {
+    "tile_id": "mumbai_00256_00256",
+    "city": "mumbai",
+    "region": "south_asia",
+    "i": 256,
+    "j": 256,
+    "bbox_utm": [
+      289487.0673860884,
+      2069281.309156266,
+      321436.8705619608,
+      2101266.6011925554
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 2.201795021536326,
+    "intersection_density": 6.86328125,
+    "grid_entropy": 2.873476246091882,
+    "osm_completeness": 0.41881124040705936
+  }
+]

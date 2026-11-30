@@ -1,0 +1,452 @@
+[
+  {
+    "tile_id": "johannesburg_00000_00000",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 0,
+    "j": 0,
+    "bbox_utm": [
+      554712.9168348679,
+      7124640.0202353215,
+      586653.1172040475,
+      7156626.155186964
+    ],
+    "utm_crs": "EPSG:32735",
+    "road_density": 1.2915387694705078,
+    "intersection_density": 3.5869140625,
+    "grid_entropy": 2.8520163604143454,
+    "osm_completeness": 0.14770509775161755
+  },
+  {
+    "tile_id": "johannesburg_00000_00064",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 0,
+    "j": 64,
+    "bbox_utm": [
+      570683.0170194576,
+      7124640.0202353215,
+      602623.2173886372,
+      7156626.155186964
+    ],
+    "utm_crs": "EPSG:32735",
+    "road_density": 2.0543946339646864,
+    "intersection_density": 6.603515625,
+    "grid_entropy": 2.873296555653152,
+    "osm_completeness": 0.2349480847211081
+  },
+  {
+    "tile_id": "johannesburg_00000_00128",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 0,
+    "j": 128,
+    "bbox_utm": [
+      586653.1172040475,
+      7124640.0202353215,
+      618593.317573227,
+      7156626.155186964
+    ],
+    "utm_crs": "EPSG:32735",
+    "road_density": 5.2520647147916755,
+    "intersection_density": 25.876953125,
+    "grid_entropy": 2.8651808585345115,
+    "osm_completeness": 0.6006453313160416
+  },
+  {
+    "tile_id": "johannesburg_00000_00192",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 0,
+    "j": 192,
+    "bbox_utm": [
+      602623.2173886372,
+      7124640.0202353215,
+      634563.4177578167,
+      7156626.155186964
+    ],
+    "utm_crs": "EPSG:32735",
+    "road_density": 7.406759204535608,
+    "intersection_density": 38.576171875,
+    "grid_entropy": 2.8686793661235592,
+    "osm_completeness": 0.8470640744119039
+  },
+  {
+    "tile_id": "johannesburg_00000_00256",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 0,
+    "j": 256,
+    "bbox_utm": [
+      618593.317573227,
+      7124640.0202353215,
+      650533.5179424066,
+      7156626.155186964
+    ],
+    "utm_crs": "EPSG:32735",
+    "road_density": 5.574920037770403,
+    "intersection_density": 26.6376953125,
+    "grid_entropy": 2.8802721464130006,
+    "osm_completeness": 0.6375682469632068
+  },
+  {
+    "tile_id": "johannesburg_00064_00000",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 64,
+    "j": 0,
+    "bbox_utm": [
+      554712.9168348679,
+      7108646.9527595,
+      586653.1172040475,
+      7140633.087711142
+    ],
+    "utm_crs": "EPSG:32735",
+    "road_density": 1.9468678340324124,
+    "intersection_density": 6.09765625,
+    "grid_entropy": 2.88280687211198,
+    "osm_completeness": 0.22265092657894378
+  },
+  {
+    "tile_id": "johannesburg_00064_00064",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      570683.0170194576,
+      7108646.9527595,
+      602623.2173886372,
+      7140633.087711142
+    ],
+    "utm_crs": "EPSG:32735",
+    "road_density": 4.883129356558798,
+    "intersection_density": 23.3173828125,
+    "grid_entropy": 2.888349747516962,
+    "osm_completeness": 0.5584525342897813
+  },
+  {
+    "tile_id": "johannesburg_00064_00128",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      586653.1172040475,
+      7108646.9527595,
+      618593.317573227,
+      7140633.087711142
+    ],
+    "utm_crs": "EPSG:32735",
+    "road_density": 7.889164417976981,
+    "intersection_density": 41.5625,
+    "grid_entropy": 2.8868134077009078,
+    "osm_completeness": 0.9022336991196933
+  },
+  {
+    "tile_id": "johannesburg_00064_00192",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      602623.2173886372,
+      7108646.9527595,
+      634563.4177578167,
+      7140633.087711142
+    ],
+    "utm_crs": "EPSG:32735",
+    "road_density": 7.368432604092716,
+    "intersection_density": 37.3310546875,
+    "grid_entropy": 2.8839978001235247,
+    "osm_completeness": 0.8426809041976444
+  },
+  {
+    "tile_id": "johannesburg_00064_00256",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 64,
+    "j": 256,
+    "bbox_utm": [
+      618593.317573227,
+      7108646.9527595,
+      650533.5179424066,
+      7140633.087711142
+    ],
+    "utm_crs": "EPSG:32735",
+    "road_density": 4.275839244521261,
+    "intersection_density": 18.134765625,
+    "grid_entropy": 2.8873521383353786,
+    "osm_completeness": 0.48900061578572473
+  },
+  {
+    "tile_id": "johannesburg_00128_00000",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 128,
+    "j": 0,
+    "bbox_utm": [
+      554712.9168348679,
+      7092653.885283678,
+      586653.1172040475,
+      7124640.0202353215
+    ],
+    "utm_crs": "EPSG:32735",
+    "road_density": 4.6133916773503705,
+    "intersection_density": 19.4453125,
+    "grid_entropy": 2.875692657852904,
+    "osm_completeness": 0.5276043466731531
+  },
+  {
+    "tile_id": "johannesburg_00128_00064",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      570683.0170194576,
+      7092653.885283678,
+      602623.2173886372,
+      7124640.0202353215
+    ],
+    "utm_crs": "EPSG:32735",
+    "road_density": 8.802415051367314,
+    "intersection_density": 44.0810546875,
+    "grid_entropy": 2.88356873054142,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "johannesburg_00128_00128",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      586653.1172040475,
+      7092653.885283678,
+      618593.317573227,
+      7124640.0202353215
+    ],
+    "utm_crs": "EPSG:32735",
+    "road_density": 10.629466509034698,
+    "intersection_density": 54.248046875,
+    "grid_entropy": 2.8845328727754946,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "johannesburg_00128_00192",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      602623.2173886372,
+      7092653.885283678,
+      634563.4177578167,
+      7124640.0202353215
+    ],
+    "utm_crs": "EPSG:32735",
+    "road_density": 9.22706310033025,
+    "intersection_density": 44.2919921875,
+    "grid_entropy": 2.8786071572040974,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "johannesburg_00128_00256",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 128,
+    "j": 256,
+    "bbox_utm": [
+      618593.317573227,
+      7092653.885283678,
+      650533.5179424066,
+      7124640.0202353215
+    ],
+    "utm_crs": "EPSG:32735",
+    "road_density": 6.328740564234114,
+    "intersection_density": 28.5517578125,
+    "grid_entropy": 2.8854545107326013,
+    "osm_completeness": 0.7237779196268819
+  },
+  {
+    "tile_id": "johannesburg_00192_00000",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 192,
+    "j": 0,
+    "bbox_utm": [
+      554712.9168348679,
+      7076660.817807857,
+      586653.1172040475,
+      7108646.9527595
+    ],
+    "utm_crs": "EPSG:32735",
+    "road_density": 4.76356424340081,
+    "intersection_density": 20.6416015625,
+    "grid_entropy": 2.8643836606507023,
+    "osm_completeness": 0.5447786306144591
+  },
+  {
+    "tile_id": "johannesburg_00192_00064",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      570683.0170194576,
+      7076660.817807857,
+      602623.2173886372,
+      7108646.9527595
+    ],
+    "utm_crs": "EPSG:32735",
+    "road_density": 7.353780623873425,
+    "intersection_density": 34.572265625,
+    "grid_entropy": 2.866906260017023,
+    "osm_completeness": 0.8410052501470638
+  },
+  {
+    "tile_id": "johannesburg_00192_00128",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      586653.1172040475,
+      7076660.817807857,
+      618593.317573227,
+      7108646.9527595
+    ],
+    "utm_crs": "EPSG:32735",
+    "road_density": 8.656468732092144,
+    "intersection_density": 41.0859375,
+    "grid_entropy": 2.8719303813021595,
+    "osm_completeness": 0.9899854270589806
+  },
+  {
+    "tile_id": "johannesburg_00192_00192",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      602623.2173886372,
+      7076660.817807857,
+      634563.4177578167,
+      7108646.9527595
+    ],
+    "utm_crs": "EPSG:32735",
+    "road_density": 7.965705169108881,
+    "intersection_density": 37.3515625,
+    "grid_entropy": 2.8741742766991876,
+    "osm_completeness": 0.9109871793830495
+  },
+  {
+    "tile_id": "johannesburg_00192_00256",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 192,
+    "j": 256,
+    "bbox_utm": [
+      618593.317573227,
+      7076660.817807857,
+      650533.5179424066,
+      7108646.9527595
+    ],
+    "utm_crs": "EPSG:32735",
+    "road_density": 6.228797766356673,
+    "intersection_density": 28.6923828125,
+    "grid_entropy": 2.8843645864421252,
+    "osm_completeness": 0.7123480956997925
+  },
+  {
+    "tile_id": "johannesburg_00256_00000",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 256,
+    "j": 0,
+    "bbox_utm": [
+      554712.9168348679,
+      7060667.750332035,
+      586653.1172040475,
+      7092653.885283678
+    ],
+    "utm_crs": "EPSG:32735",
+    "road_density": 3.005965670321443,
+    "intersection_density": 11.9873046875,
+    "grid_entropy": 2.8579459811438706,
+    "osm_completeness": 0.3437732290102763
+  },
+  {
+    "tile_id": "johannesburg_00256_00064",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      570683.0170194576,
+      7060667.750332035,
+      602623.2173886372,
+      7092653.885283678
+    ],
+    "utm_crs": "EPSG:32735",
+    "road_density": 4.6001746722657195,
+    "intersection_density": 18.9990234375,
+    "grid_entropy": 2.8619948506951474,
+    "osm_completeness": 0.5260928016276936
+  },
+  {
+    "tile_id": "johannesburg_00256_00128",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      586653.1172040475,
+      7060667.750332035,
+      618593.317573227,
+      7092653.885283678
+    ],
+    "utm_crs": "EPSG:32735",
+    "road_density": 4.617944274993184,
+    "intersection_density": 18.86328125,
+    "grid_entropy": 2.867999895180762,
+    "osm_completeness": 0.5281249983916697
+  },
+  {
+    "tile_id": "johannesburg_00256_00192",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      602623.2173886372,
+      7060667.750332035,
+      634563.4177578167,
+      7092653.885283678
+    ],
+    "utm_crs": "EPSG:32735",
+    "road_density": 3.8292222646443235,
+    "intersection_density": 15.9248046875,
+    "grid_entropy": 2.8860555592199444,
+    "osm_completeness": 0.4379238643713633
+  },
+  {
+    "tile_id": "johannesburg_00256_00256",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 256,
+    "j": 256,
+    "bbox_utm": [
+      618593.317573227,
+      7060667.750332035,
+      650533.5179424066,
+      7092653.885283678
+    ],
+    "utm_crs": "EPSG:32735",
+    "road_density": 3.437269081437068,
+    "intersection_density": 14.5322265625,
+    "grid_entropy": 2.8888882303516468,
+    "osm_completeness": 0.3930986646884921
+  }
+]

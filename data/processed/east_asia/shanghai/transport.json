@@ -1,0 +1,452 @@
+[
+  {
+    "tile_id": "shanghai_00000_00000",
+    "city": "shanghai",
+    "region": "east_asia",
+    "i": 0,
+    "j": 0,
+    "bbox_utm": [
+      310897.6010316487,
+      3478418.505623099,
+      342891.8527299772,
+      3510367.9770733644
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 2.9572315436627106,
+    "intersection_density": 4.5439453125,
+    "grid_entropy": 2.702396329766311,
+    "osm_completeness": 0.3868944138232146
+  },
+  {
+    "tile_id": "shanghai_00000_00064",
+    "city": "shanghai",
+    "region": "east_asia",
+    "i": 0,
+    "j": 64,
+    "bbox_utm": [
+      326894.72688081296,
+      3478418.505623099,
+      358888.97857914143,
+      3510367.9770733644
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 2.202109937181825,
+    "intersection_density": 3.4345703125,
+    "grid_entropy": 2.843801354126383,
+    "osm_completeness": 0.2881019023167203
+  },
+  {
+    "tile_id": "shanghai_00000_00128",
+    "city": "shanghai",
+    "region": "east_asia",
+    "i": 0,
+    "j": 128,
+    "bbox_utm": [
+      342891.8527299772,
+      3478418.505623099,
+      374886.1044283057,
+      3510367.9770733644
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 2.147209639303085,
+    "intersection_density": 3.6396484375,
+    "grid_entropy": 2.6340665908826706,
+    "osm_completeness": 0.2809192998546191
+  },
+  {
+    "tile_id": "shanghai_00000_00192",
+    "city": "shanghai",
+    "region": "east_asia",
+    "i": 0,
+    "j": 192,
+    "bbox_utm": [
+      358888.97857914143,
+      3478418.505623099,
+      390883.23027746996,
+      3510367.9770733644
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 2.718555808142991,
+    "intersection_density": 5.537109375,
+    "grid_entropy": 2.2810429963171384,
+    "osm_completeness": 0.3556684826019633
+  },
+  {
+    "tile_id": "shanghai_00000_00256",
+    "city": "shanghai",
+    "region": "east_asia",
+    "i": 0,
+    "j": 256,
+    "bbox_utm": [
+      374886.1044283057,
+      3478418.505623099,
+      406880.35612663423,
+      3510367.9770733644
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 1.8500605964307353,
+    "intersection_density": 3.765625,
+    "grid_entropy": 2.2142230811902883,
+    "osm_completeness": 0.242043309570194
+  },
+  {
+    "tile_id": "shanghai_00064_00000",
+    "city": "shanghai",
+    "region": "east_asia",
+    "i": 64,
+    "j": 0,
+    "bbox_utm": [
+      310897.6010316487,
+      3462443.7698979657,
+      342891.8527299772,
+      3494393.2413482317
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 4.965104962059293,
+    "intersection_density": 8.99609375,
+    "grid_entropy": 2.7258242827953034,
+    "osm_completeness": 0.6495843648033812
+  },
+  {
+    "tile_id": "shanghai_00064_00064",
+    "city": "shanghai",
+    "region": "east_asia",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      326894.72688081296,
+      3462443.7698979657,
+      358888.97857914143,
+      3494393.2413482317
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 4.391135367597968,
+    "intersection_density": 8.9755859375,
+    "grid_entropy": 2.716995372827173,
+    "osm_completeness": 0.5744919594496832
+  },
+  {
+    "tile_id": "shanghai_00064_00128",
+    "city": "shanghai",
+    "region": "east_asia",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      342891.8527299772,
+      3462443.7698979657,
+      374886.1044283057,
+      3494393.2413482317
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 3.4716398092935457,
+    "intersection_density": 7.7265625,
+    "grid_entropy": 2.8442944564873134,
+    "osm_completeness": 0.4541944143333397
+  },
+  {
+    "tile_id": "shanghai_00064_00192",
+    "city": "shanghai",
+    "region": "east_asia",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      358888.97857914143,
+      3462443.7698979657,
+      390883.23027746996,
+      3494393.2413482317
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 3.305826185351775,
+    "intersection_density": 7.4609375,
+    "grid_entropy": 2.65548024629111,
+    "osm_completeness": 0.4325010285122897
+  },
+  {
+    "tile_id": "shanghai_00064_00256",
+    "city": "shanghai",
+    "region": "east_asia",
+    "i": 64,
+    "j": 256,
+    "bbox_utm": [
+      374886.1044283057,
+      3462443.7698979657,
+      406880.35612663423,
+      3494393.2413482317
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 1.9978170030716131,
+    "intersection_density": 4.2880859375,
+    "grid_entropy": 2.4681349746046264,
+    "osm_completeness": 0.2613742708060339
+  },
+  {
+    "tile_id": "shanghai_00128_00000",
+    "city": "shanghai",
+    "region": "east_asia",
+    "i": 128,
+    "j": 0,
+    "bbox_utm": [
+      310897.6010316487,
+      3446469.034172833,
+      342891.8527299772,
+      3478418.505623099
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 6.199962352175117,
+    "intersection_density": 12.509765625,
+    "grid_entropy": 2.784345957441436,
+    "osm_completeness": 0.8111406782168356
+  },
+  {
+    "tile_id": "shanghai_00128_00064",
+    "city": "shanghai",
+    "region": "east_asia",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      326894.72688081296,
+      3446469.034172833,
+      358888.97857914143,
+      3478418.505623099
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 7.856218191382299,
+    "intersection_density": 19.2685546875,
+    "grid_entropy": 2.7874222501657973,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "shanghai_00128_00128",
+    "city": "shanghai",
+    "region": "east_asia",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      342891.8527299772,
+      3446469.034172833,
+      374886.1044283057,
+      3478418.505623099
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 7.525802136051899,
+    "intersection_density": 19.099609375,
+    "grid_entropy": 2.800311556625363,
+    "osm_completeness": 0.9846002123901973
+  },
+  {
+    "tile_id": "shanghai_00128_00192",
+    "city": "shanghai",
+    "region": "east_asia",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      358888.97857914143,
+      3446469.034172833,
+      390883.23027746996,
+      3478418.505623099
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 4.661783943611064,
+    "intersection_density": 10.224609375,
+    "grid_entropy": 2.7852163794991083,
+    "osm_completeness": 0.609900895348893
+  },
+  {
+    "tile_id": "shanghai_00128_00256",
+    "city": "shanghai",
+    "region": "east_asia",
+    "i": 128,
+    "j": 256,
+    "bbox_utm": [
+      374886.1044283057,
+      3446469.034172833,
+      406880.35612663423,
+      3478418.505623099
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 1.638936816066211,
+    "intersection_density": 3.4541015625,
+    "grid_entropy": 2.737433037979392,
+    "osm_completeness": 0.214421998880702
+  },
+  {
+    "tile_id": "shanghai_00192_00000",
+    "city": "shanghai",
+    "region": "east_asia",
+    "i": 192,
+    "j": 0,
+    "bbox_utm": [
+      310897.6010316487,
+      3430494.2984477,
+      342891.8527299772,
+      3462443.7698979657
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 5.92505198393128,
+    "intersection_density": 12.36328125,
+    "grid_entropy": 2.743689463258307,
+    "osm_completeness": 0.7751741723125031
+  },
+  {
+    "tile_id": "shanghai_00192_00064",
+    "city": "shanghai",
+    "region": "east_asia",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      326894.72688081296,
+      3430494.2984477,
+      358888.97857914143,
+      3462443.7698979657
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 7.721982868478738,
+    "intersection_density": 18.87109375,
+    "grid_entropy": 2.771093747400701,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "shanghai_00192_00128",
+    "city": "shanghai",
+    "region": "east_asia",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      342891.8527299772,
+      3430494.2984477,
+      374886.1044283057,
+      3462443.7698979657
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 8.369532040893377,
+    "intersection_density": 21.21484375,
+    "grid_entropy": 2.7205193775296577,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "shanghai_00192_00192",
+    "city": "shanghai",
+    "region": "east_asia",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      358888.97857914143,
+      3430494.2984477,
+      390883.23027746996,
+      3462443.7698979657
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 6.177100297818786,
+    "intersection_density": 13.82421875,
+    "grid_entropy": 2.64117971606153,
+    "osm_completeness": 0.8081496371068007
+  },
+  {
+    "tile_id": "shanghai_00192_00256",
+    "city": "shanghai",
+    "region": "east_asia",
+    "i": 192,
+    "j": 256,
+    "bbox_utm": [
+      374886.1044283057,
+      3430494.2984477,
+      406880.35612663423,
+      3462443.7698979657
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 2.452770274940882,
+    "intersection_density": 4.998046875,
+    "grid_entropy": 2.568328048844314,
+    "osm_completeness": 0.32089577828285615
+  },
+  {
+    "tile_id": "shanghai_00256_00000",
+    "city": "shanghai",
+    "region": "east_asia",
+    "i": 256,
+    "j": 0,
+    "bbox_utm": [
+      310897.6010316487,
+      3414519.5627225675,
+      342891.8527299772,
+      3446469.034172833
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 5.324404314018107,
+    "intersection_density": 11.55078125,
+    "grid_entropy": 2.6776347943641223,
+    "osm_completeness": 0.6965914760527738
+  },
+  {
+    "tile_id": "shanghai_00256_00064",
+    "city": "shanghai",
+    "region": "east_asia",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      326894.72688081296,
+      3414519.5627225675,
+      358888.97857914143,
+      3446469.034172833
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 5.888952995880191,
+    "intersection_density": 12.41015625,
+    "grid_entropy": 2.606703107642114,
+    "osm_completeness": 0.7704513440133233
+  },
+  {
+    "tile_id": "shanghai_00256_00128",
+    "city": "shanghai",
+    "region": "east_asia",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      342891.8527299772,
+      3414519.5627225675,
+      374886.1044283057,
+      3446469.034172833
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 6.327921948983954,
+    "intersection_density": 14.0712890625,
+    "grid_entropy": 2.551605541405625,
+    "osm_completeness": 0.827881624087815
+  },
+  {
+    "tile_id": "shanghai_00256_00192",
+    "city": "shanghai",
+    "region": "east_asia",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      358888.97857914143,
+      3414519.5627225675,
+      390883.23027746996,
+      3446469.034172833
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 5.944991778439933,
+    "intersection_density": 12.9677734375,
+    "grid_entropy": 2.660488054866279,
+    "osm_completeness": 0.7777828943534649
+  },
+  {
+    "tile_id": "shanghai_00256_00256",
+    "city": "shanghai",
+    "region": "east_asia",
+    "i": 256,
+    "j": 256,
+    "bbox_utm": [
+      374886.1044283057,
+      3414519.5627225675,
+      406880.35612663423,
+      3446469.034172833
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 3.7387554731739066,
+    "intersection_density": 7.30859375,
+    "grid_entropy": 2.7417613278063366,
+    "osm_completeness": 0.4891411395640571
+  }
+]

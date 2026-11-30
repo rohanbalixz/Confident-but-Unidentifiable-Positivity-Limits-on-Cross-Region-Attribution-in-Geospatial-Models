@@ -1,0 +1,254 @@
+[
+  {
+    "tile_id": "dar_es_salaam_00064_00000",
+    "city": "dar_es_salaam",
+    "region": "ssa",
+    "i": 64,
+    "j": 0,
+    "bbox_utm": [
+      475717.6458828898,
+      9253362.718370061,
+      507661.4347496182,
+      9285358.959202198
+    ],
+    "utm_crs": "EPSG:32737",
+    "road_density": 2.4992491640321246,
+    "intersection_density": 10.212890625,
+    "grid_entropy": 2.872552609947441,
+    "osm_completeness": 0.34288141397387023
+  },
+  {
+    "tile_id": "dar_es_salaam_00064_00064",
+    "city": "dar_es_salaam",
+    "region": "ssa",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      491689.54031625396,
+      9253362.718370061,
+      523633.3291829823,
+      9285358.959202198
+    ],
+    "utm_crs": "EPSG:32737",
+    "road_density": 4.49300096617417,
+    "intersection_density": 24.814453125,
+    "grid_entropy": 2.877912454196844,
+    "osm_completeness": 0.6164117393490753
+  },
+  {
+    "tile_id": "dar_es_salaam_00064_00128",
+    "city": "dar_es_salaam",
+    "region": "ssa",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      507661.4347496182,
+      9253362.718370061,
+      539605.2236163465,
+      9285358.959202198
+    ],
+    "utm_crs": "EPSG:32737",
+    "road_density": 3.2171574093786615,
+    "intersection_density": 19.205078125,
+    "grid_entropy": 2.8820236085643716,
+    "osm_completeness": 0.44137395237719873
+  },
+  {
+    "tile_id": "dar_es_salaam_00128_00000",
+    "city": "dar_es_salaam",
+    "region": "ssa",
+    "i": 128,
+    "j": 0,
+    "bbox_utm": [
+      475717.6458828898,
+      9237364.597953992,
+      507661.4347496182,
+      9269360.83878613
+    ],
+    "utm_crs": "EPSG:32737",
+    "road_density": 3.0044502661938632,
+    "intersection_density": 12.2587890625,
+    "grid_entropy": 2.873925668615842,
+    "osm_completeness": 0.4121918575836247
+  },
+  {
+    "tile_id": "dar_es_salaam_00128_00064",
+    "city": "dar_es_salaam",
+    "region": "ssa",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      491689.54031625396,
+      9237364.597953992,
+      523633.3291829823,
+      9269360.83878613
+    ],
+    "utm_crs": "EPSG:32737",
+    "road_density": 6.987095312918573,
+    "intersection_density": 38.990234375,
+    "grid_entropy": 2.879886988758595,
+    "osm_completeness": 0.958585944507663
+  },
+  {
+    "tile_id": "dar_es_salaam_00128_00128",
+    "city": "dar_es_salaam",
+    "region": "ssa",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      507661.4347496182,
+      9237364.597953992,
+      539605.2236163465,
+      9269360.83878613
+    ],
+    "utm_crs": "EPSG:32737",
+    "road_density": 7.418331633574614,
+    "intersection_density": 44.884765625,
+    "grid_entropy": 2.8817524095662894,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "dar_es_salaam_00128_00192",
+    "city": "dar_es_salaam",
+    "region": "ssa",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      523633.3291829823,
+      9237364.597953992,
+      555577.1180497108,
+      9269360.83878613
+    ],
+    "utm_crs": "EPSG:32737",
+    "road_density": 2.693102773502585,
+    "intersection_density": 16.30078125,
+    "grid_entropy": 2.8810294902905293,
+    "osm_completeness": 0.36947692140696403
+  },
+  {
+    "tile_id": "dar_es_salaam_00192_00000",
+    "city": "dar_es_salaam",
+    "region": "ssa",
+    "i": 192,
+    "j": 0,
+    "bbox_utm": [
+      475717.6458828898,
+      9221366.477537923,
+      507661.4347496182,
+      9253362.718370061
+    ],
+    "utm_crs": "EPSG:32737",
+    "road_density": 1.9513877200393872,
+    "intersection_density": 6.7001953125,
+    "grid_entropy": 2.881150253602461,
+    "osm_completeness": 0.267718237256056
+  },
+  {
+    "tile_id": "dar_es_salaam_00192_00064",
+    "city": "dar_es_salaam",
+    "region": "ssa",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      491689.54031625396,
+      9221366.477537923,
+      523633.3291829823,
+      9253362.718370061
+    ],
+    "utm_crs": "EPSG:32737",
+    "road_density": 6.798784420618642,
+    "intersection_density": 40.4951171875,
+    "grid_entropy": 2.877680708593229,
+    "osm_completeness": 0.932750863337
+  },
+  {
+    "tile_id": "dar_es_salaam_00192_00128",
+    "city": "dar_es_salaam",
+    "region": "ssa",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      507661.4347496182,
+      9221366.477537923,
+      539605.2236163465,
+      9253362.718370061
+    ],
+    "utm_crs": "EPSG:32737",
+    "road_density": 9.648347021152532,
+    "intersection_density": 60.611328125,
+    "grid_entropy": 2.875738006022777,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "dar_es_salaam_00192_00192",
+    "city": "dar_es_salaam",
+    "region": "ssa",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      523633.3291829823,
+      9221366.477537923,
+      555577.1180497108,
+      9253362.718370061
+    ],
+    "utm_crs": "EPSG:32737",
+    "road_density": 5.736073592945079,
+    "intersection_density": 31.4951171875,
+    "grid_entropy": 2.8722979645591096,
+    "osm_completeness": 0.7869535588977019
+  },
+  {
+    "tile_id": "dar_es_salaam_00256_00064",
+    "city": "dar_es_salaam",
+    "region": "ssa",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      491689.54031625396,
+      9205368.357121855,
+      523633.3291829823,
+      9237364.597953992
+    ],
+    "utm_crs": "EPSG:32737",
+    "road_density": 4.56884881427128,
+    "intersection_density": 24.31640625,
+    "grid_entropy": 2.874512883788019,
+    "osm_completeness": 0.6268175915452824
+  },
+  {
+    "tile_id": "dar_es_salaam_00256_00128",
+    "city": "dar_es_salaam",
+    "region": "ssa",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      507661.4347496182,
+      9205368.357121855,
+      539605.2236163465,
+      9237364.597953992
+    ],
+    "utm_crs": "EPSG:32737",
+    "road_density": 6.347972177159808,
+    "intersection_density": 35.763671875,
+    "grid_entropy": 2.8728638488825413,
+    "osm_completeness": 0.8709022322767355
+  },
+  {
+    "tile_id": "dar_es_salaam_00256_00192",
+    "city": "dar_es_salaam",
+    "region": "ssa",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      523633.3291829823,
+      9205368.357121855,
+      555577.1180497108,
+      9237364.597953992
+    ],
+    "utm_crs": "EPSG:32737",
+    "road_density": 4.383869975579249,
+    "intersection_density": 19.0234375,
+    "grid_entropy": 2.872630445416469,
+    "osm_completeness": 0.6014396473695841
+  }
+]

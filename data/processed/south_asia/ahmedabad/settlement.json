@@ -1,0 +1,434 @@
+[
+  {
+    "tile_id": "ahmedabad_00000_00000",
+    "city": "ahmedabad",
+    "region": "south_asia",
+    "i": 0,
+    "j": 0,
+    "bbox_utm": [
+      198584.45614820288,
+      2570462.6453642566,
+      230543.5387417932,
+      2602410.278719734
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.013743598945438862,
+    "fragmentation": 0.017822265625,
+    "compactness": 0.8258627880275753,
+    "contiguity": 0.6635514018691588
+  },
+  {
+    "tile_id": "ahmedabad_00000_00064",
+    "city": "ahmedabad",
+    "region": "south_asia",
+    "i": 0,
+    "j": 64,
+    "bbox_utm": [
+      214563.99744499804,
+      2570462.6453642566,
+      246523.08003858832,
+      2602410.278719734
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.026365457102656364,
+    "fragmentation": 0.05517578125,
+    "compactness": 0.7721926638792146,
+    "contiguity": 0.321656050955414
+  },
+  {
+    "tile_id": "ahmedabad_00000_00128",
+    "city": "ahmedabad",
+    "region": "south_asia",
+    "i": 0,
+    "j": 128,
+    "bbox_utm": [
+      230543.5387417932,
+      2570462.6453642566,
+      262502.6213353835,
+      2602410.278719734
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.031822629272937775,
+    "fragmentation": 0.074462890625,
+    "compactness": 0.9192098160360397,
+    "contiguity": 0.27297297297297296
+  },
+  {
+    "tile_id": "ahmedabad_00000_00192",
+    "city": "ahmedabad",
+    "region": "south_asia",
+    "i": 0,
+    "j": 192,
+    "bbox_utm": [
+      246523.08003858832,
+      2570462.6453642566,
+      278482.16263217863,
+      2602410.278719734
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.023614555597305298,
+    "fragmentation": 0.0439453125,
+    "compactness": 0.9816095054010875,
+    "contiguity": 0.11518324607329843
+  },
+  {
+    "tile_id": "ahmedabad_00000_00256",
+    "city": "ahmedabad",
+    "region": "south_asia",
+    "i": 0,
+    "j": 256,
+    "bbox_utm": [
+      262502.6213353835,
+      2570462.6453642566,
+      294461.70392897376,
+      2602410.278719734
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.01701345108449459,
+    "fragmentation": 0.01806640625,
+    "compactness": 1.0,
+    "contiguity": 0.14666666666666667
+  },
+  {
+    "tile_id": "ahmedabad_00064_00000",
+    "city": "ahmedabad",
+    "region": "south_asia",
+    "i": 64,
+    "j": 0,
+    "bbox_utm": [
+      198584.45614820288,
+      2554488.8286865177,
+      230543.5387417932,
+      2586436.462041995
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.01313380803912878,
+    "fragmentation": 0.020263671875,
+    "compactness": 0.8839085253517168,
+    "contiguity": 0.6068376068376068
+  },
+  {
+    "tile_id": "ahmedabad_00064_00064",
+    "city": "ahmedabad",
+    "region": "south_asia",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      214563.99744499804,
+      2554488.8286865177,
+      246523.08003858832,
+      2586436.462041995
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.02952616848051548,
+    "fragmentation": 0.066650390625,
+    "compactness": 0.8367504315889936,
+    "contiguity": 0.2707774798927614
+  },
+  {
+    "tile_id": "ahmedabad_00064_00128",
+    "city": "ahmedabad",
+    "region": "south_asia",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      230543.5387417932,
+      2554488.8286865177,
+      262502.6213353835,
+      2586436.462041995
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.05562695488333702,
+    "fragmentation": 0.153564453125,
+    "compactness": 0.8411963926998404,
+    "contiguity": 0.11995249406175772
+  },
+  {
+    "tile_id": "ahmedabad_00064_00192",
+    "city": "ahmedabad",
+    "region": "south_asia",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      246523.08003858832,
+      2554488.8286865177,
+      278482.16263217863,
+      2586436.462041995
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.044981613755226135,
+    "fragmentation": 0.11376953125,
+    "compactness": 0.8474673466521843,
+    "contiguity": 0.13821138211382114
+  },
+  {
+    "tile_id": "ahmedabad_00064_00256",
+    "city": "ahmedabad",
+    "region": "south_asia",
+    "i": 64,
+    "j": 256,
+    "bbox_utm": [
+      262502.6213353835,
+      2554488.8286865177,
+      294461.70392897376,
+      2586436.462041995
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.01718127727508545,
+    "fragmentation": 0.01513671875,
+    "compactness": 1.0,
+    "contiguity": 0.1746031746031746
+  },
+  {
+    "tile_id": "ahmedabad_00128_00000",
+    "city": "ahmedabad",
+    "region": "south_asia",
+    "i": 128,
+    "j": 0,
+    "bbox_utm": [
+      198584.45614820288,
+      2538515.0120087788,
+      230543.5387417932,
+      2570462.6453642566
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.010920166969299316,
+    "fragmentation": 0.010986328125,
+    "compactness": 1.0,
+    "contiguity": 0.17777777777777778
+  },
+  {
+    "tile_id": "ahmedabad_00128_00064",
+    "city": "ahmedabad",
+    "region": "south_asia",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      214563.99744499804,
+      2538515.0120087788,
+      246523.08003858832,
+      2570462.6453642566
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.04043516516685486,
+    "fragmentation": 0.10009765625,
+    "compactness": 0.8410223703396861,
+    "contiguity": 0.5685358255451713
+  },
+  {
+    "tile_id": "ahmedabad_00128_00128",
+    "city": "ahmedabad",
+    "region": "south_asia",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      230543.5387417932,
+      2538515.0120087788,
+      262502.6213353835,
+      2570462.6453642566
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.13449448347091675,
+    "fragmentation": 0.3310546875,
+    "compactness": 0.7679895785126585,
+    "contiguity": 0.5058123050751346
+  },
+  {
+    "tile_id": "ahmedabad_00128_00192",
+    "city": "ahmedabad",
+    "region": "south_asia",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      246523.08003858832,
+      2538515.0120087788,
+      278482.16263217863,
+      2570462.6453642566
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.1129831075668335,
+    "fragmentation": 0.265869140625,
+    "compactness": 0.7581445651820233,
+    "contiguity": 0.6072860962566845
+  },
+  {
+    "tile_id": "ahmedabad_00128_00256",
+    "city": "ahmedabad",
+    "region": "south_asia",
+    "i": 128,
+    "j": 256,
+    "bbox_utm": [
+      262502.6213353835,
+      2538515.0120087788,
+      294461.70392897376,
+      2570462.6453642566
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.01749013178050518,
+    "fragmentation": 0.01806640625,
+    "compactness": 0.9708375788237723,
+    "contiguity": 0.36470588235294116
+  },
+  {
+    "tile_id": "ahmedabad_00192_00000",
+    "city": "ahmedabad",
+    "region": "south_asia",
+    "i": 192,
+    "j": 0,
+    "bbox_utm": [
+      198584.45614820288,
+      2522541.19533104,
+      230543.5387417932,
+      2554488.8286865177
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.011310063302516937,
+    "fragmentation": 0.013916015625,
+    "compactness": 0.894628038355722,
+    "contiguity": 0.4
+  },
+  {
+    "tile_id": "ahmedabad_00192_00064",
+    "city": "ahmedabad",
+    "region": "south_asia",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      214563.99744499804,
+      2522541.19533104,
+      246523.08003858832,
+      2554488.8286865177
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.04049867019057274,
+    "fragmentation": 0.107421875,
+    "compactness": 0.7616255219084341,
+    "contiguity": 0.5221745350500715
+  },
+  {
+    "tile_id": "ahmedabad_00192_00128",
+    "city": "ahmedabad",
+    "region": "south_asia",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      230543.5387417932,
+      2522541.19533104,
+      262502.6213353835,
+      2554488.8286865177
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.11437870562076569,
+    "fragmentation": 0.2763671875,
+    "compactness": 0.7932804033599451,
+    "contiguity": 0.5428207577204712
+  },
+  {
+    "tile_id": "ahmedabad_00192_00192",
+    "city": "ahmedabad",
+    "region": "south_asia",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      246523.08003858832,
+      2522541.19533104,
+      278482.16263217863,
+      2554488.8286865177
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.09278751164674759,
+    "fragmentation": 0.205078125,
+    "compactness": 0.8264035275358679,
+    "contiguity": 0.6790461297888976
+  },
+  {
+    "tile_id": "ahmedabad_00192_00256",
+    "city": "ahmedabad",
+    "region": "south_asia",
+    "i": 192,
+    "j": 256,
+    "bbox_utm": [
+      262502.6213353835,
+      2522541.19533104,
+      294461.70392897376,
+      2554488.8286865177
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.016152288764715195,
+    "fragmentation": 0.015625,
+    "compactness": 0.9708375788237723,
+    "contiguity": 0.4025974025974026
+  },
+  {
+    "tile_id": "ahmedabad_00256_00064",
+    "city": "ahmedabad",
+    "region": "south_asia",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      214563.99744499804,
+      2506567.3786533014,
+      246523.08003858832,
+      2538515.0120087788
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.018529564142227173,
+    "fragmentation": 0.040771484375,
+    "compactness": 0.9244891959120155,
+    "contiguity": 0.20930232558139536
+  },
+  {
+    "tile_id": "ahmedabad_00256_00128",
+    "city": "ahmedabad",
+    "region": "south_asia",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      230543.5387417932,
+      2506567.3786533014,
+      262502.6213353835,
+      2538515.0120087788
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.022937340661883354,
+    "fragmentation": 0.046875,
+    "compactness": 0.9734425320396178,
+    "contiguity": 0.18907563025210083
+  },
+  {
+    "tile_id": "ahmedabad_00256_00192",
+    "city": "ahmedabad",
+    "region": "south_asia",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      246523.08003858832,
+      2506567.3786533014,
+      278482.16263217863,
+      2538515.0120087788
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.020333584398031235,
+    "fragmentation": 0.024658203125,
+    "compactness": 1.0,
+    "contiguity": 0.13333333333333333
+  },
+  {
+    "tile_id": "ahmedabad_00256_00256",
+    "city": "ahmedabad",
+    "region": "south_asia",
+    "i": 256,
+    "j": 256,
+    "bbox_utm": [
+      262502.6213353835,
+      2506567.3786533014,
+      294461.70392897376,
+      2538515.0120087788
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.021431410685181618,
+    "fragmentation": 0.03173828125,
+    "compactness": 0.8728209937340038,
+    "contiguity": 0.6182795698924731
+  }
+]

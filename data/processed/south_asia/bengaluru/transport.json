@@ -1,0 +1,542 @@
+[
+  {
+    "tile_id": "bengaluru_00000_00000",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 0,
+    "j": 0,
+    "bbox_utm": [
+      727159.7238602374,
+      1459274.1076829422,
+      759138.2657549677,
+      1491215.31013877
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 2.8031222873975743,
+    "intersection_density": 12.0224609375,
+    "grid_entropy": 2.7768583390460457,
+    "osm_completeness": 0.22622053977001993
+  },
+  {
+    "tile_id": "bengaluru_00000_00064",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 0,
+    "j": 64,
+    "bbox_utm": [
+      743148.9948076025,
+      1459274.1076829422,
+      775127.5367023328,
+      1491215.31013877
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 2.1281703703911865,
+    "intersection_density": 6.71484375,
+    "grid_entropy": 2.79173570293248,
+    "osm_completeness": 0.1717498562502686
+  },
+  {
+    "tile_id": "bengaluru_00000_00128",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 0,
+    "j": 128,
+    "bbox_utm": [
+      759138.2657549677,
+      1459274.1076829422,
+      791116.8076496979,
+      1491215.31013877
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 2.8114720245432747,
+    "intersection_density": 11.96875,
+    "grid_entropy": 2.743387242877935,
+    "osm_completeness": 0.2268943890888778
+  },
+  {
+    "tile_id": "bengaluru_00000_00192",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 0,
+    "j": 192,
+    "bbox_utm": [
+      775127.5367023328,
+      1459274.1076829422,
+      807106.0785970631,
+      1491215.31013877
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 3.5438996924558412,
+    "intersection_density": 15.5087890625,
+    "grid_entropy": 2.755610137572733,
+    "osm_completeness": 0.28600354145179696
+  },
+  {
+    "tile_id": "bengaluru_00000_00256",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 0,
+    "j": 256,
+    "bbox_utm": [
+      791116.8076496979,
+      1459274.1076829422,
+      823095.3495444282,
+      1491215.31013877
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 2.6593569202649285,
+    "intersection_density": 9.8896484375,
+    "grid_entropy": 2.7732695772078664,
+    "osm_completeness": 0.21461823504746133
+  },
+  {
+    "tile_id": "bengaluru_00064_00000",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 64,
+    "j": 0,
+    "bbox_utm": [
+      727159.7238602374,
+      1443303.5064550284,
+      759138.2657549677,
+      1475244.7089108562
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 3.0420649594792133,
+    "intersection_density": 11.888671875,
+    "grid_entropy": 2.776585887795171,
+    "osm_completeness": 0.24550394402798503
+  },
+  {
+    "tile_id": "bengaluru_00064_00064",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      743148.9948076025,
+      1443303.5064550284,
+      775127.5367023328,
+      1475244.7089108562
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 4.547480958940839,
+    "intersection_density": 25.53125,
+    "grid_entropy": 2.7119064423789236,
+    "osm_completeness": 0.36699561833264266
+  },
+  {
+    "tile_id": "bengaluru_00064_00128",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      759138.2657549677,
+      1443303.5064550284,
+      791116.8076496979,
+      1475244.7089108562
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 7.280012497082646,
+    "intersection_density": 48.4306640625,
+    "grid_entropy": 2.66243641682808,
+    "osm_completeness": 0.587519268790625
+  },
+  {
+    "tile_id": "bengaluru_00064_00192",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      775127.5367023328,
+      1443303.5064550284,
+      807106.0785970631,
+      1475244.7089108562
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 6.748602474732916,
+    "intersection_density": 40.8876953125,
+    "grid_entropy": 2.6862458634492055,
+    "osm_completeness": 0.5446328550813027
+  },
+  {
+    "tile_id": "bengaluru_00064_00256",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 64,
+    "j": 256,
+    "bbox_utm": [
+      791116.8076496979,
+      1443303.5064550284,
+      823095.3495444282,
+      1475244.7089108562
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 3.589341957838388,
+    "intersection_density": 16.232421875,
+    "grid_entropy": 2.7484826808133005,
+    "osm_completeness": 0.2896708712181184
+  },
+  {
+    "tile_id": "bengaluru_00128_00000",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 128,
+    "j": 0,
+    "bbox_utm": [
+      727159.7238602374,
+      1427332.9052271147,
+      759138.2657549677,
+      1459274.1076829422
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 2.3338360954026753,
+    "intersection_density": 7.03515625,
+    "grid_entropy": 2.808549036036926,
+    "osm_completeness": 0.18834770912792032
+  },
+  {
+    "tile_id": "bengaluru_00128_00064",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      743148.9948076025,
+      1427332.9052271147,
+      775127.5367023328,
+      1459274.1076829422
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 8.10202486058064,
+    "intersection_density": 58.103515625,
+    "grid_entropy": 2.648320907024834,
+    "osm_completeness": 0.6538581800126495
+  },
+  {
+    "tile_id": "bengaluru_00128_00128",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      759138.2657549677,
+      1427332.9052271147,
+      791116.8076496979,
+      1459274.1076829422
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 15.07979876439195,
+    "intersection_density": 127.939453125,
+    "grid_entropy": 2.6296704536016673,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "bengaluru_00128_00192",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      775127.5367023328,
+      1427332.9052271147,
+      807106.0785970631,
+      1459274.1076829422
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 12.312590772798524,
+    "intersection_density": 100.9169921875,
+    "grid_entropy": 2.666067541903172,
+    "osm_completeness": 0.9936637238811957
+  },
+  {
+    "tile_id": "bengaluru_00128_00256",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 128,
+    "j": 256,
+    "bbox_utm": [
+      791116.8076496979,
+      1427332.9052271147,
+      823095.3495444282,
+      1459274.1076829422
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 5.1488741026028055,
+    "intersection_density": 30.31640625,
+    "grid_entropy": 2.7136832511055253,
+    "osm_completeness": 0.4155298839210006
+  },
+  {
+    "tile_id": "bengaluru_00192_00000",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 192,
+    "j": 0,
+    "bbox_utm": [
+      727159.7238602374,
+      1411362.303999201,
+      759138.2657549677,
+      1443303.5064550284
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 2.006285309800738,
+    "intersection_density": 6.349609375,
+    "grid_entropy": 2.8226403622818657,
+    "osm_completeness": 0.16191335916962515
+  },
+  {
+    "tile_id": "bengaluru_00192_00064",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      743148.9948076025,
+      1411362.303999201,
+      775127.5367023328,
+      1443303.5064550284
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 7.418749017163938,
+    "intersection_density": 50.68359375,
+    "grid_entropy": 2.697276742957768,
+    "osm_completeness": 0.5987157301793081
+  },
+  {
+    "tile_id": "bengaluru_00192_00128",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      759138.2657549677,
+      1411362.303999201,
+      791116.8076496979,
+      1443303.5064550284
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 14.57793245043537,
+    "intersection_density": 122.69921875,
+    "grid_entropy": 2.6608875608147953,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "bengaluru_00192_00192",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      775127.5367023328,
+      1411362.303999201,
+      807106.0785970631,
+      1443303.5064550284
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 13.097725351019477,
+    "intersection_density": 108.48046875,
+    "grid_entropy": 2.6863632310445187,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "bengaluru_00192_00256",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 192,
+    "j": 256,
+    "bbox_utm": [
+      791116.8076496979,
+      1411362.303999201,
+      823095.3495444282,
+      1443303.5064550284
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 6.108143799487435,
+    "intersection_density": 37.50390625,
+    "grid_entropy": 2.7354805111133724,
+    "osm_completeness": 0.49294588164250336
+  },
+  {
+    "tile_id": "bengaluru_00256_00000",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 256,
+    "j": 0,
+    "bbox_utm": [
+      727159.7238602374,
+      1395391.702771287,
+      759138.2657549677,
+      1427332.9052271147
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 2.2798549453250527,
+    "intersection_density": 7.0244140625,
+    "grid_entropy": 2.824167644986632,
+    "osm_completeness": 0.1839912652571452
+  },
+  {
+    "tile_id": "bengaluru_00256_00064",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      743148.9948076025,
+      1395391.702771287,
+      775127.5367023328,
+      1427332.9052271147
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 4.137416091478537,
+    "intersection_density": 17.830078125,
+    "grid_entropy": 2.8007876778640655,
+    "osm_completeness": 0.3339021296628469
+  },
+  {
+    "tile_id": "bengaluru_00256_00128",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      759138.2657549677,
+      1395391.702771287,
+      791116.8076496979,
+      1427332.9052271147
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 6.132442583769052,
+    "intersection_density": 37.638671875,
+    "grid_entropy": 2.7532513990715324,
+    "osm_completeness": 0.4949068678330295
+  },
+  {
+    "tile_id": "bengaluru_00256_00192",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      775127.5367023328,
+      1395391.702771287,
+      807106.0785970631,
+      1427332.9052271147
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 6.963443867726788,
+    "intersection_density": 46.44140625,
+    "grid_entropy": 2.7440017338123854,
+    "osm_completeness": 0.5619712124218018
+  },
+  {
+    "tile_id": "bengaluru_00256_00256",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 256,
+    "j": 256,
+    "bbox_utm": [
+      791116.8076496979,
+      1395391.702771287,
+      823095.3495444282,
+      1427332.9052271147
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 5.28902326396881,
+    "intersection_density": 28.939453125,
+    "grid_entropy": 2.7825641472115428,
+    "osm_completeness": 0.4268403497808285
+  },
+  {
+    "tile_id": "bengaluru_00320_00000",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 320,
+    "j": 0,
+    "bbox_utm": [
+      727159.7238602374,
+      1379421.1015433732,
+      759138.2657549677,
+      1411362.303999201
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 2.003485275602636,
+    "intersection_density": 4.6328125,
+    "grid_entropy": 2.8176532657073006,
+    "osm_completeness": 0.16168738784810377
+  },
+  {
+    "tile_id": "bengaluru_00320_00064",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 320,
+    "j": 64,
+    "bbox_utm": [
+      743148.9948076025,
+      1379421.1015433732,
+      775127.5367023328,
+      1411362.303999201
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 2.691332093717535,
+    "intersection_density": 7.1142578125,
+    "grid_entropy": 2.815804253201258,
+    "osm_completeness": 0.2171987293163732
+  },
+  {
+    "tile_id": "bengaluru_00320_00128",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 320,
+    "j": 128,
+    "bbox_utm": [
+      759138.2657549677,
+      1379421.1015433732,
+      791116.8076496979,
+      1411362.303999201
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 2.4983012296366085,
+    "intersection_density": 7.173828125,
+    "grid_entropy": 2.822368431063595,
+    "osm_completeness": 0.20162054834974774
+  },
+  {
+    "tile_id": "bengaluru_00320_00192",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 320,
+    "j": 192,
+    "bbox_utm": [
+      775127.5367023328,
+      1379421.1015433732,
+      807106.0785970631,
+      1411362.303999201
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 2.961773344170203,
+    "intersection_density": 12.453125,
+    "grid_entropy": 2.8130024760150567,
+    "osm_completeness": 0.23902416516287023
+  },
+  {
+    "tile_id": "bengaluru_00320_00256",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 320,
+    "j": 256,
+    "bbox_utm": [
+      791116.8076496979,
+      1379421.1015433732,
+      823095.3495444282,
+      1411362.303999201
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 3.4093098392376198,
+    "intersection_density": 14.5478515625,
+    "grid_entropy": 2.817437121575963,
+    "osm_completeness": 0.2751417287583305
+  }
+]

@@ -1,0 +1,367 @@
+{
+  "description": "What the covariates measure, and robustness to two covariate problems.",
+  "definitions_check": {
+    "n_tiles": 1286,
+    "edge_density_times_4096_is_integer": 1286,
+    "osm_completeness_formula_max_abs_error": 0.0,
+    "n_cities_checked": 45
+  },
+  "rank_correlations": {
+    "all_tiles": {
+      "edge_density__builtup_frac": 0.9014776108139056,
+      "edge_density__contiguity": 0.03948080343316337,
+      "osm_completeness__road_density": 0.8562679880661201
+    }
+  },
+  "target_means_in_source_sd": {
+    "builtup_frac": {
+      "andes": 0.30392755404412125,
+      "ssa": 0.867253031542545,
+      "south_asia": 0.5533272494429272,
+      "east_asia": 1.6465943853084064
+    },
+    "fragmentation": {
+      "andes": 0.5143432179594376,
+      "ssa": 1.0339634232455635,
+      "south_asia": 0.6369859365061283,
+      "east_asia": 1.7316693009320652
+    },
+    "contiguity": {
+      "andes": 0.9026280764613162,
+      "ssa": 0.5474797189415044,
+      "south_asia": 0.4354016527023657,
+      "east_asia": -0.22100559568330508
+    },
+    "road_density": {
+      "andes": 0.6200976989577901,
+      "ssa": 1.0489881285526266,
+      "south_asia": 1.4054007615432005,
+      "east_asia": 1.7724072143651777
+    },
+    "intersection_density": {
+      "andes": 1.6921000448377486,
+      "ssa": 1.9634675665956294,
+      "south_asia": 3.100512715778381,
+      "east_asia": 2.3297207595905465
+    }
+  },
+  "reference_tiles_by_country": {
+    "USA": {
+      "n": 457,
+      "zero_transport": 0,
+      "heldout_from_training": 83
+    },
+    "CAN": {
+      "n": 25,
+      "zero_transport": 21,
+      "heldout_from_training": 2
+    },
+    "MEX": {
+      "n": 18,
+      "zero_transport": 15,
+      "heldout_from_training": 0
+    }
+  },
+  "without_osm_completeness": {
+    "description": "full chain without osm_completeness (11 covariates)",
+    "covariates": [
+      "slope_mean",
+      "slope_var",
+      "tri",
+      "elev_mean",
+      "road_density",
+      "intersection_density",
+      "grid_entropy",
+      "builtup_frac",
+      "fragmentation",
+      "compactness",
+      "contiguity"
+    ],
+    "tau_p95": 2.040842621066801,
+    "surface": {
+      "spatial_block_cv_r2_mean": 0.4858941789414919,
+      "spatial_block_cv_r2_sd": 0.010143612337401268,
+      "top3_importance": [
+        "fragmentation",
+        "slope_var",
+        "elev_mean"
+      ]
+    },
+    "K95_recalibrated": 0.10852408005958115,
+    "regions": {
+      "andes": {
+        "share_in_support": 0.15833333333333333,
+        "predicted_gap_in_support": 0.08028008374977169,
+        "predicted_gap_ci95_refit": [
+          0.032748054405748364,
+          0.13458942412467426
+        ],
+        "actual_gap": -0.2945621503942624,
+        "actual_gap_in_support": -0.3205507668231317,
+        "set_K95": [
+          -0.2101263188867198,
+          0.2904649872583688
+        ],
+        "observed_gap_outside": true,
+        "K_inv_bootstrap": 0.08
+      },
+      "ssa": {
+        "share_in_support": 0.5543478260869565,
+        "predicted_gap_in_support": 0.0747962531143056,
+        "predicted_gap_ci95_refit": [
+          0.021996895650456313,
+          0.12845919538092918
+        ],
+        "actual_gap": -0.2740833599151346,
+        "actual_gap_in_support": -0.252213799829124,
+        "set_K95": [
+          -0.0365296865051179,
+          0.1487257419396516
+        ],
+        "observed_gap_outside": true,
+        "K_inv_bootstrap": 1.0
+      },
+      "south_asia": {
+        "share_in_support": 0.5726141078838174,
+        "predicted_gap_in_support": 0.06986937867363885,
+        "predicted_gap_ci95_refit": [
+          0.037114732039310996,
+          0.1128108041841294
+        ],
+        "actual_gap": -0.26249499188904013,
+        "actual_gap_in_support": -0.30192578505812623,
+        "set_K95": [
+          -0.08374541781829903,
+          0.17382520245749344
+        ],
+        "observed_gap_outside": true,
+        "K_inv_bootstrap": 1.0
+      },
+      "east_asia": {
+        "share_in_support": 0.6058091286307054,
+        "predicted_gap_in_support": 0.06210551660600605,
+        "predicted_gap_ci95_refit": [
+          -0.014855475690422709,
+          0.13774646262227733
+        ],
+        "actual_gap": -0.1826681093134992,
+        "actual_gap_in_support": -0.1371082680444583,
+        "set_K95": [
+          -0.05168869242782281,
+          0.1322519642359573
+        ],
+        "observed_gap_outside": true,
+        "K_inv_bootstrap": 1.0
+      }
+    },
+    "pooled_test": {
+      "conus_residual": 0.047109718441031394,
+      "regions": {
+        "andes": {
+          "n": 19,
+          "residual": -0.05194897381079745,
+          "residual_ci95": [
+            -0.1371745867966865,
+            -0.009081462153255549
+          ],
+          "delta_mse": -0.04521936876267616,
+          "delta_mse_ci95": [
+            -0.06592999223290406,
+            -0.013948870810332362
+          ]
+        },
+        "ssa": {
+          "n": 102,
+          "residual": -0.07892784999774287,
+          "residual_ci95": [
+            -0.1432906095500981,
+            -0.027610301297509642
+          ],
+          "delta_mse": 0.007934309757241107,
+          "delta_mse_ci95": [
+            -0.00276452645653944,
+            0.02004317456839325
+          ]
+        },
+        "south_asia": {
+          "n": 138,
+          "residual": -0.12785920261080702,
+          "residual_ci95": [
+            -0.17925027422308404,
+            -0.085757070789019
+          ],
+          "delta_mse": 0.024851282712407174,
+          "delta_mse_ci95": [
+            0.010031099305673453,
+            0.04068993252404973
+          ]
+        },
+        "east_asia": {
+          "n": 146,
+          "residual": -0.07114736227336252,
+          "residual_ci95": [
+            -0.1357408673596257,
+            -0.014417977048597833
+          ],
+          "delta_mse": 0.009682962730249324,
+          "delta_mse_ci95": [
+            0.0017117477765504446,
+            0.019322753062112587
+          ]
+        }
+      }
+    }
+  },
+  "us_tiles_only": {
+    "description": "full chain on the reference tiles mostly in the US (12 covariates)",
+    "covariates": [
+      "slope_mean",
+      "slope_var",
+      "tri",
+      "elev_mean",
+      "road_density",
+      "intersection_density",
+      "grid_entropy",
+      "osm_completeness",
+      "builtup_frac",
+      "fragmentation",
+      "compactness",
+      "contiguity"
+    ],
+    "tau_p95": 2.3718390011447275,
+    "n_conus": 457,
+    "surface": {
+      "spatial_block_cv_r2_mean": 0.4567009699397014,
+      "spatial_block_cv_r2_sd": 0.032637635698083006,
+      "top3_importance": [
+        "fragmentation",
+        "slope_var",
+        "elev_mean"
+      ]
+    },
+    "K95_recalibrated": 0.06378501825492572,
+    "regions": {
+      "andes": {
+        "share_in_support": 0.13333333333333333,
+        "predicted_gap_in_support": 0.07230546172902552,
+        "predicted_gap_ci95_refit": [
+          0.021864681629885963,
+          0.12553557008540436
+        ],
+        "actual_gap": -0.29362117655241465,
+        "actual_gap_in_support": -0.33138374282817995,
+        "set_K95": [
+          -0.20381640607956547,
+          0.29429559208372713
+        ],
+        "observed_gap_outside": true,
+        "K_inv_bootstrap": 0.06
+      },
+      "ssa": {
+        "share_in_support": 0.5489130434782609,
+        "predicted_gap_in_support": 0.05061031960509721,
+        "predicted_gap_ci95_refit": [
+          0.0014312391235421862,
+          0.10634084820602722
+        ],
+        "actual_gap": -0.27314238607328684,
+        "actual_gap_in_support": -0.24451546868735885,
+        "set_K95": [
+          -0.04643578977731899,
+          0.1270216111323058
+        ],
+        "observed_gap_outside": true,
+        "K_inv_bootstrap": 1.0
+      },
+      "south_asia": {
+        "share_in_support": 0.5311203319502075,
+        "predicted_gap_in_support": 0.06804733719346978,
+        "predicted_gap_ci95_refit": [
+          0.0320300278130429,
+          0.1170379599844456
+        ],
+        "actual_gap": -0.26155401804719236,
+        "actual_gap_in_support": -0.3046295944624696,
+        "set_K95": [
+          -0.06753487375678391,
+          0.1835424080400564
+        ],
+        "observed_gap_outside": true,
+        "K_inv_bootstrap": 1.0
+      },
+      "east_asia": {
+        "share_in_support": 0.5975103734439834,
+        "predicted_gap_in_support": 0.04307262040155402,
+        "predicted_gap_ci95_refit": [
+          -0.013291184033316297,
+          0.12512378226895024
+        ],
+        "actual_gap": -0.18172713547165142,
+        "actual_gap_in_support": -0.1397572109396163,
+        "set_K95": [
+          -0.060449754749810514,
+          0.12274758300368604
+        ],
+        "observed_gap_outside": true,
+        "K_inv_bootstrap": 0.955
+      }
+    },
+    "pooled_test": {
+      "conus_residual": 0.03596698563357083,
+      "regions": {
+        "andes": {
+          "n": 16,
+          "residual": -0.08299457612131689,
+          "residual_ci95": [
+            -0.16812117254624537,
+            0.026453904996448313
+          ],
+          "delta_mse": -0.03810839526832783,
+          "delta_mse_ci95": [
+            -0.058129229380617195,
+            -0.02056883233428777
+          ]
+        },
+        "ssa": {
+          "n": 101,
+          "residual": -0.0404184822342981,
+          "residual_ci95": [
+            -0.11987211405264728,
+            0.024060283449156592
+          ],
+          "delta_mse": 0.0031572093068475914,
+          "delta_mse_ci95": [
+            -0.0028380651854265737,
+            0.008330382729619099
+          ]
+        },
+        "south_asia": {
+          "n": 128,
+          "residual": -0.12247714439777733,
+          "residual_ci95": [
+            -0.19108321322137584,
+            -0.05194883986412476
+          ],
+          "delta_mse": 0.02434131228000028,
+          "delta_mse_ci95": [
+            0.004352083716848775,
+            0.045523487812965585
+          ]
+        },
+        "east_asia": {
+          "n": 144,
+          "residual": -0.05516585748326994,
+          "residual_ci95": [
+            -0.11384331206626781,
+            -0.004124686481317058
+          ],
+          "delta_mse": 0.008783322706634202,
+          "delta_mse_ci95": [
+            0.003765813604018528,
+            0.014666529405925239
+          ]
+        }
+      }
+    }
+  }
+}

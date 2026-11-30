@@ -1,0 +1,452 @@
+[
+  {
+    "tile_id": "kolkata_00000_00000",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 0,
+    "j": 0,
+    "bbox_utm": [
+      588728.7023318402,
+      2520507.973134735,
+      620669.6764922456,
+      2552480.98707372
+    ],
+    "utm_crs": "EPSG:32645",
+    "road_density": 3.506876166940332,
+    "intersection_density": 13.2978515625,
+    "grid_entropy": 2.815576914158886,
+    "osm_completeness": 0.3695003624965378
+  },
+  {
+    "tile_id": "kolkata_00000_00064",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 0,
+    "j": 64,
+    "bbox_utm": [
+      604699.189412043,
+      2520507.973134735,
+      636640.1635724484,
+      2552480.98707372
+    ],
+    "utm_crs": "EPSG:32645",
+    "road_density": 4.049268748242723,
+    "intersection_density": 18.0126953125,
+    "grid_entropy": 2.8149772452176953,
+    "osm_completeness": 0.4266493024266076
+  },
+  {
+    "tile_id": "kolkata_00000_00128",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 0,
+    "j": 128,
+    "bbox_utm": [
+      620669.6764922456,
+      2520507.973134735,
+      652610.6506526512,
+      2552480.98707372
+    ],
+    "utm_crs": "EPSG:32645",
+    "road_density": 5.999960010783712,
+    "intersection_density": 41.8603515625,
+    "grid_entropy": 2.7795193172451005,
+    "osm_completeness": 0.6321829723698463
+  },
+  {
+    "tile_id": "kolkata_00000_00192",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 0,
+    "j": 192,
+    "bbox_utm": [
+      636640.1635724484,
+      2520507.973134735,
+      668581.1377328539,
+      2552480.98707372
+    ],
+    "utm_crs": "EPSG:32645",
+    "road_density": 5.694044637316177,
+    "intersection_density": 39.5244140625,
+    "grid_entropy": 2.7708836768880767,
+    "osm_completeness": 0.5999503425281889
+  },
+  {
+    "tile_id": "kolkata_00000_00256",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 0,
+    "j": 256,
+    "bbox_utm": [
+      652610.6506526512,
+      2520507.973134735,
+      684551.6248130567,
+      2552480.98707372
+    ],
+    "utm_crs": "EPSG:32645",
+    "road_density": 3.7329793027360982,
+    "intersection_density": 14.5576171875,
+    "grid_entropy": 2.8264887522446895,
+    "osm_completeness": 0.39332361335031135
+  },
+  {
+    "tile_id": "kolkata_00064_00000",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 64,
+    "j": 0,
+    "bbox_utm": [
+      588728.7023318402,
+      2504521.4661652427,
+      620669.6764922456,
+      2536494.4801042276
+    ],
+    "utm_crs": "EPSG:32645",
+    "road_density": 3.2795716363238325,
+    "intersection_density": 12.3466796875,
+    "grid_entropy": 2.814574575052143,
+    "osm_completeness": 0.34555052724096885
+  },
+  {
+    "tile_id": "kolkata_00064_00064",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      604699.189412043,
+      2504521.4661652427,
+      636640.1635724484,
+      2536494.4801042276
+    ],
+    "utm_crs": "EPSG:32645",
+    "road_density": 4.778871605689029,
+    "intersection_density": 24.6474609375,
+    "grid_entropy": 2.8066677710685033,
+    "osm_completeness": 0.5035235652951848
+  },
+  {
+    "tile_id": "kolkata_00064_00128",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      620669.6764922456,
+      2504521.4661652427,
+      652610.6506526512,
+      2536494.4801042276
+    ],
+    "utm_crs": "EPSG:32645",
+    "road_density": 8.78988502436464,
+    "intersection_density": 72.521484375,
+    "grid_entropy": 2.7392252575189717,
+    "osm_completeness": 0.9261421128648836
+  },
+  {
+    "tile_id": "kolkata_00064_00192",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      636640.1635724484,
+      2504521.4661652427,
+      668581.1377328539,
+      2536494.4801042276
+    ],
+    "utm_crs": "EPSG:32645",
+    "road_density": 8.523074787102049,
+    "intersection_density": 69.705078125,
+    "grid_entropy": 2.7291998854951816,
+    "osm_completeness": 0.8980297773579446
+  },
+  {
+    "tile_id": "kolkata_00064_00256",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 64,
+    "j": 256,
+    "bbox_utm": [
+      652610.6506526512,
+      2504521.4661652427,
+      684551.6248130567,
+      2536494.4801042276
+    ],
+    "utm_crs": "EPSG:32645",
+    "road_density": 4.700738833131648,
+    "intersection_density": 21.9638671875,
+    "grid_entropy": 2.8201125908093494,
+    "osm_completeness": 0.49529114236135763
+  },
+  {
+    "tile_id": "kolkata_00128_00000",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 128,
+    "j": 0,
+    "bbox_utm": [
+      588728.7023318402,
+      2488534.9591957503,
+      620669.6764922456,
+      2520507.973134735
+    ],
+    "utm_crs": "EPSG:32645",
+    "road_density": 2.058380673805526,
+    "intersection_density": 5.98046875,
+    "grid_entropy": 2.8223398036858858,
+    "osm_completeness": 0.21688031425146995
+  },
+  {
+    "tile_id": "kolkata_00128_00064",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      604699.189412043,
+      2488534.9591957503,
+      636640.1635724484,
+      2520507.973134735
+    ],
+    "utm_crs": "EPSG:32645",
+    "road_density": 4.910953433638624,
+    "intersection_density": 27.2763671875,
+    "grid_entropy": 2.7880400144922546,
+    "osm_completeness": 0.5174403051466411
+  },
+  {
+    "tile_id": "kolkata_00128_00128",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      620669.6764922456,
+      2488534.9591957503,
+      652610.6506526512,
+      2520507.973134735
+    ],
+    "utm_crs": "EPSG:32645",
+    "road_density": 10.840899189759199,
+    "intersection_density": 87.2431640625,
+    "grid_entropy": 2.7252735526663647,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "kolkata_00128_00192",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      636640.1635724484,
+      2488534.9591957503,
+      668581.1377328539,
+      2520507.973134735
+    ],
+    "utm_crs": "EPSG:32645",
+    "road_density": 9.930927480753681,
+    "intersection_density": 78.86328125,
+    "grid_entropy": 2.7381015912393227,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "kolkata_00128_00256",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 128,
+    "j": 256,
+    "bbox_utm": [
+      652610.6506526512,
+      2488534.9591957503,
+      684551.6248130567,
+      2520507.973134735
+    ],
+    "utm_crs": "EPSG:32645",
+    "road_density": 4.607613996051069,
+    "intersection_density": 21.1962890625,
+    "grid_entropy": 2.8313633865686914,
+    "osm_completeness": 0.4854790875807844
+  },
+  {
+    "tile_id": "kolkata_00192_00000",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 192,
+    "j": 0,
+    "bbox_utm": [
+      588728.7023318402,
+      2472548.452226258,
+      620669.6764922456,
+      2504521.4661652427
+    ],
+    "utm_crs": "EPSG:32645",
+    "road_density": 1.8530342424880186,
+    "intersection_density": 4.3173828125,
+    "grid_entropy": 2.8318379794527746,
+    "osm_completeness": 0.19524408382951322
+  },
+  {
+    "tile_id": "kolkata_00192_00064",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      604699.189412043,
+      2472548.452226258,
+      636640.1635724484,
+      2504521.4661652427
+    ],
+    "utm_crs": "EPSG:32645",
+    "road_density": 5.159930362956655,
+    "intersection_density": 29.1318359375,
+    "grid_entropy": 2.772362788201165,
+    "osm_completeness": 0.5436736425263732
+  },
+  {
+    "tile_id": "kolkata_00192_00128",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      620669.6764922456,
+      2472548.452226258,
+      652610.6506526512,
+      2504521.4661652427
+    ],
+    "utm_crs": "EPSG:32645",
+    "road_density": 10.21727679801259,
+    "intersection_density": 75.5654296875,
+    "grid_entropy": 2.752870123684312,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "kolkata_00192_00192",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      636640.1635724484,
+      2472548.452226258,
+      668581.1377328539,
+      2504521.4661652427
+    ],
+    "utm_crs": "EPSG:32645",
+    "road_density": 8.830758484799679,
+    "intersection_density": 61.1572265625,
+    "grid_entropy": 2.783795117212927,
+    "osm_completeness": 0.9304487258527073
+  },
+  {
+    "tile_id": "kolkata_00192_00256",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 192,
+    "j": 256,
+    "bbox_utm": [
+      652610.6506526512,
+      2472548.452226258,
+      684551.6248130567,
+      2504521.4661652427
+    ],
+    "utm_crs": "EPSG:32645",
+    "road_density": 4.457771399772411,
+    "intersection_density": 16.6806640625,
+    "grid_entropy": 2.8502882311271867,
+    "osm_completeness": 0.4696909927046848
+  },
+  {
+    "tile_id": "kolkata_00256_00000",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 256,
+    "j": 0,
+    "bbox_utm": [
+      588728.7023318402,
+      2456561.945256766,
+      620669.6764922456,
+      2488534.9591957503
+    ],
+    "utm_crs": "EPSG:32645",
+    "road_density": 1.7149029465041352,
+    "intersection_density": 4.2939453125,
+    "grid_entropy": 2.8338506786874804,
+    "osm_completeness": 0.18068994461601132
+  },
+  {
+    "tile_id": "kolkata_00256_00064",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      604699.189412043,
+      2456561.945256766,
+      636640.1635724484,
+      2488534.9591957503
+    ],
+    "utm_crs": "EPSG:32645",
+    "road_density": 3.6266904528826838,
+    "intersection_density": 18.3916015625,
+    "grid_entropy": 2.793926747038218,
+    "osm_completeness": 0.38212453853825656
+  },
+  {
+    "tile_id": "kolkata_00256_00128",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      620669.6764922456,
+      2456561.945256766,
+      652610.6506526512,
+      2488534.9591957503
+    ],
+    "utm_crs": "EPSG:32645",
+    "road_density": 6.015870556988032,
+    "intersection_density": 38.25,
+    "grid_entropy": 2.788411059719902,
+    "osm_completeness": 0.6338593796081273
+  },
+  {
+    "tile_id": "kolkata_00256_00192",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      636640.1635724484,
+      2456561.945256766,
+      668581.1377328539,
+      2488534.9591957503
+    ],
+    "utm_crs": "EPSG:32645",
+    "road_density": 5.838706392038563,
+    "intersection_density": 31.3427734375,
+    "grid_entropy": 2.813182846188854,
+    "osm_completeness": 0.6151925604636864
+  },
+  {
+    "tile_id": "kolkata_00256_00256",
+    "city": "kolkata",
+    "region": "south_asia",
+    "i": 256,
+    "j": 256,
+    "bbox_utm": [
+      652610.6506526512,
+      2456561.945256766,
+      684551.6248130567,
+      2488534.9591957503
+    ],
+    "utm_crs": "EPSG:32645",
+    "road_density": 4.373555722068961,
+    "intersection_density": 13.93359375,
+    "grid_entropy": 2.847034518266584,
+    "osm_completeness": 0.4608176473232122
+  }
+]

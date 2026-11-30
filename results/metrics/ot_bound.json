@@ -1,0 +1,34 @@
+{
+  "description": "global-L_90 * W_1(P_S, P_T) on standardized covariates",
+  "L90_global": 0.11270400976466309,
+  "per_region": {
+    "andes": {
+      "n_tgt_tiles": 120,
+      "W1": 9.05765147161365,
+      "L90_W1": 1.0208336399016598,
+      "observed_gap": -0.2945621503942624,
+      "covered": true
+    },
+    "east_asia": {
+      "n_tgt_tiles": 241,
+      "W1": 5.2900051703986275,
+      "L90_W1": 0.5962047943797252,
+      "observed_gap": -0.1826681093134992,
+      "covered": true
+    },
+    "south_asia": {
+      "n_tgt_tiles": 241,
+      "W1": 4.2981898980228594,
+      "L90_W1": 0.4844232362371446,
+      "observed_gap": -0.26249499188904013,
+      "covered": true
+    },
+    "ssa": {
+      "n_tgt_tiles": 184,
+      "W1": 4.089290591685529,
+      "L90_W1": 0.4608794467758708,
+      "observed_gap": -0.2740833599151346,
+      "covered": true
+    }
+  }
+}

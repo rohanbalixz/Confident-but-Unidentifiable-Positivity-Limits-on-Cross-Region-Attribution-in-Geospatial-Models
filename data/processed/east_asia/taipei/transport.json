@@ -1,0 +1,308 @@
+[
+  {
+    "tile_id": "taipei_00064_00064",
+    "city": "taipei",
+    "region": "east_asia",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      319445.79488927533,
+      2775999.9755743733,
+      351392.8666271169,
+      2807979.9384757406
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 1.4704763853645624,
+    "intersection_density": 4.8076171875,
+    "grid_entropy": 2.8847602319751946,
+    "osm_completeness": 0.26371612252568283
+  },
+  {
+    "tile_id": "taipei_00064_00128",
+    "city": "taipei",
+    "region": "east_asia",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      335419.3307581961,
+      2775999.9755743733,
+      367366.4024960378,
+      2807979.9384757406
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 2.020399964057077,
+    "intersection_density": 6.1181640625,
+    "grid_entropy": 2.888969100319783,
+    "osm_completeness": 0.36233974906034677
+  },
+  {
+    "tile_id": "taipei_00064_00192",
+    "city": "taipei",
+    "region": "east_asia",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      351392.8666271169,
+      2775999.9755743733,
+      383339.9383649586,
+      2807979.9384757406
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 1.3146712889835444,
+    "intersection_density": 3.201171875,
+    "grid_entropy": 2.8890330244794638,
+    "osm_completeness": 0.2357739424972999
+  },
+  {
+    "tile_id": "taipei_00064_00256",
+    "city": "taipei",
+    "region": "east_asia",
+    "i": 64,
+    "j": 256,
+    "bbox_utm": [
+      367366.4024960378,
+      2775999.9755743733,
+      399313.4742338794,
+      2807979.9384757406
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 0.532852327919478,
+    "intersection_density": 1.34375,
+    "grid_entropy": 2.8876250567485817,
+    "osm_completeness": 0.0955620581168803
+  },
+  {
+    "tile_id": "taipei_00128_00000",
+    "city": "taipei",
+    "region": "east_asia",
+    "i": 128,
+    "j": 0,
+    "bbox_utm": [
+      303472.2590203545,
+      2760009.99412369,
+      335419.3307581961,
+      2791989.9570250567
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 3.618250697366172,
+    "intersection_density": 11.341796875,
+    "grid_entropy": 2.875341149048569,
+    "osm_completeness": 0.6488992640291129
+  },
+  {
+    "tile_id": "taipei_00128_00064",
+    "city": "taipei",
+    "region": "east_asia",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      319445.79488927533,
+      2760009.99412369,
+      351392.8666271169,
+      2791989.9570250567
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 5.635545919495878,
+    "intersection_density": 20.0087890625,
+    "grid_entropy": 2.8844059315658708,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "taipei_00128_00128",
+    "city": "taipei",
+    "region": "east_asia",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      335419.3307581961,
+      2760009.99412369,
+      367366.4024960378,
+      2791989.9570250567
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 6.076993505934659,
+    "intersection_density": 22.6181640625,
+    "grid_entropy": 2.8767223331188108,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "taipei_00128_00192",
+    "city": "taipei",
+    "region": "east_asia",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      351392.8666271169,
+      2760009.99412369,
+      383339.9383649586,
+      2791989.9570250567
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 3.343785254525301,
+    "intersection_density": 10.7275390625,
+    "grid_entropy": 2.8739251788675815,
+    "osm_completeness": 0.5996764658436499
+  },
+  {
+    "tile_id": "taipei_00128_00256",
+    "city": "taipei",
+    "region": "east_asia",
+    "i": 128,
+    "j": 256,
+    "bbox_utm": [
+      367366.4024960378,
+      2760009.99412369,
+      399313.4742338794,
+      2791989.9570250567
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 1.0663582405038814,
+    "intersection_density": 1.849609375,
+    "grid_entropy": 2.889495728232753,
+    "osm_completeness": 0.19124133050206973
+  },
+  {
+    "tile_id": "taipei_00192_00000",
+    "city": "taipei",
+    "region": "east_asia",
+    "i": 192,
+    "j": 0,
+    "bbox_utm": [
+      303472.2590203545,
+      2744020.0126730064,
+      335419.3307581961,
+      2775999.9755743733
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 5.361381539054194,
+    "intersection_density": 16.1552734375,
+    "grid_entropy": 2.883699837649712,
+    "osm_completeness": 0.961513401325121
+  },
+  {
+    "tile_id": "taipei_00192_00064",
+    "city": "taipei",
+    "region": "east_asia",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      319445.79488927533,
+      2744020.0126730064,
+      351392.8666271169,
+      2775999.9755743733
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 5.536272929219534,
+    "intersection_density": 18.3310546875,
+    "grid_entropy": 2.8843920866443717,
+    "osm_completeness": 0.9928785288012043
+  },
+  {
+    "tile_id": "taipei_00192_00128",
+    "city": "taipei",
+    "region": "east_asia",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      335419.3307581961,
+      2744020.0126730064,
+      367366.4024960378,
+      2775999.9755743733
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 4.902257382580718,
+    "intersection_density": 17.9365234375,
+    "grid_entropy": 2.8728893827695883,
+    "osm_completeness": 0.879173797977433
+  },
+  {
+    "tile_id": "taipei_00192_00192",
+    "city": "taipei",
+    "region": "east_asia",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      351392.8666271169,
+      2744020.0126730064,
+      383339.9383649586,
+      2775999.9755743733
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 2.770416629618113,
+    "intersection_density": 8.6220703125,
+    "grid_entropy": 2.8673264176240867,
+    "osm_completeness": 0.4968481905694986
+  },
+  {
+    "tile_id": "taipei_00256_00000",
+    "city": "taipei",
+    "region": "east_asia",
+    "i": 256,
+    "j": 0,
+    "bbox_utm": [
+      303472.2590203545,
+      2728030.0312223225,
+      335419.3307581961,
+      2760009.99412369
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 2.7827292783630706,
+    "intersection_density": 6.4423828125,
+    "grid_entropy": 2.8873454053415277,
+    "osm_completeness": 0.49905634842729096
+  },
+  {
+    "tile_id": "taipei_00256_00064",
+    "city": "taipei",
+    "region": "east_asia",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      319445.79488927533,
+      2728030.0312223225,
+      351392.8666271169,
+      2760009.99412369
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 1.5492290851785386,
+    "intersection_density": 2.9638671875,
+    "grid_entropy": 2.886376053556022,
+    "osm_completeness": 0.27783967924517544
+  },
+  {
+    "tile_id": "taipei_00256_00192",
+    "city": "taipei",
+    "region": "east_asia",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      351392.8666271169,
+      2728030.0312223225,
+      383339.9383649586,
+      2760009.99412369
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 1.9777440011604426,
+    "intersection_density": 4.3095703125,
+    "grid_entropy": 2.8828348162963238,
+    "osm_completeness": 0.3546898029274743
+  },
+  {
+    "tile_id": "taipei_00256_00256",
+    "city": "taipei",
+    "region": "east_asia",
+    "i": 256,
+    "j": 256,
+    "bbox_utm": [
+      367366.4024960378,
+      2728030.0312223225,
+      399313.4742338794,
+      2760009.99412369
+    ],
+    "utm_crs": "EPSG:32651",
+    "road_density": 1.605646185201554,
+    "intersection_density": 3.8037109375,
+    "grid_entropy": 2.879611317163468,
+    "osm_completeness": 0.2879575560164672
+  }
+]

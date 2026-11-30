@@ -1,0 +1,573 @@
+{
+  "model": "cnn",
+  "reference_region": "conus",
+  "axes": [
+    "terrain",
+    "transport",
+    "settlement",
+    "all_Z"
+  ],
+  "rows": [
+    {
+      "model": "cnn",
+      "reference": "conus",
+      "region": "andes",
+      "axis": "terrain",
+      "pooled_gap": -0.2945621503942624,
+      "pooled_gap_ci": [
+        -0.34516354715200886,
+        -0.23680155428884986
+      ],
+      "overlap_frac_tgt": 0.09166666666666666,
+      "standardized_gap": -0.3991042761835025,
+      "standardized_gap_ci": [
+        -0.48939623543140937,
+        -0.1479436397012936
+      ],
+      "explained_share": -0.1885643472928498,
+      "explained_share_ci": [
+        -0.5177515149977999,
+        -0.052565161722056525
+      ],
+      "reliable_gcomp": false,
+      "L_critical_std_eucl": 0.14004053265474606,
+      "L_critical_mahalanobis": 0.08276861388413058,
+      "covered_at_std_eucl": 75,
+      "covered_at_mahalanobis": 75,
+      "verdict_at_L90": {
+        "std_euclidean": true,
+        "mahalanobis": true
+      },
+      "verdict_at_L95": {
+        "std_euclidean": true,
+        "mahalanobis": true
+      }
+    },
+    {
+      "model": "cnn",
+      "reference": "conus",
+      "region": "andes",
+      "axis": "transport",
+      "pooled_gap": -0.2945621503942624,
+      "pooled_gap_ci": [
+        -0.34516354715200886,
+        -0.23680155428884986
+      ],
+      "overlap_frac_tgt": 0.75,
+      "standardized_gap": -0.3606891097645138,
+      "standardized_gap_ci": [
+        -0.40583560943599045,
+        -0.3106037372350763
+      ],
+      "explained_share": -0.2267704266853354,
+      "explained_share_ci": [
+        -0.36203286774551735,
+        -0.12916258992980628
+      ],
+      "reliable_gcomp": true,
+      "L_critical_std_eucl": 0.34365856018982577,
+      "L_critical_mahalanobis": 0.0855284383866373,
+      "covered_at_std_eucl": 90,
+      "covered_at_mahalanobis": 75,
+      "verdict_at_L90": {
+        "std_euclidean": true,
+        "mahalanobis": true
+      },
+      "verdict_at_L95": {
+        "std_euclidean": true,
+        "mahalanobis": true
+      }
+    },
+    {
+      "model": "cnn",
+      "reference": "conus",
+      "region": "andes",
+      "axis": "settlement",
+      "pooled_gap": -0.2945621503942624,
+      "pooled_gap_ci": [
+        -0.34516354715200886,
+        -0.23680155428884986
+      ],
+      "overlap_frac_tgt": 0.975,
+      "standardized_gap": -0.4540077535920118,
+      "standardized_gap_ci": [
+        -0.5041991960039456,
+        -0.3861722404180246
+      ],
+      "explained_share": -0.5401143877114626,
+      "explained_share_ci": [
+        -0.6880990599156841,
+        -0.4432032899841734
+      ],
+      "reliable_gcomp": true,
+      "L_critical_std_eucl": 0.792857161795415,
+      "L_critical_mahalanobis": 0.6230083476890835,
+      "covered_at_std_eucl": 99,
+      "covered_at_mahalanobis": 99,
+      "verdict_at_L90": {
+        "std_euclidean": false,
+        "mahalanobis": false
+      },
+      "verdict_at_L95": {
+        "std_euclidean": false,
+        "mahalanobis": false
+      }
+    },
+    {
+      "model": "cnn",
+      "reference": "conus",
+      "region": "andes",
+      "axis": "all_Z",
+      "pooled_gap": -0.2945621503942624,
+      "pooled_gap_ci": [
+        -0.34516354715200886,
+        -0.23680155428884986
+      ],
+      "overlap_frac_tgt": 0.058333333333333334,
+      "standardized_gap": -0.43380468648181375,
+      "standardized_gap_ci": [
+        -0.5229835812251282,
+        -0.398133128584488
+      ],
+      "explained_share": -0.28699501985250186,
+      "explained_share_ci": [
+        -0.5296989573030882,
+        -0.17147249721113297
+      ],
+      "reliable_gcomp": false,
+      "L_critical_std_eucl": 0.0738045055929372,
+      "L_critical_mahalanobis": 0.033821423520677435,
+      "covered_at_std_eucl": 90,
+      "covered_at_mahalanobis": 75,
+      "verdict_at_L90": {
+        "std_euclidean": true,
+        "mahalanobis": true
+      },
+      "verdict_at_L95": {
+        "std_euclidean": true,
+        "mahalanobis": true
+      }
+    },
+    {
+      "model": "cnn",
+      "reference": "conus",
+      "region": "east_asia",
+      "axis": "terrain",
+      "pooled_gap": -0.1826681093134992,
+      "pooled_gap_ci": [
+        -0.27128852516271884,
+        -0.1107912229021577
+      ],
+      "overlap_frac_tgt": 0.7385892116182573,
+      "standardized_gap": -0.19400023912975745,
+      "standardized_gap_ci": [
+        -0.2809922792424212,
+        -0.12607459372366406
+      ],
+      "explained_share": -0.03996094537974654,
+      "explained_share_ci": [
+        -0.356235234865363,
+        0.16576107198192946
+      ],
+      "reliable_gcomp": true,
+      "L_critical_std_eucl": 0.4322335116353174,
+      "L_critical_mahalanobis": 0.14273711140674025,
+      "covered_at_std_eucl": 90,
+      "covered_at_mahalanobis": 75,
+      "verdict_at_L90": {
+        "std_euclidean": true,
+        "mahalanobis": true
+      },
+      "verdict_at_L95": {
+        "std_euclidean": true,
+        "mahalanobis": true
+      }
+    },
+    {
+      "model": "cnn",
+      "reference": "conus",
+      "region": "east_asia",
+      "axis": "transport",
+      "pooled_gap": -0.1826681093134992,
+      "pooled_gap_ci": [
+        -0.27128852516271884,
+        -0.1107912229021577
+      ],
+      "overlap_frac_tgt": 0.7427385892116183,
+      "standardized_gap": -0.10411585777228444,
+      "standardized_gap_ci": [
+        -0.19636225814102687,
+        -0.03976251179238995
+      ],
+      "explained_share": 0.22247609521494652,
+      "explained_share_ci": [
+        -0.07034779930722036,
+        0.547112283851703
+      ],
+      "reliable_gcomp": true,
+      "L_critical_std_eucl": 0.12231923571703482,
+      "L_critical_mahalanobis": 0.03485331661701686,
+      "covered_at_std_eucl": 75,
+      "covered_at_mahalanobis": 50,
+      "verdict_at_L90": {
+        "std_euclidean": true,
+        "mahalanobis": true
+      },
+      "verdict_at_L95": {
+        "std_euclidean": true,
+        "mahalanobis": true
+      }
+    },
+    {
+      "model": "cnn",
+      "reference": "conus",
+      "region": "east_asia",
+      "axis": "settlement",
+      "pooled_gap": -0.1826681093134992,
+      "pooled_gap_ci": [
+        -0.27128852516271884,
+        -0.1107912229021577
+      ],
+      "overlap_frac_tgt": 0.7676348547717843,
+      "standardized_gap": -0.27271467461782134,
+      "standardized_gap_ci": [
+        -0.3535764170133815,
+        -0.19654360693471468
+      ],
+      "explained_share": -0.5440134449328031,
+      "explained_share_ci": [
+        -0.894061766647041,
+        -0.3760943897026645
+      ],
+      "reliable_gcomp": true,
+      "L_critical_std_eucl": 0.39943420409413766,
+      "L_critical_mahalanobis": 0.28458009370961107,
+      "covered_at_std_eucl": 95,
+      "covered_at_mahalanobis": 95,
+      "verdict_at_L90": {
+        "std_euclidean": false,
+        "mahalanobis": false
+      },
+      "verdict_at_L95": {
+        "std_euclidean": true,
+        "mahalanobis": true
+      }
+    },
+    {
+      "model": "cnn",
+      "reference": "conus",
+      "region": "east_asia",
+      "axis": "all_Z",
+      "pooled_gap": -0.1826681093134992,
+      "pooled_gap_ci": [
+        -0.27128852516271884,
+        -0.1107912229021577
+      ],
+      "overlap_frac_tgt": 0.42323651452282157,
+      "standardized_gap": -0.17262315657389604,
+      "standardized_gap_ci": [
+        -0.2394299342017634,
+        -0.1299264769896898
+      ],
+      "explained_share": -0.1512657220147944,
+      "explained_share_ci": [
+        -0.524629074134187,
+        0.08682250938518979
+      ],
+      "reliable_gcomp": true,
+      "L_critical_std_eucl": 0.06962098617989085,
+      "L_critical_mahalanobis": 0.0208645903846849,
+      "covered_at_std_eucl": 90,
+      "covered_at_mahalanobis": 50,
+      "verdict_at_L90": {
+        "std_euclidean": true,
+        "mahalanobis": true
+      },
+      "verdict_at_L95": {
+        "std_euclidean": true,
+        "mahalanobis": true
+      }
+    },
+    {
+      "model": "cnn",
+      "reference": "conus",
+      "region": "south_asia",
+      "axis": "terrain",
+      "pooled_gap": -0.26249499188904013,
+      "pooled_gap_ci": [
+        -0.30181768160401395,
+        -0.21986560181140924
+      ],
+      "overlap_frac_tgt": 0.8215767634854771,
+      "standardized_gap": -0.3363586620990443,
+      "standardized_gap_ci": [
+        -0.41448449740479376,
+        -0.2592940625752223
+      ],
+      "explained_share": -0.29431433577489263,
+      "explained_share_ci": [
+        -0.45444143993298564,
+        -0.10574799354149778
+      ],
+      "reliable_gcomp": true,
+      "L_critical_std_eucl": 1.0630937833407503,
+      "L_critical_mahalanobis": 0.42979001452888044,
+      "covered_at_std_eucl": 99,
+      "covered_at_mahalanobis": 95,
+      "verdict_at_L90": {
+        "std_euclidean": false,
+        "mahalanobis": false
+      },
+      "verdict_at_L95": {
+        "std_euclidean": false,
+        "mahalanobis": true
+      }
+    },
+    {
+      "model": "cnn",
+      "reference": "conus",
+      "region": "south_asia",
+      "axis": "transport",
+      "pooled_gap": -0.26249499188904013,
+      "pooled_gap_ci": [
+        -0.30181768160401395,
+        -0.21986560181140924
+      ],
+      "overlap_frac_tgt": 0.6514522821576764,
+      "standardized_gap": -0.40205405558534235,
+      "standardized_gap_ci": [
+        -0.4482758308328603,
+        -0.35567813225143646
+      ],
+      "explained_share": -0.3292693930995272,
+      "explained_share_ci": [
+        -0.5036181422702523,
+        -0.2038430659894359
+      ],
+      "reliable_gcomp": true,
+      "L_critical_std_eucl": 0.15067459325935703,
+      "L_critical_mahalanobis": 0.040145688753567235,
+      "covered_at_std_eucl": 75,
+      "covered_at_mahalanobis": 50,
+      "verdict_at_L90": {
+        "std_euclidean": true,
+        "mahalanobis": true
+      },
+      "verdict_at_L95": {
+        "std_euclidean": true,
+        "mahalanobis": true
+      }
+    },
+    {
+      "model": "cnn",
+      "reference": "conus",
+      "region": "south_asia",
+      "axis": "settlement",
+      "pooled_gap": -0.26249499188904013,
+      "pooled_gap_ci": [
+        -0.30181768160401395,
+        -0.21986560181140924
+      ],
+      "overlap_frac_tgt": 0.9336099585062241,
+      "standardized_gap": -0.3792821027985345,
+      "standardized_gap_ci": [
+        -0.4140742184367837,
+        -0.34089194939347167
+      ],
+      "explained_share": -0.42477468985432415,
+      "explained_share_ci": [
+        -0.605133009927491,
+        -0.3007884090410422
+      ],
+      "reliable_gcomp": true,
+      "L_critical_std_eucl": 0.7633611504968172,
+      "L_critical_mahalanobis": 0.515909384012896,
+      "covered_at_std_eucl": 99,
+      "covered_at_mahalanobis": 99,
+      "verdict_at_L90": {
+        "std_euclidean": false,
+        "mahalanobis": false
+      },
+      "verdict_at_L95": {
+        "std_euclidean": false,
+        "mahalanobis": false
+      }
+    },
+    {
+      "model": "cnn",
+      "reference": "conus",
+      "region": "south_asia",
+      "axis": "all_Z",
+      "pooled_gap": -0.26249499188904013,
+      "pooled_gap_ci": [
+        -0.30181768160401395,
+        -0.21986560181140924
+      ],
+      "overlap_frac_tgt": 0.5020746887966805,
+      "standardized_gap": -0.37315880246051014,
+      "standardized_gap_ci": [
+        -0.4344589730393345,
+        -0.29656163315258816
+      ],
+      "explained_share": -0.21599073737191288,
+      "explained_share_ci": [
+        -0.31522676120092097,
+        -0.08555512817193468
+      ],
+      "reliable_gcomp": true,
+      "L_critical_std_eucl": 0.10004027565475263,
+      "L_critical_mahalanobis": 0.02672431471349767,
+      "covered_at_std_eucl": 90,
+      "covered_at_mahalanobis": 50,
+      "verdict_at_L90": {
+        "std_euclidean": true,
+        "mahalanobis": true
+      },
+      "verdict_at_L95": {
+        "std_euclidean": true,
+        "mahalanobis": true
+      }
+    },
+    {
+      "model": "cnn",
+      "reference": "conus",
+      "region": "ssa",
+      "axis": "terrain",
+      "pooled_gap": -0.2740833599151346,
+      "pooled_gap_ci": [
+        -0.33162788434082785,
+        -0.20818233682178203
+      ],
+      "overlap_frac_tgt": 0.782608695652174,
+      "standardized_gap": -0.2584831921837085,
+      "standardized_gap_ci": [
+        -0.3445030420540351,
+        -0.17431289072563635
+      ],
+      "explained_share": 0.01579389959453496,
+      "explained_share_ci": [
+        -0.10403671166832591,
+        0.15522360364454216
+      ],
+      "reliable_gcomp": true,
+      "L_critical_std_eucl": 0.6788961855175732,
+      "L_critical_mahalanobis": 0.1862581283043727,
+      "covered_at_std_eucl": 95,
+      "covered_at_mahalanobis": 90,
+      "verdict_at_L90": {
+        "std_euclidean": false,
+        "mahalanobis": true
+      },
+      "verdict_at_L95": {
+        "std_euclidean": true,
+        "mahalanobis": true
+      }
+    },
+    {
+      "model": "cnn",
+      "reference": "conus",
+      "region": "ssa",
+      "axis": "transport",
+      "pooled_gap": -0.2740833599151346,
+      "pooled_gap_ci": [
+        -0.33162788434082785,
+        -0.20818233682178203
+      ],
+      "overlap_frac_tgt": 0.6467391304347826,
+      "standardized_gap": -0.3269306356372653,
+      "standardized_gap_ci": [
+        -0.380886047545054,
+        -0.2715396229604686
+      ],
+      "explained_share": -0.15911052154999364,
+      "explained_share_ci": [
+        -0.3056746080049228,
+        -0.06267372720060066
+      ],
+      "reliable_gcomp": true,
+      "L_critical_std_eucl": 0.3272072708243088,
+      "L_critical_mahalanobis": 0.0933384365879284,
+      "covered_at_std_eucl": 90,
+      "covered_at_mahalanobis": 75,
+      "verdict_at_L90": {
+        "std_euclidean": true,
+        "mahalanobis": true
+      },
+      "verdict_at_L95": {
+        "std_euclidean": true,
+        "mahalanobis": true
+      }
+    },
+    {
+      "model": "cnn",
+      "reference": "conus",
+      "region": "ssa",
+      "axis": "settlement",
+      "pooled_gap": -0.2740833599151346,
+      "pooled_gap_ci": [
+        -0.33162788434082785,
+        -0.20818233682178203
+      ],
+      "overlap_frac_tgt": 0.8858695652173914,
+      "standardized_gap": -0.40196950540201437,
+      "standardized_gap_ci": [
+        -0.45821375277696985,
+        -0.3542825438433145
+      ],
+      "explained_share": -0.4817175162260372,
+      "explained_share_ci": [
+        -0.7488841164064525,
+        -0.3091949980969439
+      ],
+      "reliable_gcomp": true,
+      "L_critical_std_eucl": 0.6000399410046009,
+      "L_critical_mahalanobis": 0.4039479523158484,
+      "covered_at_std_eucl": 99,
+      "covered_at_mahalanobis": 99,
+      "verdict_at_L90": {
+        "std_euclidean": false,
+        "mahalanobis": false
+      },
+      "verdict_at_L95": {
+        "std_euclidean": false,
+        "mahalanobis": false
+      }
+    },
+    {
+      "model": "cnn",
+      "reference": "conus",
+      "region": "ssa",
+      "axis": "all_Z",
+      "pooled_gap": -0.2740833599151346,
+      "pooled_gap_ci": [
+        -0.33162788434082785,
+        -0.20818233682178203
+      ],
+      "overlap_frac_tgt": 0.44565217391304346,
+      "standardized_gap": -0.3342953465940091,
+      "standardized_gap_ci": [
+        -0.4165371102895476,
+        -0.2620570572762547
+      ],
+      "explained_share": -0.2914742358126824,
+      "explained_share_ci": [
+        -0.43012327815119017,
+        -0.18582764215475048
+      ],
+      "reliable_gcomp": true,
+      "L_critical_std_eucl": 0.11942540852533216,
+      "L_critical_mahalanobis": 0.04309738975445222,
+      "covered_at_std_eucl": 95,
+      "covered_at_mahalanobis": 75,
+      "verdict_at_L90": {
+        "std_euclidean": false,
+        "mahalanobis": true
+      },
+      "verdict_at_L95": {
+        "std_euclidean": true,
+        "mahalanobis": true
+      }
+    }
+  ],
+  "interpretation_note": "verdict_at_L90/L95: True if the observed gap is bounded by Lipschitz extrapolation under a Lipschitz constant at most L_90/L_95 of CONUS pairwise smoothness (i.e. the gap can be explained by smooth extrapolation without invoking an unobserved-U channel). Combine with explained_share + CIs from g-computation and overlap_frac_tgt positivity diagnostic for the full audit verdict."
+}

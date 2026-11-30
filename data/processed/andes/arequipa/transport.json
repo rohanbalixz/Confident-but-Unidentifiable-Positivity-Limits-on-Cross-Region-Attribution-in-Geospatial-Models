@@ -1,0 +1,74 @@
+[
+  {
+    "tile_id": "arequipa_00128_00128",
+    "city": "arequipa",
+    "region": "andes",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      208121.96023071537,
+      8176065.846004435,
+      240112.5228243959,
+      8208009.793450118
+    ],
+    "utm_crs": "EPSG:32719",
+    "road_density": 5.352528056708632,
+    "intersection_density": 33.55859375,
+    "grid_entropy": 2.873539095606111,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "arequipa_00128_00192",
+    "city": "arequipa",
+    "region": "andes",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      224117.24152755563,
+      8176065.846004435,
+      256107.8041212362,
+      8208009.793450118
+    ],
+    "utm_crs": "EPSG:32719",
+    "road_density": 3.4389549992698654,
+    "intersection_density": 22.87109375,
+    "grid_entropy": 2.8836502292055823,
+    "osm_completeness": 0.6831120783870049
+  },
+  {
+    "tile_id": "arequipa_00192_00128",
+    "city": "arequipa",
+    "region": "andes",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      208121.96023071537,
+      8160093.872281594,
+      240112.5228243959,
+      8192037.819727276
+    ],
+    "utm_crs": "EPSG:32719",
+    "road_density": 4.291591532761197,
+    "intersection_density": 25.8076171875,
+    "grid_entropy": 2.884513662677427,
+    "osm_completeness": 0.8524793177447796
+  },
+  {
+    "tile_id": "arequipa_00192_00192",
+    "city": "arequipa",
+    "region": "andes",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      224117.24152755563,
+      8160093.872281594,
+      256107.8041212362,
+      8192037.819727276
+    ],
+    "utm_crs": "EPSG:32719",
+    "road_density": 3.277808324077051,
+    "intersection_density": 20.6845703125,
+    "grid_entropy": 2.885322530987965,
+    "osm_completeness": 0.651101993858568
+  }
+]

@@ -1,0 +1,3567 @@
+{
+  "reference_region": "conus",
+  "metrics": {
+    "fom": [
+      {
+        "status": "ok",
+        "model": "cnn",
+        "metric": "fom",
+        "reference_region": "conus",
+        "target_region": "andes",
+        "n_ref": 500,
+        "n_tgt": 120,
+        "n_target_cities": 11,
+        "pooled_mean_ref": 0.580817825965774,
+        "pooled_mean_tgt": 0.2862556755715116,
+        "pooled_gap": -0.2945621503942624,
+        "pooled_gap_ci": [
+          -0.34516354715200886,
+          -0.23680155428884986
+        ],
+        "degenerate_small_gap": false,
+        "axes": {
+          "terrain": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 11,
+            "n_target_cities": 3,
+            "overlap_frac_tgt": 0.09166666666666666,
+            "ref_mean": 0.580817825965774,
+            "psi_hat": 0.6441352538456673,
+            "tgt_mean_insupport": 0.24503097766216478,
+            "standardized_gap": -0.3991042761835025,
+            "standardized_gap_ci": [
+              -0.48939623543140937,
+              -0.1479436397012936
+            ],
+            "explained_share": -0.1885643472928498,
+            "explained_share_ci": [
+              -0.5177515149977999,
+              -0.052565161722056525
+            ],
+            "reliable": false
+          },
+          "transport": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 90,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.75,
+            "ref_mean": 0.580817825965774,
+            "psi_hat": 0.6474917704486504,
+            "tgt_mean_insupport": 0.28680266068413657,
+            "standardized_gap": -0.3606891097645138,
+            "standardized_gap_ci": [
+              -0.40583560943599045,
+              -0.3106037372350763
+            ],
+            "explained_share": -0.2267704266853354,
+            "explained_share_ci": [
+              -0.36203286774551735,
+              -0.12916258992980628
+            ],
+            "reliable": true
+          },
+          "settlement": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 117,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.975,
+            "ref_mean": 0.580817825965774,
+            "psi_hat": 0.7400372461622087,
+            "tgt_mean_insupport": 0.2860294925701969,
+            "standardized_gap": -0.4540077535920118,
+            "standardized_gap_ci": [
+              -0.5041991960039456,
+              -0.3861722404180246
+            ],
+            "explained_share": -0.5401143877114626,
+            "explained_share_ci": [
+              -0.6880990599156841,
+              -0.4432032899841734
+            ],
+            "reliable": true
+          }
+        },
+        "all_Z": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 7,
+          "n_target_cities": 2,
+          "overlap_frac_tgt": 0.058333333333333334,
+          "ref_mean": 0.580817825965774,
+          "psi_hat": 0.677554629674016,
+          "tgt_mean_insupport": 0.24374994319220228,
+          "standardized_gap": -0.43380468648181375,
+          "standardized_gap_ci": [
+            -0.5229835812251282,
+            -0.398133128584488
+          ],
+          "explained_share": -0.28699501985250186,
+          "explained_share_ci": [
+            -0.5296989573030882,
+            -0.17147249721113297
+          ],
+          "reliable": false
+        },
+        "base_rate": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 96,
+          "n_target_cities": 11,
+          "overlap_frac_tgt": 0.8,
+          "ref_mean": 0.580817825965774,
+          "psi_hat": 0.665087210479571,
+          "tgt_mean_insupport": 0.2923853892030683,
+          "standardized_gap": -0.3727018212765027,
+          "standardized_gap_ci": [
+            -0.42100251083609136,
+            -0.3128037003301558
+          ],
+          "explained_share": -0.2921633414730176,
+          "explained_share_ci": [
+            -0.4092126156922548,
+            -0.20838759204116952
+          ],
+          "reliable": true
+        },
+        "base_plus_allZ": {
+          "status": "no_common_support",
+          "overlap_frac_tgt": 0.025,
+          "standardized_gap": null,
+          "explained_share": null,
+          "reliable": false
+        }
+      },
+      {
+        "status": "ok",
+        "model": "cnn",
+        "metric": "fom",
+        "reference_region": "conus",
+        "target_region": "east_asia",
+        "n_ref": 500,
+        "n_tgt": 241,
+        "n_target_cities": 11,
+        "pooled_mean_ref": 0.580817825965774,
+        "pooled_mean_tgt": 0.39814971665227483,
+        "pooled_gap": -0.1826681093134992,
+        "pooled_gap_ci": [
+          -0.27128852516271884,
+          -0.1107912229021577
+        ],
+        "degenerate_small_gap": false,
+        "axes": {
+          "terrain": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 178,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.7385892116182573,
+            "ref_mean": 0.580817825965774,
+            "psi_hat": 0.5882723683637014,
+            "tgt_mean_insupport": 0.394272129233944,
+            "standardized_gap": -0.19400023912975745,
+            "standardized_gap_ci": [
+              -0.2809922792424212,
+              -0.12607459372366406
+            ],
+            "explained_share": -0.03996094537974654,
+            "explained_share_ci": [
+              -0.356235234865363,
+              0.16576107198192946
+            ],
+            "reliable": true
+          },
+          "transport": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 179,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.7427385892116183,
+            "ref_mean": 0.580817825965774,
+            "psi_hat": 0.5510267297119089,
+            "tgt_mean_insupport": 0.4469108719396245,
+            "standardized_gap": -0.10411585777228444,
+            "standardized_gap_ci": [
+              -0.19636225814102687,
+              -0.03976251179238995
+            ],
+            "explained_share": 0.22247609521494652,
+            "explained_share_ci": [
+              -0.07034779930722036,
+              0.547112283851703
+            ],
+            "reliable": true
+          },
+          "settlement": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 185,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.7676348547717843,
+            "ref_mean": 0.580817825965774,
+            "psi_hat": 0.6769053633570215,
+            "tgt_mean_insupport": 0.4041906887392001,
+            "standardized_gap": -0.27271467461782134,
+            "standardized_gap_ci": [
+              -0.3535764170133815,
+              -0.19654360693471468
+            ],
+            "explained_share": -0.5440134449328031,
+            "explained_share_ci": [
+              -0.894061766647041,
+              -0.3760943897026645
+            ],
+            "reliable": true
+          }
+        },
+        "all_Z": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 102,
+          "n_target_cities": 10,
+          "overlap_frac_tgt": 0.42323651452282157,
+          "ref_mean": 0.580817825965774,
+          "psi_hat": 0.6034989202746757,
+          "tgt_mean_insupport": 0.4308757637007796,
+          "standardized_gap": -0.17262315657389604,
+          "standardized_gap_ci": [
+            -0.2394299342017634,
+            -0.1299264769896898
+          ],
+          "explained_share": -0.1512657220147944,
+          "explained_share_ci": [
+            -0.524629074134187,
+            0.08682250938518979
+          ],
+          "reliable": true
+        },
+        "base_rate": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 197,
+          "n_target_cities": 11,
+          "overlap_frac_tgt": 0.8174273858921162,
+          "ref_mean": 0.580817825965774,
+          "psi_hat": 0.6621901019001439,
+          "tgt_mean_insupport": 0.43647183078259943,
+          "standardized_gap": -0.2257182711175445,
+          "standardized_gap_ci": [
+            -0.29680562031365204,
+            -0.16539784883317263
+          ],
+          "explained_share": -0.5637307486855369,
+          "explained_share_ci": [
+            -1.1212779562794326,
+            -0.31878052799519063
+          ],
+          "reliable": true
+        },
+        "base_plus_allZ": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 98,
+          "n_target_cities": 8,
+          "overlap_frac_tgt": 0.4066390041493776,
+          "ref_mean": 0.580817825965774,
+          "psi_hat": 0.5895879638170732,
+          "tgt_mean_insupport": 0.4401258130990065,
+          "standardized_gap": -0.14946215071806673,
+          "standardized_gap_ci": [
+            -0.20551392928950388,
+            -0.1005696358645279
+          ],
+          "explained_share": -0.062335719509566984,
+          "explained_share_ci": [
+            -0.5033857406440999,
+            0.2391395827950533
+          ],
+          "reliable": true
+        }
+      },
+      {
+        "status": "ok",
+        "model": "cnn",
+        "metric": "fom",
+        "reference_region": "conus",
+        "target_region": "south_asia",
+        "n_ref": 500,
+        "n_tgt": 241,
+        "n_target_cities": 11,
+        "pooled_mean_ref": 0.580817825965774,
+        "pooled_mean_tgt": 0.3183228340767339,
+        "pooled_gap": -0.26249499188904013,
+        "pooled_gap_ci": [
+          -0.30181768160401395,
+          -0.21986560181140924
+        ],
+        "degenerate_small_gap": false,
+        "axes": {
+          "terrain": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 198,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.8215767634854771,
+            "ref_mean": 0.580817825965774,
+            "psi_hat": 0.6573024738457995,
+            "tgt_mean_insupport": 0.32094381174675524,
+            "standardized_gap": -0.3363586620990443,
+            "standardized_gap_ci": [
+              -0.41448449740479376,
+              -0.2592940625752223
+            ],
+            "explained_share": -0.29431433577489263,
+            "explained_share_ci": [
+              -0.45444143993298564,
+              -0.10574799354149778
+            ],
+            "reliable": true
+          },
+          "transport": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 157,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.6514522821576764,
+            "ref_mean": 0.580817825965774,
+            "psi_hat": 0.6804094479221799,
+            "tgt_mean_insupport": 0.2783553923368376,
+            "standardized_gap": -0.40205405558534235,
+            "standardized_gap_ci": [
+              -0.4482758308328603,
+              -0.35567813225143646
+            ],
+            "explained_share": -0.3292693930995272,
+            "explained_share_ci": [
+              -0.5036181422702523,
+              -0.2038430659894359
+            ],
+            "reliable": true
+          },
+          "settlement": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 225,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.9336099585062241,
+            "ref_mean": 0.580817825965774,
+            "psi_hat": 0.6938949593053731,
+            "tgt_mean_insupport": 0.3146128565068386,
+            "standardized_gap": -0.3792821027985345,
+            "standardized_gap_ci": [
+              -0.4140742184367837,
+              -0.34089194939347167
+            ],
+            "explained_share": -0.42477468985432415,
+            "explained_share_ci": [
+              -0.605133009927491,
+              -0.3007884090410422
+            ],
+            "reliable": true
+          }
+        },
+        "all_Z": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 121,
+          "n_target_cities": 11,
+          "overlap_frac_tgt": 0.5020746887966805,
+          "ref_mean": 0.580817825965774,
+          "psi_hat": 0.6471002756779006,
+          "tgt_mean_insupport": 0.2739414732173905,
+          "standardized_gap": -0.37315880246051014,
+          "standardized_gap_ci": [
+            -0.4344589730393345,
+            -0.29656163315258816
+          ],
+          "explained_share": -0.21599073737191288,
+          "explained_share_ci": [
+            -0.31522676120092097,
+            -0.08555512817193468
+          ],
+          "reliable": true
+        },
+        "base_rate": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 210,
+          "n_target_cities": 11,
+          "overlap_frac_tgt": 0.8713692946058091,
+          "ref_mean": 0.580817825965774,
+          "psi_hat": 0.64159066602607,
+          "tgt_mean_insupport": 0.317287390094106,
+          "standardized_gap": -0.32430327593196395,
+          "standardized_gap_ci": [
+            -0.35763741590364356,
+            -0.28621408264053205
+          ],
+          "explained_share": -0.2306103272636433,
+          "explained_share_ci": [
+            -0.3621175954912052,
+            -0.14431931062411502
+          ],
+          "reliable": true
+        },
+        "base_plus_allZ": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 120,
+          "n_target_cities": 11,
+          "overlap_frac_tgt": 0.4979253112033195,
+          "ref_mean": 0.580817825965774,
+          "psi_hat": 0.6455191410936173,
+          "tgt_mean_insupport": 0.27525271942544277,
+          "standardized_gap": -0.37026642166817453,
+          "standardized_gap_ci": [
+            -0.43268826068669614,
+            -0.29124626777857254
+          ],
+          "explained_share": -0.21174313998219363,
+          "explained_share_ci": [
+            -0.3086759885203531,
+            -0.07404488311147056
+          ],
+          "reliable": true
+        }
+      },
+      {
+        "status": "ok",
+        "model": "cnn",
+        "metric": "fom",
+        "reference_region": "conus",
+        "target_region": "ssa",
+        "n_ref": 500,
+        "n_tgt": 184,
+        "n_target_cities": 11,
+        "pooled_mean_ref": 0.580817825965774,
+        "pooled_mean_tgt": 0.3067344660506394,
+        "pooled_gap": -0.2740833599151346,
+        "pooled_gap_ci": [
+          -0.33162788434082785,
+          -0.20818233682178203
+        ],
+        "degenerate_small_gap": false,
+        "axes": {
+          "terrain": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 144,
+            "n_target_cities": 10,
+            "overlap_frac_tgt": 0.782608695652174,
+            "ref_mean": 0.580817825965774,
+            "psi_hat": 0.576669855756544,
+            "tgt_mean_insupport": 0.3181866635728354,
+            "standardized_gap": -0.2584831921837085,
+            "standardized_gap_ci": [
+              -0.3445030420540351,
+              -0.17431289072563635
+            ],
+            "explained_share": 0.01579389959453496,
+            "explained_share_ci": [
+              -0.10403671166832591,
+              0.15522360364454216
+            ],
+            "reliable": true
+          },
+          "transport": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 119,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.6467391304347826,
+            "ref_mean": 0.580817825965774,
+            "psi_hat": 0.6256954308013821,
+            "tgt_mean_insupport": 0.2987647951641168,
+            "standardized_gap": -0.3269306356372653,
+            "standardized_gap_ci": [
+              -0.380886047545054,
+              -0.2715396229604686
+            ],
+            "explained_share": -0.15911052154999364,
+            "explained_share_ci": [
+              -0.3056746080049228,
+              -0.06267372720060066
+            ],
+            "reliable": true
+          },
+          "settlement": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 163,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.8858695652173914,
+            "ref_mean": 0.580817825965774,
+            "psi_hat": 0.7115011374744757,
+            "tgt_mean_insupport": 0.30953163207246137,
+            "standardized_gap": -0.40196950540201437,
+            "standardized_gap_ci": [
+              -0.45821375277696985,
+              -0.3542825438433145
+            ],
+            "explained_share": -0.4817175162260372,
+            "explained_share_ci": [
+              -0.7488841164064525,
+              -0.3091949980969439
+            ],
+            "reliable": true
+          }
+        },
+        "all_Z": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 82,
+          "n_target_cities": 10,
+          "overlap_frac_tgt": 0.44565217391304346,
+          "ref_mean": 0.580817825965774,
+          "psi_hat": 0.6562653091460403,
+          "tgt_mean_insupport": 0.3219699625520312,
+          "standardized_gap": -0.3342953465940091,
+          "standardized_gap_ci": [
+            -0.4165371102895476,
+            -0.2620570572762547
+          ],
+          "explained_share": -0.2914742358126824,
+          "explained_share_ci": [
+            -0.43012327815119017,
+            -0.18582764215475048
+          ],
+          "reliable": true
+        },
+        "base_rate": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 140,
+          "n_target_cities": 11,
+          "overlap_frac_tgt": 0.7608695652173914,
+          "ref_mean": 0.580817825965774,
+          "psi_hat": 0.6504440743369746,
+          "tgt_mean_insupport": 0.32973253610144804,
+          "standardized_gap": -0.32071153823552656,
+          "standardized_gap_ci": [
+            -0.3803838270767763,
+            -0.2544315495065853
+          ],
+          "explained_share": -0.2773011848237829,
+          "explained_share_ci": [
+            -0.5324783067175796,
+            -0.14330324748494713
+          ],
+          "reliable": true
+        },
+        "base_plus_allZ": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 71,
+          "n_target_cities": 10,
+          "overlap_frac_tgt": 0.3858695652173913,
+          "ref_mean": 0.580817825965774,
+          "psi_hat": 0.6454720571476478,
+          "tgt_mean_insupport": 0.3374378020220307,
+          "standardized_gap": -0.30803425512561705,
+          "standardized_gap_ci": [
+            -0.3999993126480471,
+            -0.22132136511870606
+          ],
+          "explained_share": -0.2656513469520342,
+          "explained_share_ci": [
+            -0.38203569196075765,
+            -0.17281214005969947
+          ],
+          "reliable": true
+        }
+      },
+      {
+        "status": "ok",
+        "model": "unet",
+        "metric": "fom",
+        "reference_region": "conus",
+        "target_region": "andes",
+        "n_ref": 500,
+        "n_tgt": 120,
+        "n_target_cities": 11,
+        "pooled_mean_ref": 0.5582123718903703,
+        "pooled_mean_tgt": 0.28142562733889337,
+        "pooled_gap": -0.27678674455147695,
+        "pooled_gap_ci": [
+          -0.31980301184286253,
+          -0.23015674040006814
+        ],
+        "degenerate_small_gap": false,
+        "axes": {
+          "terrain": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 11,
+            "n_target_cities": 3,
+            "overlap_frac_tgt": 0.09166666666666666,
+            "ref_mean": 0.5582123718903703,
+            "psi_hat": 0.6016119893008525,
+            "tgt_mean_insupport": 0.25936172225045556,
+            "standardized_gap": -0.3422502670503969,
+            "standardized_gap_ci": [
+              -0.45207829147721157,
+              -0.11961679294446675
+            ],
+            "explained_share": -0.14522176030995537,
+            "explained_share_ci": [
+              -0.49624016250220004,
+              0.012830194053467185
+            ],
+            "reliable": false
+          },
+          "transport": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 90,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.75,
+            "ref_mean": 0.5582123718903703,
+            "psi_hat": 0.6382176632948554,
+            "tgt_mean_insupport": 0.27713296212968547,
+            "standardized_gap": -0.36108470116516994,
+            "standardized_gap_ci": [
+              -0.3944656060824893,
+              -0.32767517121368567
+            ],
+            "explained_share": -0.28463590226193647,
+            "explained_share_ci": [
+              -0.42412324381526056,
+              -0.18233753475802972
+            ],
+            "reliable": true
+          },
+          "settlement": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 117,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.975,
+            "ref_mean": 0.5582123718903703,
+            "psi_hat": 0.6875047678206069,
+            "tgt_mean_insupport": 0.280873668092373,
+            "standardized_gap": -0.40663109972823386,
+            "standardized_gap_ci": [
+              -0.4529833414478146,
+              -0.34685014310005546
+            ],
+            "explained_share": -0.466189515417971,
+            "explained_share_ci": [
+              -0.5820417606445735,
+              -0.3769022838457433
+            ],
+            "reliable": true
+          }
+        },
+        "all_Z": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 7,
+          "n_target_cities": 2,
+          "overlap_frac_tgt": 0.058333333333333334,
+          "ref_mean": 0.5582123718903703,
+          "psi_hat": 0.5532464817102284,
+          "tgt_mean_insupport": 0.26108702927246397,
+          "standardized_gap": -0.2921594524377644,
+          "standardized_gap_ci": [
+            -0.39019524862727056,
+            -0.25294513396196183
+          ],
+          "explained_share": 0.016713115536993776,
+          "explained_share_ci": [
+            -0.2875717412468234,
+            0.15492394028675255
+          ],
+          "reliable": false
+        },
+        "base_rate": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 96,
+          "n_target_cities": 11,
+          "overlap_frac_tgt": 0.8,
+          "ref_mean": 0.5582123718903703,
+          "psi_hat": 0.6376566246054189,
+          "tgt_mean_insupport": 0.28335948372067016,
+          "standardized_gap": -0.3542971408847488,
+          "standardized_gap_ci": [
+            -0.39587299190947417,
+            -0.3084262193945255
+          ],
+          "explained_share": -0.28904281575530694,
+          "explained_share_ci": [
+            -0.3873978210730347,
+            -0.21317167034343787
+          ],
+          "reliable": true
+        },
+        "base_plus_allZ": {
+          "status": "no_common_support",
+          "overlap_frac_tgt": 0.025,
+          "standardized_gap": null,
+          "explained_share": null,
+          "reliable": false
+        }
+      },
+      {
+        "status": "ok",
+        "model": "unet",
+        "metric": "fom",
+        "reference_region": "conus",
+        "target_region": "east_asia",
+        "n_ref": 500,
+        "n_tgt": 241,
+        "n_target_cities": 11,
+        "pooled_mean_ref": 0.5582123718903703,
+        "pooled_mean_tgt": 0.372427414722636,
+        "pooled_gap": -0.1857849571677343,
+        "pooled_gap_ci": [
+          -0.26443657061206965,
+          -0.12055462789585135
+        ],
+        "degenerate_small_gap": false,
+        "axes": {
+          "terrain": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 178,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.7385892116182573,
+            "ref_mean": 0.5582123718903703,
+            "psi_hat": 0.5593639459658216,
+            "tgt_mean_insupport": 0.36878541032320095,
+            "standardized_gap": -0.19057853564262067,
+            "standardized_gap_ci": [
+              -0.27253088191371366,
+              -0.12691953886188168
+            ],
+            "explained_share": -0.00607925115793488,
+            "explained_share_ci": [
+              -0.2882944718312372,
+              0.18910202592378253
+            ],
+            "reliable": true
+          },
+          "transport": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 179,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.7427385892116183,
+            "ref_mean": 0.5582123718903703,
+            "psi_hat": 0.5489356726175271,
+            "tgt_mean_insupport": 0.41415438321039466,
+            "standardized_gap": -0.1347812894071324,
+            "standardized_gap_ci": [
+              -0.22068207860336303,
+              -0.07654945199870826
+            ],
+            "explained_share": 0.0643955906773862,
+            "explained_share_ci": [
+              -0.21062019398705178,
+              0.3053071795901412
+            ],
+            "reliable": true
+          },
+          "settlement": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 185,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.7676348547717843,
+            "ref_mean": 0.5582123718903703,
+            "psi_hat": 0.6573065726161704,
+            "tgt_mean_insupport": 0.3725971967647555,
+            "standardized_gap": -0.2847093758514149,
+            "standardized_gap_ci": [
+              -0.349932025558501,
+              -0.21973454134748413
+            ],
+            "explained_share": -0.5338690689419022,
+            "explained_share_ci": [
+              -0.8453209042027044,
+              -0.3706429010159706
+            ],
+            "reliable": true
+          }
+        },
+        "all_Z": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 102,
+          "n_target_cities": 10,
+          "overlap_frac_tgt": 0.42323651452282157,
+          "ref_mean": 0.5582123718903703,
+          "psi_hat": 0.6015329998443881,
+          "tgt_mean_insupport": 0.39418024923156,
+          "standardized_gap": -0.20735275061282815,
+          "standardized_gap_ci": [
+            -0.26618445437896987,
+            -0.15552430136865397
+          ],
+          "explained_share": -0.26409844152370976,
+          "explained_share_ci": [
+            -0.6754940650624229,
+            0.016669444971583378
+          ],
+          "reliable": true
+        },
+        "base_rate": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 197,
+          "n_target_cities": 11,
+          "overlap_frac_tgt": 0.8174273858921162,
+          "ref_mean": 0.5582123718903703,
+          "psi_hat": 0.6305889327081688,
+          "tgt_mean_insupport": 0.4037940366972695,
+          "standardized_gap": -0.22679489601089936,
+          "standardized_gap_ci": [
+            -0.29166518553216797,
+            -0.17228786053725578
+          ],
+          "explained_share": -0.468704449683979,
+          "explained_share_ci": [
+            -0.8217008903779761,
+            -0.29437533771562174
+          ],
+          "reliable": true
+        },
+        "base_plus_allZ": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 98,
+          "n_target_cities": 8,
+          "overlap_frac_tgt": 0.4066390041493776,
+          "ref_mean": 0.5582123718903703,
+          "psi_hat": 0.5942910603924748,
+          "tgt_mean_insupport": 0.4021169918698314,
+          "standardized_gap": -0.1921740685226434,
+          "standardized_gap_ci": [
+            -0.24843164666450637,
+            -0.1309528292781585
+          ],
+          "explained_share": -0.23113232753818394,
+          "explained_share_ci": [
+            -0.6754923362848289,
+            0.10796391330723694
+          ],
+          "reliable": true
+        }
+      },
+      {
+        "status": "ok",
+        "model": "unet",
+        "metric": "fom",
+        "reference_region": "conus",
+        "target_region": "south_asia",
+        "n_ref": 500,
+        "n_tgt": 241,
+        "n_target_cities": 11,
+        "pooled_mean_ref": 0.5582123718903703,
+        "pooled_mean_tgt": 0.3079238124712908,
+        "pooled_gap": -0.2502885594190795,
+        "pooled_gap_ci": [
+          -0.2843673689449212,
+          -0.21678061005774818
+        ],
+        "degenerate_small_gap": false,
+        "axes": {
+          "terrain": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 198,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.8215767634854771,
+            "ref_mean": 0.5582123718903703,
+            "psi_hat": 0.6273878787295928,
+            "tgt_mean_insupport": 0.3111705689730626,
+            "standardized_gap": -0.3162173097565302,
+            "standardized_gap_ci": [
+              -0.3950552251657819,
+              -0.23492584551349374
+            ],
+            "explained_share": -0.28001539019846605,
+            "explained_share_ci": [
+              -0.46152627584650024,
+              -0.055422761857451874
+            ],
+            "reliable": true
+          },
+          "transport": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 157,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.6514522821576764,
+            "ref_mean": 0.5582123718903703,
+            "psi_hat": 0.659388564785556,
+            "tgt_mean_insupport": 0.2653819827745881,
+            "standardized_gap": -0.3940065820109679,
+            "standardized_gap_ci": [
+              -0.4360179430580444,
+              -0.3566030937780798
+            ],
+            "explained_share": -0.34551124697369295,
+            "explained_share_ci": [
+              -0.5154143225773895,
+              -0.21791932739116407
+            ],
+            "reliable": true
+          },
+          "settlement": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 225,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.9336099585062241,
+            "ref_mean": 0.5582123718903703,
+            "psi_hat": 0.6592735413252424,
+            "tgt_mean_insupport": 0.30233283733948446,
+            "standardized_gap": -0.35694070398575795,
+            "standardized_gap_ci": [
+              -0.3816696019117137,
+              -0.33037255610676797
+            ],
+            "explained_share": -0.3949560468454518,
+            "explained_share_ci": [
+              -0.5543806444926982,
+              -0.27638056540938577
+            ],
+            "reliable": true
+          }
+        },
+        "all_Z": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 121,
+          "n_target_cities": 11,
+          "overlap_frac_tgt": 0.5020746887966805,
+          "ref_mean": 0.5582123718903703,
+          "psi_hat": 0.6322426948222358,
+          "tgt_mean_insupport": 0.26150230337745023,
+          "standardized_gap": -0.3707403914447856,
+          "standardized_gap_ci": [
+            -0.42117559554458905,
+            -0.3071896823796113
+          ],
+          "explained_share": -0.24950391236434197,
+          "explained_share_ci": [
+            -0.3438947105469357,
+            -0.11343093113310798
+          ],
+          "reliable": true
+        },
+        "base_rate": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 210,
+          "n_target_cities": 11,
+          "overlap_frac_tgt": 0.8713692946058091,
+          "ref_mean": 0.5582123718903703,
+          "psi_hat": 0.6221832888531624,
+          "tgt_mean_insupport": 0.3031285384724615,
+          "standardized_gap": -0.3190547503807009,
+          "standardized_gap_ci": [
+            -0.34246036754776277,
+            -0.2928685909960355
+          ],
+          "explained_share": -0.25078389369344045,
+          "explained_share_ci": [
+            -0.3680609284129963,
+            -0.16505372556215317
+          ],
+          "reliable": true
+        },
+        "base_plus_allZ": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 120,
+          "n_target_cities": 11,
+          "overlap_frac_tgt": 0.4979253112033195,
+          "ref_mean": 0.5582123718903703,
+          "psi_hat": 0.642534682031925,
+          "tgt_mean_insupport": 0.26265398114831406,
+          "standardized_gap": -0.3798807008836109,
+          "standardized_gap_ci": [
+            -0.42922865057257714,
+            -0.3146823449140468
+          ],
+          "explained_share": -0.28529831255965116,
+          "explained_share_ci": [
+            -0.37490133244690377,
+            -0.1515389043051355
+          ],
+          "reliable": true
+        }
+      },
+      {
+        "status": "ok",
+        "model": "unet",
+        "metric": "fom",
+        "reference_region": "conus",
+        "target_region": "ssa",
+        "n_ref": 500,
+        "n_tgt": 184,
+        "n_target_cities": 11,
+        "pooled_mean_ref": 0.5582123718903703,
+        "pooled_mean_tgt": 0.3047845832124043,
+        "pooled_gap": -0.253427788677966,
+        "pooled_gap_ci": [
+          -0.3050176307179847,
+          -0.1930946815609812
+        ],
+        "degenerate_small_gap": false,
+        "axes": {
+          "terrain": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 144,
+            "n_target_cities": 10,
+            "overlap_frac_tgt": 0.782608695652174,
+            "ref_mean": 0.5582123718903703,
+            "psi_hat": 0.5567755286659514,
+            "tgt_mean_insupport": 0.31573100005138893,
+            "standardized_gap": -0.24104452861456244,
+            "standardized_gap_ci": [
+              -0.3262090187432517,
+              -0.16230781431652958
+            ],
+            "explained_share": 0.005925581884999718,
+            "explained_share_ci": [
+              -0.128321694705761,
+              0.1599055901873098
+            ],
+            "reliable": true
+          },
+          "transport": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 119,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.6467391304347826,
+            "ref_mean": 0.5582123718903703,
+            "psi_hat": 0.6199698198952595,
+            "tgt_mean_insupport": 0.2909194365610529,
+            "standardized_gap": -0.32905038333420655,
+            "standardized_gap_ci": [
+              -0.3758152132274084,
+              -0.28323958984833003
+            ],
+            "explained_share": -0.23104781250129588,
+            "explained_share_ci": [
+              -0.40645787292260666,
+              -0.1163674373116097
+            ],
+            "reliable": true
+          },
+          "settlement": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 163,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.8858695652173914,
+            "ref_mean": 0.5582123718903703,
+            "psi_hat": 0.6648681446701337,
+            "tgt_mean_insupport": 0.3051808480907939,
+            "standardized_gap": -0.3596872965793398,
+            "standardized_gap_ci": [
+              -0.4011159778510933,
+              -0.3186315514506519
+            ],
+            "explained_share": -0.42151179891816265,
+            "explained_share_ci": [
+              -0.6481860515529796,
+              -0.276587231227638
+            ],
+            "reliable": true
+          }
+        },
+        "all_Z": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 82,
+          "n_target_cities": 10,
+          "overlap_frac_tgt": 0.44565217391304346,
+          "ref_mean": 0.5582123718903703,
+          "psi_hat": 0.6304826433074374,
+          "tgt_mean_insupport": 0.3116542317729454,
+          "standardized_gap": -0.31882841153449204,
+          "standardized_gap_ci": [
+            -0.39690902970121916,
+            -0.2499462539897235
+          ],
+          "explained_share": -0.2931165500463619,
+          "explained_share_ci": [
+            -0.4281979186777955,
+            -0.17178671187864863
+          ],
+          "reliable": true
+        },
+        "base_rate": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 140,
+          "n_target_cities": 11,
+          "overlap_frac_tgt": 0.7608695652173914,
+          "ref_mean": 0.5582123718903703,
+          "psi_hat": 0.6237045574836302,
+          "tgt_mean_insupport": 0.31759334079748064,
+          "standardized_gap": -0.30611121668614955,
+          "standardized_gap_ci": [
+            -0.3525960491495549,
+            -0.2523136617696093
+          ],
+          "explained_share": -0.2721820684581552,
+          "explained_share_ci": [
+            -0.5084297869286036,
+            -0.15087432998356143
+          ],
+          "reliable": true
+        },
+        "base_plus_allZ": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 71,
+          "n_target_cities": 10,
+          "overlap_frac_tgt": 0.3858695652173913,
+          "ref_mean": 0.5582123718903703,
+          "psi_hat": 0.6259076063686487,
+          "tgt_mean_insupport": 0.32098796071706076,
+          "standardized_gap": -0.30491964565158797,
+          "standardized_gap_ci": [
+            -0.38405496325110966,
+            -0.23055154632056776
+          ],
+          "explained_share": -0.2853636948383957,
+          "explained_share_ci": [
+            -0.40704814460888006,
+            -0.18335399545342995
+          ],
+          "reliable": true
+        }
+      },
+      {
+        "status": "ok",
+        "model": "convlstm",
+        "metric": "fom",
+        "reference_region": "conus",
+        "target_region": "andes",
+        "n_ref": 500,
+        "n_tgt": 120,
+        "n_target_cities": 11,
+        "pooled_mean_ref": 0.3911668968108225,
+        "pooled_mean_tgt": 0.21856622707275838,
+        "pooled_gap": -0.17260066973806412,
+        "pooled_gap_ci": [
+          -0.19841506350328805,
+          -0.14513692376766898
+        ],
+        "degenerate_small_gap": false,
+        "axes": {
+          "terrain": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 11,
+            "n_target_cities": 3,
+            "overlap_frac_tgt": 0.09166666666666666,
+            "ref_mean": 0.3911668968108225,
+            "psi_hat": 0.4753883102086915,
+            "tgt_mean_insupport": 0.2162766153846384,
+            "standardized_gap": -0.25911169482405305,
+            "standardized_gap_ci": [
+              -0.34894930975696836,
+              -0.18202670493563344
+            ],
+            "explained_share": -0.48156714433223835,
+            "explained_share_ci": [
+              -1.0652603990942715,
+              -0.22347536705492785
+            ],
+            "reliable": false
+          },
+          "transport": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 90,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.75,
+            "ref_mean": 0.3911668968108225,
+            "psi_hat": 0.48076637049357324,
+            "tgt_mean_insupport": 0.2176390947795724,
+            "standardized_gap": -0.26312727571400085,
+            "standardized_gap_ci": [
+              -0.287874025488287,
+              -0.23033949596560677
+            ],
+            "explained_share": -0.5163407398349633,
+            "explained_share_ci": [
+              -0.7660218068241075,
+              -0.3432917517103079
+            ],
+            "reliable": true
+          },
+          "settlement": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 117,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.975,
+            "ref_mean": 0.3911668968108225,
+            "psi_hat": 0.5713172044013236,
+            "tgt_mean_insupport": 0.21837615706852262,
+            "standardized_gap": -0.35294104733280096,
+            "standardized_gap_ci": [
+              -0.37425024136115925,
+              -0.32917621146197207
+            ],
+            "explained_share": -1.0425923742162182,
+            "explained_share_ci": [
+              -1.3301378559191703,
+              -0.8466964912925871
+            ],
+            "reliable": true
+          }
+        },
+        "all_Z": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 7,
+          "n_target_cities": 2,
+          "overlap_frac_tgt": 0.058333333333333334,
+          "ref_mean": 0.3911668968108225,
+          "psi_hat": 0.5587041221430057,
+          "tgt_mean_insupport": 0.23093512905832964,
+          "standardized_gap": -0.32776899308467605,
+          "standardized_gap_ci": [
+            -0.4410967530637833,
+            -0.28243788909303313
+          ],
+          "explained_share": -1.0455930661076829,
+          "explained_share_ci": [
+            -1.58599633514021,
+            -0.7549933753002349
+          ],
+          "reliable": false
+        },
+        "base_rate": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 96,
+          "n_target_cities": 11,
+          "overlap_frac_tgt": 0.8,
+          "ref_mean": 0.3911668968108225,
+          "psi_hat": 0.4745167840103612,
+          "tgt_mean_insupport": 0.220034607073843,
+          "standardized_gap": -0.2544821769365182,
+          "standardized_gap_ci": [
+            -0.27905040646338275,
+            -0.22712485316616507
+          ],
+          "explained_share": -0.4870494476971159,
+          "explained_share_ci": [
+            -0.7025622366045563,
+            -0.34210460602436366
+          ],
+          "reliable": true
+        },
+        "base_plus_allZ": {
+          "status": "no_common_support",
+          "overlap_frac_tgt": 0.025,
+          "standardized_gap": null,
+          "explained_share": null,
+          "reliable": false
+        }
+      },
+      {
+        "status": "ok",
+        "model": "convlstm",
+        "metric": "fom",
+        "reference_region": "conus",
+        "target_region": "east_asia",
+        "n_ref": 500,
+        "n_tgt": 241,
+        "n_target_cities": 11,
+        "pooled_mean_ref": 0.3911668968108225,
+        "pooled_mean_tgt": 0.2828899405075105,
+        "pooled_gap": -0.10827695630331202,
+        "pooled_gap_ci": [
+          -0.1599878592491685,
+          -0.06118196703229742
+        ],
+        "degenerate_small_gap": false,
+        "axes": {
+          "terrain": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 178,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.7385892116182573,
+            "ref_mean": 0.3911668968108225,
+            "psi_hat": 0.4135111234271171,
+            "tgt_mean_insupport": 0.2791102488977864,
+            "standardized_gap": -0.1344008745293307,
+            "standardized_gap_ci": [
+              -0.1941352764155697,
+              -0.0798020879452264
+            ],
+            "explained_share": -0.19940116925178145,
+            "explained_share_ci": [
+              -0.8062672304579931,
+              0.1517005808164632
+            ],
+            "reliable": true
+          },
+          "transport": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 179,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.7427385892116183,
+            "ref_mean": 0.3911668968108225,
+            "psi_hat": 0.37222489313868723,
+            "tgt_mean_insupport": 0.30042645823558606,
+            "standardized_gap": -0.07179843490310117,
+            "standardized_gap_ci": [
+              -0.14600854484947867,
+              -0.011984519010330975
+            ],
+            "explained_share": 0.20874930702951938,
+            "explained_share_ci": [
+              -0.22508842692387618,
+              0.722678599593345
+            ],
+            "reliable": true
+          },
+          "settlement": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 185,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.7676348547717843,
+            "ref_mean": 0.3911668968108225,
+            "psi_hat": 0.4791971685116821,
+            "tgt_mean_insupport": 0.2721861046776743,
+            "standardized_gap": -0.2070110638340078,
+            "standardized_gap_ci": [
+              -0.26072587287291943,
+              -0.148940418607756
+            ],
+            "explained_share": -0.7398696051909561,
+            "explained_share_ci": [
+              -1.316450370472714,
+              -0.49618626144656175
+            ],
+            "reliable": true
+          }
+        },
+        "all_Z": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 102,
+          "n_target_cities": 10,
+          "overlap_frac_tgt": 0.42323651452282157,
+          "ref_mean": 0.3911668968108225,
+          "psi_hat": 0.4613037325559331,
+          "tgt_mean_insupport": 0.27442691892060056,
+          "standardized_gap": -0.18687681363533254,
+          "standardized_gap_ci": [
+            -0.24452187509036424,
+            -0.1318026636860666
+          ],
+          "explained_share": -0.6007953488826658,
+          "explained_share_ci": [
+            -1.2066125631675497,
+            -0.21734806004360196
+          ],
+          "reliable": true
+        },
+        "base_rate": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 197,
+          "n_target_cities": 11,
+          "overlap_frac_tgt": 0.8174273858921162,
+          "ref_mean": 0.3911668968108225,
+          "psi_hat": 0.46510294933939167,
+          "tgt_mean_insupport": 0.29494018600948135,
+          "standardized_gap": -0.17016276332991032,
+          "standardized_gap_ci": [
+            -0.21393780547101018,
+            -0.12785193631302208
+          ],
+          "explained_share": -0.7683526945154472,
+          "explained_share_ci": [
+            -2.0001008842913484,
+            -0.3836454357533061
+          ],
+          "reliable": true
+        },
+        "base_plus_allZ": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 98,
+          "n_target_cities": 8,
+          "overlap_frac_tgt": 0.4066390041493776,
+          "ref_mean": 0.3911668968108225,
+          "psi_hat": 0.45530454196730613,
+          "tgt_mean_insupport": 0.2782458674084775,
+          "standardized_gap": -0.17705867455882862,
+          "standardized_gap_ci": [
+            -0.23559041337535064,
+            -0.11386757973535058
+          ],
+          "explained_share": -0.5679867204181872,
+          "explained_share_ci": [
+            -1.2924184987298117,
+            -0.13215179825440088
+          ],
+          "reliable": true
+        }
+      },
+      {
+        "status": "ok",
+        "model": "convlstm",
+        "metric": "fom",
+        "reference_region": "conus",
+        "target_region": "south_asia",
+        "n_ref": 500,
+        "n_tgt": 241,
+        "n_target_cities": 11,
+        "pooled_mean_ref": 0.3911668968108225,
+        "pooled_mean_tgt": 0.2185645695484738,
+        "pooled_gap": -0.1726023272623487,
+        "pooled_gap_ci": [
+          -0.19839776613534213,
+          -0.14463650721561644
+        ],
+        "degenerate_small_gap": false,
+        "axes": {
+          "terrain": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 198,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.8215767634854771,
+            "ref_mean": 0.3911668968108225,
+            "psi_hat": 0.4587430149332198,
+            "tgt_mean_insupport": 0.22191128019861375,
+            "standardized_gap": -0.23683173473460603,
+            "standardized_gap_ci": [
+              -0.2853016274805765,
+              -0.18048113994934786
+            ],
+            "explained_share": -0.39925480450805245,
+            "explained_share_ci": [
+              -0.6277507086514851,
+              -0.1330556497587304
+            ],
+            "reliable": true
+          },
+          "transport": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 157,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.6514522821576764,
+            "ref_mean": 0.3911668968108225,
+            "psi_hat": 0.48440070505406174,
+            "tgt_mean_insupport": 0.1779745863152082,
+            "standardized_gap": -0.3064261187388535,
+            "standardized_gap_ci": [
+              -0.3436567413740086,
+              -0.272643292515281
+            ],
+            "explained_share": -0.43732256583971496,
+            "explained_share_ci": [
+              -0.6510170612624872,
+              -0.27673438274955847
+            ],
+            "reliable": true
+          },
+          "settlement": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 225,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.9336099585062241,
+            "ref_mean": 0.3911668968108225,
+            "psi_hat": 0.5087563053864388,
+            "tgt_mean_insupport": 0.21316855695577216,
+            "standardized_gap": -0.2955877484306666,
+            "standardized_gap_ci": [
+              -0.31577917715854065,
+              -0.27016041834399324
+            ],
+            "explained_share": -0.6606208163029669,
+            "explained_share_ci": [
+              -0.9480154450166379,
+              -0.4756632384208397
+            ],
+            "reliable": true
+          }
+        },
+        "all_Z": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 121,
+          "n_target_cities": 11,
+          "overlap_frac_tgt": 0.5020746887966805,
+          "ref_mean": 0.3911668968108225,
+          "psi_hat": 0.47054189653359735,
+          "tgt_mean_insupport": 0.17456550262583514,
+          "standardized_gap": -0.2959763939077622,
+          "standardized_gap_ci": [
+            -0.3253739859792472,
+            -0.25356282897646953
+          ],
+          "explained_share": -0.3664565503903683,
+          "explained_share_ci": [
+            -0.4849333538326973,
+            -0.23481558628596685
+          ],
+          "reliable": true
+        },
+        "base_rate": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 210,
+          "n_target_cities": 11,
+          "overlap_frac_tgt": 0.8713692946058091,
+          "ref_mean": 0.3911668968108225,
+          "psi_hat": 0.4491500495573164,
+          "tgt_mean_insupport": 0.21025017072555854,
+          "standardized_gap": -0.23889987883175787,
+          "standardized_gap_ci": [
+            -0.2568824953424169,
+            -0.2143690667406428
+          ],
+          "explained_share": -0.32049636316747804,
+          "explained_share_ci": [
+            -0.5033857502695366,
+            -0.19927441459106235
+          ],
+          "reliable": true
+        },
+        "base_plus_allZ": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 120,
+          "n_target_cities": 11,
+          "overlap_frac_tgt": 0.4979253112033195,
+          "ref_mean": 0.3911668968108225,
+          "psi_hat": 0.4690897048306495,
+          "tgt_mean_insupport": 0.1750215530682064,
+          "standardized_gap": -0.29406815176244305,
+          "standardized_gap_ci": [
+            -0.3273466747423984,
+            -0.24505856932344006
+          ],
+          "explained_share": -0.3605111573100402,
+          "explained_share_ci": [
+            -0.49610906081186046,
+            -0.2023566002341018
+          ],
+          "reliable": true
+        }
+      },
+      {
+        "status": "ok",
+        "model": "convlstm",
+        "metric": "fom",
+        "reference_region": "conus",
+        "target_region": "ssa",
+        "n_ref": 500,
+        "n_tgt": 184,
+        "n_target_cities": 11,
+        "pooled_mean_ref": 0.3911668968108225,
+        "pooled_mean_tgt": 0.19666627968816158,
+        "pooled_gap": -0.19450061712266092,
+        "pooled_gap_ci": [
+          -0.23435717366662095,
+          -0.1492895897802282
+        ],
+        "degenerate_small_gap": false,
+        "axes": {
+          "terrain": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 144,
+            "n_target_cities": 10,
+            "overlap_frac_tgt": 0.782608695652174,
+            "ref_mean": 0.3911668968108225,
+            "psi_hat": 0.396208897076307,
+            "tgt_mean_insupport": 0.2071030928117531,
+            "standardized_gap": -0.18910580426455392,
+            "standardized_gap_ci": [
+              -0.25900482411219283,
+              -0.12224707136293306
+            ],
+            "explained_share": -0.027392676647658577,
+            "explained_share_ci": [
+              -0.21042192925565878,
+              0.1685791189873464
+            ],
+            "reliable": true
+          },
+          "transport": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 119,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.6467391304347826,
+            "ref_mean": 0.3911668968108225,
+            "psi_hat": 0.46632967263155845,
+            "tgt_mean_insupport": 0.17734764599624178,
+            "standardized_gap": -0.2889820266353167,
+            "standardized_gap_ci": [
+              -0.32459296229807016,
+              -0.2558430404278357
+            ],
+            "explained_share": -0.35152483012820684,
+            "explained_share_ci": [
+              -0.5892535293818707,
+              -0.19032930193741388
+            ],
+            "reliable": true
+          },
+          "settlement": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 163,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.8858695652173914,
+            "ref_mean": 0.3911668968108225,
+            "psi_hat": 0.5355225555958577,
+            "tgt_mean_insupport": 0.1945744861292784,
+            "standardized_gap": -0.3409480694665793,
+            "standardized_gap_ci": [
+              -0.3813978101487613,
+              -0.31060241351087736
+            ],
+            "explained_share": -0.7342890719157714,
+            "explained_share_ci": [
+              -1.2289208651768173,
+              -0.43499447866585805
+            ],
+            "reliable": true
+          }
+        },
+        "all_Z": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 82,
+          "n_target_cities": 10,
+          "overlap_frac_tgt": 0.44565217391304346,
+          "ref_mean": 0.3911668968108225,
+          "psi_hat": 0.5102785426814685,
+          "tgt_mean_insupport": 0.19319547949984342,
+          "standardized_gap": -0.31708306318162516,
+          "standardized_gap_ci": [
+            -0.3753598619307786,
+            -0.269389354278016
+          ],
+          "explained_share": -0.6016608230042729,
+          "explained_share_ci": [
+            -0.8276430788085345,
+            -0.43923387700713395
+          ],
+          "reliable": true
+        },
+        "base_rate": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 140,
+          "n_target_cities": 11,
+          "overlap_frac_tgt": 0.7608695652173914,
+          "ref_mean": 0.3911668968108225,
+          "psi_hat": 0.45946246711309896,
+          "tgt_mean_insupport": 0.19890086917860497,
+          "standardized_gap": -0.26056159793449396,
+          "standardized_gap_ci": [
+            -0.3029893618144118,
+            -0.21468197549700843
+          ],
+          "explained_share": -0.35521392491094633,
+          "explained_share_ci": [
+            -0.6438742166926917,
+            -0.18387237450620006
+          ],
+          "reliable": true
+        },
+        "base_plus_allZ": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 71,
+          "n_target_cities": 10,
+          "overlap_frac_tgt": 0.3858695652173913,
+          "ref_mean": 0.3911668968108225,
+          "psi_hat": 0.5119724080644744,
+          "tgt_mean_insupport": 0.1951085408347909,
+          "standardized_gap": -0.3168638672296835,
+          "standardized_gap_ci": [
+            -0.3812274886965229,
+            -0.26079232527388824
+          ],
+          "explained_share": -0.616171193786918,
+          "explained_share_ci": [
+            -0.8699204318756962,
+            -0.45175946170122677
+          ],
+          "reliable": true
+        }
+      }
+    ],
+    "mse": [
+      {
+        "status": "ok",
+        "model": "cnn",
+        "metric": "mse",
+        "reference_region": "conus",
+        "target_region": "andes",
+        "n_ref": 500,
+        "n_tgt": 120,
+        "n_target_cities": 11,
+        "pooled_mean_ref": 8.362331651733256e-05,
+        "pooled_mean_tgt": 0.003437290824755716,
+        "pooled_gap": 0.0033536675082383835,
+        "pooled_gap_ci": [
+          0.0024833981066261493,
+          0.004263123587219151
+        ],
+        "degenerate_small_gap": false,
+        "axes": {
+          "terrain": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 11,
+            "n_target_cities": 3,
+            "overlap_frac_tgt": 0.09166666666666666,
+            "ref_mean": 8.362331651733256e-05,
+            "psi_hat": 0.00022263160728135554,
+            "tgt_mean_insupport": 0.002871164417063648,
+            "standardized_gap": 0.0026485328097822928,
+            "standardized_gap_ci": [
+              0.0019157152180335167,
+              0.005641277684495363
+            ],
+            "explained_share": 0.049867709838172236,
+            "explained_share_ci": [
+              0.03331036440362066,
+              0.06456217392025405
+            ],
+            "reliable": false
+          },
+          "transport": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 90,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.75,
+            "ref_mean": 8.362331651733256e-05,
+            "psi_hat": 0.00012371417269806437,
+            "tgt_mean_insupport": 0.0034907172705667716,
+            "standardized_gap": 0.0033670030978687074,
+            "standardized_gap_ci": [
+              0.0025553400639457408,
+              0.004262428658003398
+            ],
+            "explained_share": 0.01176687720427626,
+            "explained_share_ci": [
+              0.0027144963502938827,
+              0.02528851473970856
+            ],
+            "reliable": true
+          },
+          "settlement": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 117,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.975,
+            "ref_mean": 8.362331651733256e-05,
+            "psi_hat": 0.0002090521772333253,
+            "tgt_mean_insupport": 0.0034322844217252783,
+            "standardized_gap": 0.003223232244491953,
+            "standardized_gap_ci": [
+              0.0023526106141223873,
+              0.004210515765448134
+            ],
+            "explained_share": 0.03745642117111276,
+            "explained_share_ci": [
+              0.02688960104348324,
+              0.051934621788846495
+            ],
+            "reliable": true
+          }
+        },
+        "all_Z": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 7,
+          "n_target_cities": 2,
+          "overlap_frac_tgt": 0.058333333333333334,
+          "ref_mean": 8.362331651733256e-05,
+          "psi_hat": 0.0001809283612781413,
+          "tgt_mean_insupport": 0.002694419402229999,
+          "standardized_gap": 0.0025134910409518574,
+          "standardized_gap_ci": [
+            0.0021217802437833067,
+            0.0034927680338732343
+          ],
+          "explained_share": 0.03727025840635404,
+          "explained_share_ci": [
+            0.02655833786127928,
+            0.04568197787141955
+          ],
+          "reliable": false
+        },
+        "base_rate": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 96,
+          "n_target_cities": 11,
+          "overlap_frac_tgt": 0.8,
+          "ref_mean": 8.362331651733256e-05,
+          "psi_hat": 0.00016629979722402092,
+          "tgt_mean_insupport": 0.003476152813770265,
+          "standardized_gap": 0.003309853016546244,
+          "standardized_gap_ci": [
+            0.0025142761324072555,
+            0.004229748161489257
+          ],
+          "explained_share": 0.024370158247300377,
+          "explained_share_ci": [
+            0.018086266130622444,
+            0.03341968284591452
+          ],
+          "reliable": true
+        },
+        "base_plus_allZ": {
+          "status": "no_common_support",
+          "overlap_frac_tgt": 0.025,
+          "standardized_gap": null,
+          "explained_share": null,
+          "reliable": false
+        }
+      },
+      {
+        "status": "ok",
+        "model": "cnn",
+        "metric": "mse",
+        "reference_region": "conus",
+        "target_region": "east_asia",
+        "n_ref": 500,
+        "n_tgt": 241,
+        "n_target_cities": 11,
+        "pooled_mean_ref": 8.362331651733256e-05,
+        "pooled_mean_tgt": 0.017611984458183908,
+        "pooled_gap": 0.017528361141666577,
+        "pooled_gap_ci": [
+          0.007589647115498175,
+          0.03176631575412598
+        ],
+        "degenerate_small_gap": false,
+        "axes": {
+          "terrain": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 178,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.7385892116182573,
+            "ref_mean": 8.362331651733256e-05,
+            "psi_hat": 0.00012639128604851908,
+            "tgt_mean_insupport": 0.019592214110202753,
+            "standardized_gap": 0.019465822824154235,
+            "standardized_gap_ci": [
+              0.007675007811981436,
+              0.036054172321923025
+            ],
+            "explained_share": 0.0021922633973659304,
+            "explained_share_ci": [
+              0.0006865885989009201,
+              0.0070028765696201496
+            ],
+            "reliable": true
+          },
+          "transport": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 179,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.7427385892116183,
+            "ref_mean": 8.362331651733256e-05,
+            "psi_hat": 6.478557885151157e-05,
+            "tgt_mean_insupport": 0.009024284785228402,
+            "standardized_gap": 0.00895949920637689,
+            "standardized_gap_ci": [
+              0.007580044060490438,
+              0.010654166328022713
+            ],
+            "explained_share": -0.0021069735982897843,
+            "explained_share_ci": [
+              -0.004801611187562497,
+              0.00022033724077733053
+            ],
+            "reliable": true
+          },
+          "settlement": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 185,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.7676348547717843,
+            "ref_mean": 8.362331651733256e-05,
+            "psi_hat": 0.00015747764665625293,
+            "tgt_mean_insupport": 0.011596709833404904,
+            "standardized_gap": 0.011439232186748652,
+            "standardized_gap_ci": [
+              0.007189368454602587,
+              0.019247783680007364
+            ],
+            "explained_share": 0.006414815873275138,
+            "explained_share_ci": [
+              0.00385182119584357,
+              0.010351864378645154
+            ],
+            "reliable": true
+          }
+        },
+        "all_Z": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 102,
+          "n_target_cities": 10,
+          "overlap_frac_tgt": 0.42323651452282157,
+          "ref_mean": 8.362331651733256e-05,
+          "psi_hat": 0.00014660540962360482,
+          "tgt_mean_insupport": 0.00899826604233799,
+          "standardized_gap": 0.008851660632714385,
+          "standardized_gap_ci": [
+            0.007435083682868657,
+            0.011961337939361974
+          ],
+          "explained_share": 0.007065015956707822,
+          "explained_share_ci": [
+            0.004118349387092596,
+            0.010221669540945525
+          ],
+          "reliable": true
+        },
+        "base_rate": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 197,
+          "n_target_cities": 11,
+          "overlap_frac_tgt": 0.8174273858921162,
+          "ref_mean": 8.362331651733256e-05,
+          "psi_hat": 0.00017168086283636609,
+          "tgt_mean_insupport": 0.009730869858067124,
+          "standardized_gap": 0.009559188995230759,
+          "standardized_gap_ci": [
+            0.00747064935438341,
+            0.012647468535877194
+          ],
+          "explained_share": 0.009127738773936987,
+          "explained_share_ci": [
+            0.0067141081343888515,
+            0.01142003932572882
+          ],
+          "reliable": true
+        },
+        "base_plus_allZ": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 98,
+          "n_target_cities": 8,
+          "overlap_frac_tgt": 0.4066390041493776,
+          "ref_mean": 8.362331651733256e-05,
+          "psi_hat": 0.00013617303664029682,
+          "tgt_mean_insupport": 0.00803955669552848,
+          "standardized_gap": 0.007903383658888184,
+          "standardized_gap_ci": [
+            0.007008264781832181,
+            0.009273179076990877
+          ],
+          "explained_share": 0.006605098059468131,
+          "explained_share_ci": [
+            0.00371029536294967,
+            0.010312913505402074
+          ],
+          "reliable": true
+        }
+      },
+      {
+        "status": "ok",
+        "model": "cnn",
+        "metric": "mse",
+        "reference_region": "conus",
+        "target_region": "south_asia",
+        "n_ref": 500,
+        "n_tgt": 241,
+        "n_target_cities": 11,
+        "pooled_mean_ref": 8.362331651733256e-05,
+        "pooled_mean_tgt": 0.00626803996163146,
+        "pooled_gap": 0.006184416645114127,
+        "pooled_gap_ci": [
+          0.005200114481709424,
+          0.007059413091636833
+        ],
+        "degenerate_small_gap": false,
+        "axes": {
+          "terrain": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 198,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.8215767634854771,
+            "ref_mean": 8.362331651733256e-05,
+            "psi_hat": 0.0001275116892753679,
+            "tgt_mean_insupport": 0.006242439901630272,
+            "standardized_gap": 0.006114928212354904,
+            "standardized_gap_ci": [
+              0.005059100540856741,
+              0.0071721681545267165
+            ],
+            "explained_share": 0.007126104853345055,
+            "explained_share_ci": [
+              0.004916713327813282,
+              0.00934294322374268
+            ],
+            "reliable": true
+          },
+          "transport": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 157,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.6514522821576764,
+            "ref_mean": 8.362331651733256e-05,
+            "psi_hat": 0.00010808469119128355,
+            "tgt_mean_insupport": 0.0055879044908567505,
+            "standardized_gap": 0.005479819799665467,
+            "standardized_gap_ci": [
+              0.004685554426091692,
+              0.006272557404893175
+            ],
+            "explained_share": 0.004444063429751417,
+            "explained_share_ci": [
+              0.000645999845725176,
+              0.008196479344741258
+            ],
+            "reliable": true
+          },
+          "settlement": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 225,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.9336099585062241,
+            "ref_mean": 8.362331651733256e-05,
+            "psi_hat": 0.00015642924814870954,
+            "tgt_mean_insupport": 0.006157350467207531,
+            "standardized_gap": 0.006000921219058822,
+            "standardized_gap_ci": [
+              0.005066047431130179,
+              0.006892271061906608
+            ],
+            "explained_share": 0.011987027046992645,
+            "explained_share_ci": [
+              0.008660901855883583,
+              0.015910051916395242
+            ],
+            "reliable": true
+          }
+        },
+        "all_Z": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 121,
+          "n_target_cities": 11,
+          "overlap_frac_tgt": 0.5020746887966805,
+          "ref_mean": 8.362331651733256e-05,
+          "psi_hat": 9.275290538056838e-05,
+          "tgt_mean_insupport": 0.0054042812307896326,
+          "standardized_gap": 0.0053115283254090645,
+          "standardized_gap_ci": [
+            0.004528030570133384,
+            0.006278416287127834
+          ],
+          "explained_share": 0.001715875933077058,
+          "explained_share_ci": [
+            -0.0016787815485664063,
+            0.0049038391855317385
+          ],
+          "reliable": true
+        },
+        "base_rate": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 210,
+          "n_target_cities": 11,
+          "overlap_frac_tgt": 0.8713692946058091,
+          "ref_mean": 8.362331651733256e-05,
+          "psi_hat": 0.00013983073213173333,
+          "tgt_mean_insupport": 0.0061531118743698154,
+          "standardized_gap": 0.006013281142238082,
+          "standardized_gap_ci": [
+            0.00506542532213761,
+            0.006923739203464409
+          ],
+          "explained_share": 0.009260651054639796,
+          "explained_share_ci": [
+            0.006635373541258416,
+            0.012108061370298346
+          ],
+          "reliable": true
+        },
+        "base_plus_allZ": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 120,
+          "n_target_cities": 11,
+          "overlap_frac_tgt": 0.4979253112033195,
+          "ref_mean": 8.362331651733256e-05,
+          "psi_hat": 9.068102874855514e-05,
+          "tgt_mean_insupport": 0.005413941923567715,
+          "standardized_gap": 0.0053232608948191595,
+          "standardized_gap_ci": [
+            0.004536221813789647,
+            0.006304505518000919
+          ],
+          "explained_share": 0.0013240694884330895,
+          "explained_share_ci": [
+            -0.0018075944523576553,
+            0.004221140117672789
+          ],
+          "reliable": true
+        }
+      },
+      {
+        "status": "ok",
+        "model": "cnn",
+        "metric": "mse",
+        "reference_region": "conus",
+        "target_region": "ssa",
+        "n_ref": 500,
+        "n_tgt": 184,
+        "n_target_cities": 11,
+        "pooled_mean_ref": 8.362331651733256e-05,
+        "pooled_mean_tgt": 0.006174412291527361,
+        "pooled_gap": 0.006090788975010028,
+        "pooled_gap_ci": [
+          0.004990297124262044,
+          0.007606796318166873
+        ],
+        "degenerate_small_gap": false,
+        "axes": {
+          "terrain": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 144,
+            "n_target_cities": 10,
+            "overlap_frac_tgt": 0.782608695652174,
+            "ref_mean": 8.362331651733256e-05,
+            "psi_hat": 0.00011346743556595696,
+            "tgt_mean_insupport": 0.006352011926032396,
+            "standardized_gap": 0.006238544490466439,
+            "standardized_gap_ci": [
+              0.004968420010302073,
+              0.008087610674130925
+            ],
+            "explained_share": 0.004761051189985684,
+            "explained_share_ci": [
+              -0.0008120232529502641,
+              0.011433589799364811
+            ],
+            "reliable": true
+          },
+          "transport": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 119,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.6467391304347826,
+            "ref_mean": 8.362331651733256e-05,
+            "psi_hat": 0.00010467479124457268,
+            "tgt_mean_insupport": 0.005915190926713853,
+            "standardized_gap": 0.005810516135469281,
+            "standardized_gap_ci": [
+              0.004715198204407529,
+              0.007175352375783066
+            ],
+            "explained_share": 0.003609916944190362,
+            "explained_share_ci": [
+              1.1545511547743926e-06,
+              0.007754517690606426
+            ],
+            "reliable": true
+          },
+          "settlement": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 163,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.8858695652173914,
+            "ref_mean": 8.362331651733256e-05,
+            "psi_hat": 0.00018429049796549662,
+            "tgt_mean_insupport": 0.00601836291221799,
+            "standardized_gap": 0.0058340724142524935,
+            "standardized_gap_ci": [
+              0.004877594086006407,
+              0.007107198479544857
+            ],
+            "explained_share": 0.01696235863846344,
+            "explained_share_ci": [
+              0.012528322641350918,
+              0.022478006343255513
+            ],
+            "reliable": true
+          }
+        },
+        "all_Z": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 82,
+          "n_target_cities": 10,
+          "overlap_frac_tgt": 0.44565217391304346,
+          "ref_mean": 8.362331651733256e-05,
+          "psi_hat": 0.000135337391661205,
+          "tgt_mean_insupport": 0.006135264380335263,
+          "standardized_gap": 0.005999926988674058,
+          "standardized_gap_ci": [
+            0.004678319080991555,
+            0.007690400629625241
+          ],
+          "explained_share": 0.00854546305680041,
+          "explained_share_ci": [
+            0.004474325339732255,
+            0.015274500049454413
+          ],
+          "reliable": true
+        },
+        "base_rate": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 140,
+          "n_target_cities": 11,
+          "overlap_frac_tgt": 0.7608695652173914,
+          "ref_mean": 8.362331651733256e-05,
+          "psi_hat": 0.0001475517816158851,
+          "tgt_mean_insupport": 0.0062343026893878625,
+          "standardized_gap": 0.0060867509077719775,
+          "standardized_gap_ci": [
+            0.004983400050074002,
+            0.007761359504706631
+          ],
+          "explained_share": 0.01039372420882948,
+          "explained_share_ci": [
+            0.0070925278505498636,
+            0.014531627977358933
+          ],
+          "reliable": true
+        },
+        "base_plus_allZ": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 71,
+          "n_target_cities": 10,
+          "overlap_frac_tgt": 0.3858695652173913,
+          "ref_mean": 8.362331651733256e-05,
+          "psi_hat": 0.00012870465125188073,
+          "tgt_mean_insupport": 0.006272448889229079,
+          "standardized_gap": 0.006143744237977198,
+          "standardized_gap_ci": [
+            0.004731983838020985,
+            0.008115770188352708
+          ],
+          "explained_share": 0.007284311733283341,
+          "explained_share_ci": [
+            0.004250476608278,
+            0.011529300006610095
+          ],
+          "reliable": true
+        }
+      },
+      {
+        "status": "ok",
+        "model": "unet",
+        "metric": "mse",
+        "reference_region": "conus",
+        "target_region": "andes",
+        "n_ref": 500,
+        "n_tgt": 120,
+        "n_target_cities": 11,
+        "pooled_mean_ref": 0.00015120254154317081,
+        "pooled_mean_tgt": 0.003660160323488526,
+        "pooled_gap": 0.003508957781945355,
+        "pooled_gap_ci": [
+          0.0027686762585912334,
+          0.004197741634154628
+        ],
+        "degenerate_small_gap": false,
+        "axes": {
+          "terrain": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 11,
+            "n_target_cities": 3,
+            "overlap_frac_tgt": 0.09166666666666666,
+            "ref_mean": 0.00015120254154317081,
+            "psi_hat": 0.0007600231789466227,
+            "tgt_mean_insupport": 0.004420458402653987,
+            "standardized_gap": 0.0036604352237073643,
+            "standardized_gap_ci": [
+              0.0031869457499362503,
+              0.004923676962382554
+            ],
+            "explained_share": 0.14260579764011685,
+            "explained_share_ci": [
+              0.10881196086798994,
+              0.21415630431840893
+            ],
+            "reliable": false
+          },
+          "transport": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 90,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.75,
+            "ref_mean": 0.00015120254154317081,
+            "psi_hat": 8.803970456907515e-05,
+            "tgt_mean_insupport": 0.00353805339610618,
+            "standardized_gap": 0.003450013691537105,
+            "standardized_gap_ci": [
+              0.0027873395094104958,
+              0.004167951222255112
+            ],
+            "explained_share": -0.018649429716988613,
+            "explained_share_ci": [
+              -0.04238836818028861,
+              0.0011819828406532005
+            ],
+            "reliable": true
+          },
+          "settlement": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 117,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.975,
+            "ref_mean": 0.00015120254154317081,
+            "psi_hat": 0.0005324675121717677,
+            "tgt_mean_insupport": 0.003628126515720326,
+            "standardized_gap": 0.0030956590035485583,
+            "standardized_gap_ci": [
+              0.0024005085824545924,
+              0.0038421791296156067
+            ],
+            "explained_share": 0.10965582608657028,
+            "explained_share_ci": [
+              0.07042766946072357,
+              0.1680827368733334
+            ],
+            "reliable": true
+          }
+        },
+        "all_Z": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 7,
+          "n_target_cities": 2,
+          "overlap_frac_tgt": 0.058333333333333334,
+          "ref_mean": 0.00015120254154317081,
+          "psi_hat": 0.00027699932055071514,
+          "tgt_mean_insupport": 0.003883758692869118,
+          "standardized_gap": 0.003606759372318403,
+          "standardized_gap_ci": [
+            0.0031465237770085066,
+            0.004757348360593144
+          ],
+          "explained_share": 0.033702581798496584,
+          "explained_share_ci": [
+            -0.07457305855633488,
+            0.0936743112499984
+          ],
+          "reliable": false
+        },
+        "base_rate": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 96,
+          "n_target_cities": 11,
+          "overlap_frac_tgt": 0.8,
+          "ref_mean": 0.00015120254154317081,
+          "psi_hat": 0.0003861152062274555,
+          "tgt_mean_insupport": 0.003438420556146108,
+          "standardized_gap": 0.0030523053499186526,
+          "standardized_gap_ci": [
+            0.0024025255657982047,
+            0.003804421375122776
+          ],
+          "explained_share": 0.07146245355212917,
+          "explained_share_ci": [
+            0.04326555434951189,
+            0.10002361389863534
+          ],
+          "reliable": true
+        },
+        "base_plus_allZ": {
+          "status": "no_common_support",
+          "overlap_frac_tgt": 0.025,
+          "standardized_gap": null,
+          "explained_share": null,
+          "reliable": false
+        }
+      },
+      {
+        "status": "ok",
+        "model": "unet",
+        "metric": "mse",
+        "reference_region": "conus",
+        "target_region": "east_asia",
+        "n_ref": 500,
+        "n_tgt": 241,
+        "n_target_cities": 11,
+        "pooled_mean_ref": 0.00015120254154317081,
+        "pooled_mean_tgt": 0.011297279543772772,
+        "pooled_gap": 0.011146077002229601,
+        "pooled_gap_ci": [
+          0.006600785277603965,
+          0.017290161998315363
+        ],
+        "degenerate_small_gap": false,
+        "axes": {
+          "terrain": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 178,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.7385892116182573,
+            "ref_mean": 0.00015120254154317081,
+            "psi_hat": 0.00036274987166243423,
+            "tgt_mean_insupport": 0.012315200255880279,
+            "standardized_gap": 0.011952450384217845,
+            "standardized_gap_ci": [
+              0.0064396730721261,
+              0.01930672762172474
+            ],
+            "explained_share": 0.017391266842308177,
+            "explained_share_ci": [
+              0.007193276991987667,
+              0.03749847779906713
+            ],
+            "reliable": true
+          },
+          "transport": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 179,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.7427385892116183,
+            "ref_mean": 0.00015120254154317081,
+            "psi_hat": 0.00018389731130914744,
+            "tgt_mean_insupport": 0.007616621042815084,
+            "standardized_gap": 0.007432723731505936,
+            "standardized_gap_ci": [
+              0.0062748570342552774,
+              0.008768623155428944
+            ],
+            "explained_share": 0.004379495906412519,
+            "explained_share_ci": [
+              -0.0067327183888340695,
+              0.013551789461224126
+            ],
+            "reliable": true
+          },
+          "settlement": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 185,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.7676348547717843,
+            "ref_mean": 0.00015120254154317081,
+            "psi_hat": 0.0002758572537487641,
+            "tgt_mean_insupport": 0.008299137563822237,
+            "standardized_gap": 0.008023280310073473,
+            "standardized_gap_ci": [
+              0.006080289002914584,
+              0.011204463133502143
+            ],
+            "explained_share": 0.015298933025944284,
+            "explained_share_ci": [
+              0.007677757966658548,
+              0.022633207194667108
+            ],
+            "reliable": true
+          }
+        },
+        "all_Z": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 102,
+          "n_target_cities": 10,
+          "overlap_frac_tgt": 0.42323651452282157,
+          "ref_mean": 0.00015120254154317081,
+          "psi_hat": 0.0003919030948050449,
+          "tgt_mean_insupport": 0.007361205228531331,
+          "standardized_gap": 0.006969302133726286,
+          "standardized_gap_ci": [
+            0.00606291081692035,
+            0.008612762538538108
+          ],
+          "explained_share": 0.033384252920774175,
+          "explained_share_ci": [
+            0.015846185593980197,
+            0.0492126515604569
+          ],
+          "reliable": true
+        },
+        "base_rate": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 197,
+          "n_target_cities": 11,
+          "overlap_frac_tgt": 0.8174273858921162,
+          "ref_mean": 0.00015120254154317081,
+          "psi_hat": 0.0004401041893392983,
+          "tgt_mean_insupport": 0.007751233254081858,
+          "standardized_gap": 0.00731112906474256,
+          "standardized_gap_ci": [
+            0.006116018010672707,
+            0.008743787569916749
+          ],
+          "explained_share": 0.03801322109389526,
+          "explained_share_ci": [
+            0.018889527303444054,
+            0.055544456333256456
+          ],
+          "reliable": true
+        },
+        "base_plus_allZ": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 98,
+          "n_target_cities": 8,
+          "overlap_frac_tgt": 0.4066390041493776,
+          "ref_mean": 0.00015120254154317081,
+          "psi_hat": 0.00037424680597542427,
+          "tgt_mean_insupport": 0.006997931014499342,
+          "standardized_gap": 0.006623684208523917,
+          "standardized_gap_ci": [
+            0.005787726870588086,
+            0.007853672612092197
+          ],
+          "explained_share": 0.032576764992690146,
+          "explained_share_ci": [
+            0.009693678948699975,
+            0.05525342442085627
+          ],
+          "reliable": true
+        }
+      },
+      {
+        "status": "ok",
+        "model": "unet",
+        "metric": "mse",
+        "reference_region": "conus",
+        "target_region": "south_asia",
+        "n_ref": 500,
+        "n_tgt": 241,
+        "n_target_cities": 11,
+        "pooled_mean_ref": 0.00015120254154317081,
+        "pooled_mean_tgt": 0.005669889970647782,
+        "pooled_gap": 0.005518687429104611,
+        "pooled_gap_ci": [
+          0.004517318471802327,
+          0.0064441541227456
+        ],
+        "degenerate_small_gap": false,
+        "axes": {
+          "terrain": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 198,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.8215767634854771,
+            "ref_mean": 0.00015120254154317081,
+            "psi_hat": 0.0002716835131251557,
+            "tgt_mean_insupport": 0.00565428537495359,
+            "standardized_gap": 0.005382601861828434,
+            "standardized_gap_ci": [
+              0.004364869571104912,
+              0.006399084619050128
+            ],
+            "explained_share": 0.02189335963662378,
+            "explained_share_ci": [
+              0.009602294253333843,
+              0.03338922407213681
+            ],
+            "reliable": true
+          },
+          "transport": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 157,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.6514522821576764,
+            "ref_mean": 0.00015120254154317081,
+            "psi_hat": 8.599259196001139e-05,
+            "tgt_mean_insupport": 0.0046877735294401646,
+            "standardized_gap": 0.004601780937480153,
+            "standardized_gap_ci": [
+              0.0038348938391581816,
+              0.005382748463692782
+            ],
+            "explained_share": -0.014374281755345933,
+            "explained_share_ci": [
+              -0.02832605954982855,
+              -0.0002551770836731805
+            ],
+            "reliable": true
+          },
+          "settlement": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 225,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.9336099585062241,
+            "ref_mean": 0.00015120254154317081,
+            "psi_hat": 0.00035438542369974426,
+            "tgt_mean_insupport": 0.005433364569519957,
+            "standardized_gap": 0.005078979145820213,
+            "standardized_gap_ci": [
+              0.004147426785563958,
+              0.005939021517269524
+            ],
+            "explained_share": 0.03846585566296953,
+            "explained_share_ci": [
+              0.02527163130646591,
+              0.05408242505652362
+            ],
+            "reliable": true
+          }
+        },
+        "all_Z": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 121,
+          "n_target_cities": 11,
+          "overlap_frac_tgt": 0.5020746887966805,
+          "ref_mean": 0.00015120254154317081,
+          "psi_hat": 4.664631662258173e-05,
+          "tgt_mean_insupport": 0.004510183710881994,
+          "standardized_gap": 0.0044635373942594125,
+          "standardized_gap_ci": [
+            0.003686504184453757,
+            0.005378596711236425
+          ],
+          "explained_share": -0.023986390594215007,
+          "explained_share_ci": [
+            -0.03871654240024604,
+            -0.01176300522937931
+          ],
+          "reliable": true
+        },
+        "base_rate": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 210,
+          "n_target_cities": 11,
+          "overlap_frac_tgt": 0.8713692946058091,
+          "ref_mean": 0.00015120254154317081,
+          "psi_hat": 0.000251633300001767,
+          "tgt_mean_insupport": 0.005285084211001438,
+          "standardized_gap": 0.005033450910999672,
+          "standardized_gap_ci": [
+            0.00415607732766546,
+            0.005841862341014629
+          ],
+          "explained_share": 0.019562343841320703,
+          "explained_share_ci": [
+            0.007363702334838539,
+            0.030469902787891776
+          ],
+          "reliable": true
+        },
+        "base_plus_allZ": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 120,
+          "n_target_cities": 11,
+          "overlap_frac_tgt": 0.4979253112033195,
+          "ref_mean": 0.00015120254154317081,
+          "psi_hat": 2.2494181447332747e-05,
+          "tgt_mean_insupport": 0.004516731709009037,
+          "standardized_gap": 0.004494237527561704,
+          "standardized_gap_ci": [
+            0.003713144479180991,
+            0.0054120214433788965
+          ],
+          "explained_share": -0.029482877140081427,
+          "explained_share_ci": [
+            -0.04583072094570755,
+            -0.015732848106417178
+          ],
+          "reliable": true
+        }
+      },
+      {
+        "status": "ok",
+        "model": "unet",
+        "metric": "mse",
+        "reference_region": "conus",
+        "target_region": "ssa",
+        "n_ref": 500,
+        "n_tgt": 184,
+        "n_target_cities": 11,
+        "pooled_mean_ref": 0.00015120254154317081,
+        "pooled_mean_tgt": 0.007379714244566655,
+        "pooled_gap": 0.007228511703023484,
+        "pooled_gap_ci": [
+          0.005397618247073058,
+          0.00941957311616291
+        ],
+        "degenerate_small_gap": false,
+        "axes": {
+          "terrain": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 144,
+            "n_target_cities": 10,
+            "overlap_frac_tgt": 0.782608695652174,
+            "ref_mean": 0.00015120254154317081,
+            "psi_hat": 0.00025148093246120905,
+            "tgt_mean_insupport": 0.008004346835756829,
+            "standardized_gap": 0.00775286590329562,
+            "standardized_gap_ci": [
+              0.00549456577624768,
+              0.010332965799679503
+            ],
+            "explained_share": 0.012769202648157785,
+            "explained_share_ci": [
+              -0.00023451533589710882,
+              0.03244993866814781
+            ],
+            "reliable": true
+          },
+          "transport": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 119,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.6467391304347826,
+            "ref_mean": 0.00015120254154317081,
+            "psi_hat": 9.335295753687886e-05,
+            "tgt_mean_insupport": 0.006321124742277155,
+            "standardized_gap": 0.006227771784740276,
+            "standardized_gap_ci": [
+              0.0047282399588004335,
+              0.008001691633398238
+            ],
+            "explained_share": -0.009376063769395678,
+            "explained_share_ci": [
+              -0.01963305294087096,
+              -0.0012782772160854921
+            ],
+            "reliable": true
+          },
+          "settlement": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 163,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.8858695652173914,
+            "ref_mean": 0.00015120254154317081,
+            "psi_hat": 0.0004575110941255205,
+            "tgt_mean_insupport": 0.006816366678132373,
+            "standardized_gap": 0.0063588555840068525,
+            "standardized_gap_ci": [
+              0.004937345797337805,
+              0.008014936670133053
+            ],
+            "explained_share": 0.04595664057256038,
+            "explained_share_ci": [
+              0.03200618127364823,
+              0.058744152589175896
+            ],
+            "reliable": true
+          }
+        },
+        "all_Z": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 82,
+          "n_target_cities": 10,
+          "overlap_frac_tgt": 0.44565217391304346,
+          "ref_mean": 0.00015120254154317081,
+          "psi_hat": 0.0001556111791639923,
+          "tgt_mean_insupport": 0.006666795467026532,
+          "standardized_gap": 0.006511184287862539,
+          "standardized_gap_ci": [
+            0.004673031858225086,
+            0.00879161515451225
+          ],
+          "explained_share": 0.0006766287690531892,
+          "explained_share_ci": [
+            -0.011872304332007276,
+            0.012084139300310801
+          ],
+          "reliable": true
+        },
+        "base_rate": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 140,
+          "n_target_cities": 11,
+          "overlap_frac_tgt": 0.7608695652173914,
+          "ref_mean": 0.00015120254154317081,
+          "psi_hat": 0.00033186070083635126,
+          "tgt_mean_insupport": 0.0055352744787731875,
+          "standardized_gap": 0.005203413777936836,
+          "standardized_gap_ci": [
+            0.00422248758771152,
+            0.00639183167556052
+          ],
+          "explained_share": 0.03355418749960555,
+          "explained_share_ci": [
+            0.012690064611940628,
+            0.05636867803438002
+          ],
+          "reliable": true
+        },
+        "base_plus_allZ": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 71,
+          "n_target_cities": 10,
+          "overlap_frac_tgt": 0.3858695652173913,
+          "ref_mean": 0.00015120254154317081,
+          "psi_hat": 0.00012879605530639746,
+          "tgt_mean_insupport": 0.0054931070517853535,
+          "standardized_gap": 0.005364310996478956,
+          "standardized_gap_ci": [
+            0.004221318626211889,
+            0.006838106324402359
+          ],
+          "explained_share": -0.004194475246386897,
+          "explained_share_ci": [
+            -0.019951479138567457,
+            0.011304795860096618
+          ],
+          "reliable": true
+        }
+      },
+      {
+        "status": "ok",
+        "model": "convlstm",
+        "metric": "mse",
+        "reference_region": "conus",
+        "target_region": "andes",
+        "n_ref": 500,
+        "n_tgt": 120,
+        "n_target_cities": 11,
+        "pooled_mean_ref": 0.0003220427826490777,
+        "pooled_mean_tgt": 0.0024800263776948365,
+        "pooled_gap": 0.002157983595045759,
+        "pooled_gap_ci": [
+          0.0015081206614131397,
+          0.0027892918794924903
+        ],
+        "degenerate_small_gap": false,
+        "axes": {
+          "terrain": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 11,
+            "n_target_cities": 3,
+            "overlap_frac_tgt": 0.09166666666666666,
+            "ref_mean": 0.0003220427826490777,
+            "psi_hat": 0.0007735903564237087,
+            "tgt_mean_insupport": 0.0022869411305609074,
+            "standardized_gap": 0.0015133507741371987,
+            "standardized_gap_ci": [
+              0.0011474449618394458,
+              0.00372263398022435
+            ],
+            "explained_share": 0.22980709116810413,
+            "explained_share_ci": [
+              0.10531586123915751,
+              0.2815028718358383
+            ],
+            "reliable": false
+          },
+          "transport": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 90,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.75,
+            "ref_mean": 0.0003220427826490777,
+            "psi_hat": 0.0004774718281817857,
+            "tgt_mean_insupport": 0.002556158714125761,
+            "standardized_gap": 0.002078686885943975,
+            "standardized_gap_ci": [
+              0.0014247695647263564,
+              0.0028145095236368233
+            ],
+            "explained_share": 0.06957071624746623,
+            "explained_share_ci": [
+              0.008570070237132696,
+              0.15516312923849054
+            ],
+            "reliable": true
+          },
+          "settlement": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 117,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.975,
+            "ref_mean": 0.0003220427826490777,
+            "psi_hat": 0.0007888358339446293,
+            "tgt_mean_insupport": 0.002477176358592975,
+            "standardized_gap": 0.0016883405246483456,
+            "standardized_gap_ci": [
+              0.0010090048221170274,
+              0.002401600660613665
+            ],
+            "explained_share": 0.21659587902392888,
+            "explained_share_ci": [
+              0.15102150814572993,
+              0.3301221824387387
+            ],
+            "reliable": true
+          }
+        },
+        "all_Z": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 7,
+          "n_target_cities": 2,
+          "overlap_frac_tgt": 0.058333333333333334,
+          "ref_mean": 0.0003220427826490777,
+          "psi_hat": 0.00042082036460907814,
+          "tgt_mean_insupport": 0.002199198185865368,
+          "standardized_gap": 0.00177837782125629,
+          "standardized_gap_ci": [
+            0.0016711866638710925,
+            0.002046355714719283
+          ],
+          "explained_share": 0.05262088679006352,
+          "explained_share_ci": [
+            0.02789689809954166,
+            0.08411344241832695
+          ],
+          "reliable": false
+        },
+        "base_rate": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 96,
+          "n_target_cities": 11,
+          "overlap_frac_tgt": 0.8,
+          "ref_mean": 0.0003220427826490777,
+          "psi_hat": 0.000669367052200373,
+          "tgt_mean_insupport": 0.0025183649941027397,
+          "standardized_gap": 0.0018489979419023667,
+          "standardized_gap_ci": [
+            0.0012029092489178447,
+            0.002546995786040678
+          ],
+          "explained_share": 0.15813903248804945,
+          "explained_share_ci": [
+            0.11532118234106709,
+            0.23396124927963713
+          ],
+          "reliable": true
+        },
+        "base_plus_allZ": {
+          "status": "no_common_support",
+          "overlap_frac_tgt": 0.025,
+          "standardized_gap": null,
+          "explained_share": null,
+          "reliable": false
+        }
+      },
+      {
+        "status": "ok",
+        "model": "convlstm",
+        "metric": "mse",
+        "reference_region": "conus",
+        "target_region": "east_asia",
+        "n_ref": 500,
+        "n_tgt": 241,
+        "n_target_cities": 11,
+        "pooled_mean_ref": 0.0003220427826490777,
+        "pooled_mean_tgt": 0.005761853232786554,
+        "pooled_gap": 0.0054398104501374766,
+        "pooled_gap_ci": [
+          0.0038335485455403525,
+          0.006818160343491745
+        ],
+        "degenerate_small_gap": false,
+        "axes": {
+          "terrain": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 178,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.7385892116182573,
+            "ref_mean": 0.0003220427826490777,
+            "psi_hat": 0.00045587627220168515,
+            "tgt_mean_insupport": 0.005930546802609866,
+            "standardized_gap": 0.005474670530408181,
+            "standardized_gap_ci": [
+              0.0037558264174361532,
+              0.007080841727792263
+            ],
+            "explained_share": 0.023862600272067408,
+            "explained_share_ci": [
+              0.008235016479928707,
+              0.04391772541963016
+            ],
+            "reliable": true
+          },
+          "transport": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 179,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.7427385892116183,
+            "ref_mean": 0.0003220427826490777,
+            "psi_hat": 0.0002569698252162484,
+            "tgt_mean_insupport": 0.006728808333129523,
+            "standardized_gap": 0.0064718385079132745,
+            "standardized_gap_ci": [
+              0.00508662400222625,
+              0.00766287938023979
+            ],
+            "explained_share": -0.010156912551287204,
+            "explained_share_ci": [
+              -0.024905774583119798,
+              0.0036771504526450756
+            ],
+            "reliable": true
+          },
+          "settlement": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 185,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.7676348547717843,
+            "ref_mean": 0.0003220427826490777,
+            "psi_hat": 0.0006427528648212309,
+            "tgt_mean_insupport": 0.0058514689000927515,
+            "standardized_gap": 0.0052087160352715205,
+            "standardized_gap_ci": [
+              0.004005214890471603,
+              0.00636752370527468
+            ],
+            "explained_share": 0.05800060898913352,
+            "explained_share_ci": [
+              0.04563002597162398,
+              0.07454381045200151
+            ],
+            "reliable": true
+          }
+        },
+        "all_Z": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 102,
+          "n_target_cities": 10,
+          "overlap_frac_tgt": 0.42323651452282157,
+          "ref_mean": 0.0003220427826490777,
+          "psi_hat": 0.0003620567223366416,
+          "tgt_mean_insupport": 0.006710307736534114,
+          "standardized_gap": 0.006348251014197472,
+          "standardized_gap_ci": [
+            0.0051891179138968905,
+            0.00752585419860167
+          ],
+          "explained_share": 0.006263663134890696,
+          "explained_share_ci": [
+            -0.006156659486468875,
+            0.02300786927713327
+          ],
+          "reliable": true
+        },
+        "base_rate": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 197,
+          "n_target_cities": 11,
+          "overlap_frac_tgt": 0.8174273858921162,
+          "ref_mean": 0.0003220427826490777,
+          "psi_hat": 0.0006542903859474679,
+          "tgt_mean_insupport": 0.006438103538753493,
+          "standardized_gap": 0.005783813152806025,
+          "standardized_gap_ci": [
+            0.0044076116388780265,
+            0.00701852249814958
+          ],
+          "explained_share": 0.054323790516105516,
+          "explained_share_ci": [
+            0.04464796275206442,
+            0.06969178838430946
+          ],
+          "reliable": true
+        },
+        "base_plus_allZ": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 98,
+          "n_target_cities": 8,
+          "overlap_frac_tgt": 0.4066390041493776,
+          "ref_mean": 0.0003220427826490777,
+          "psi_hat": 0.0003583809500300522,
+          "tgt_mean_insupport": 0.006799143323275659,
+          "standardized_gap": 0.006440762373245607,
+          "standardized_gap_ci": [
+            0.005279110159907812,
+            0.0076714288335376565
+          ],
+          "explained_share": 0.005610252172719742,
+          "explained_share_ci": [
+            -0.00814362295372909,
+            0.024311550133359252
+          ],
+          "reliable": true
+        }
+      },
+      {
+        "status": "ok",
+        "model": "convlstm",
+        "metric": "mse",
+        "reference_region": "conus",
+        "target_region": "south_asia",
+        "n_ref": 500,
+        "n_tgt": 241,
+        "n_target_cities": 11,
+        "pooled_mean_ref": 0.0003220427826490777,
+        "pooled_mean_tgt": 0.004275057608304213,
+        "pooled_gap": 0.003953014825655136,
+        "pooled_gap_ci": [
+          0.002915918127897075,
+          0.004883940777825588
+        ],
+        "degenerate_small_gap": false,
+        "axes": {
+          "terrain": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 198,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.8215767634854771,
+            "ref_mean": 0.0003220427826490777,
+            "psi_hat": 0.0004930530715691485,
+            "tgt_mean_insupport": 0.004262646843063071,
+            "standardized_gap": 0.0037695937714939225,
+            "standardized_gap_ci": [
+              0.00270266152577741,
+              0.004859920215607897
+            ],
+            "explained_share": 0.04339697323006483,
+            "explained_share_ci": [
+              0.02653460366981535,
+              0.06425950032287103
+            ],
+            "reliable": true
+          },
+          "transport": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 157,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.6514522821576764,
+            "ref_mean": 0.0003220427826490777,
+            "psi_hat": 0.0004631712354530853,
+            "tgt_mean_insupport": 0.003685505653636613,
+            "standardized_gap": 0.0032223344181835276,
+            "standardized_gap_ci": [
+              0.002450045076250008,
+              0.004015996972502194
+            ],
+            "explained_share": 0.041959271803280344,
+            "explained_share_ci": [
+              0.01424959505717201,
+              0.06910878108256086
+            ],
+            "reliable": true
+          },
+          "settlement": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 225,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.9336099585062241,
+            "ref_mean": 0.0003220427826490777,
+            "psi_hat": 0.0006103663347412912,
+            "tgt_mean_insupport": 0.0041608455223548745,
+            "standardized_gap": 0.003550479187613583,
+            "standardized_gap_ci": [
+              0.0026198556957996995,
+              0.004444514049204338
+            ],
+            "explained_share": 0.07510767591937023,
+            "explained_share_ci": [
+              0.05234394351656655,
+              0.10598137962257896
+            ],
+            "reliable": true
+          }
+        },
+        "all_Z": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 121,
+          "n_target_cities": 11,
+          "overlap_frac_tgt": 0.5020746887966805,
+          "ref_mean": 0.0003220427826490777,
+          "psi_hat": 0.0002941249240519274,
+          "tgt_mean_insupport": 0.0035684615929711086,
+          "standardized_gap": 0.0032743366689191814,
+          "standardized_gap_ci": [
+            0.0024059414248398738,
+            0.004290917650207771
+          ],
+          "explained_share": -0.008599586260523465,
+          "explained_share_ci": [
+            -0.027893736200010674,
+            0.010669158767992879
+          ],
+          "reliable": true
+        },
+        "base_rate": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 210,
+          "n_target_cities": 11,
+          "overlap_frac_tgt": 0.8713692946058091,
+          "ref_mean": 0.0003220427826490777,
+          "psi_hat": 0.0005444642505990971,
+          "tgt_mean_insupport": 0.004174565612005868,
+          "standardized_gap": 0.0036301013614067706,
+          "standardized_gap_ci": [
+            0.0026595959283606634,
+            0.00458475960437113
+          ],
+          "explained_share": 0.057733977915753056,
+          "explained_share_ci": [
+            0.03946958062805895,
+            0.08092017211528389
+          ],
+          "reliable": true
+        },
+        "base_plus_allZ": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 120,
+          "n_target_cities": 11,
+          "overlap_frac_tgt": 0.4979253112033195,
+          "ref_mean": 0.0003220427826490777,
+          "psi_hat": 0.00031976633119835073,
+          "tgt_mean_insupport": 0.0035838644961283233,
+          "standardized_gap": 0.0032640981649299725,
+          "standardized_gap_ci": [
+            0.0023927078310655523,
+            0.004279661683701516
+          ],
+          "explained_share": -0.0006979079945785152,
+          "explained_share_ci": [
+            -0.022566738546531948,
+            0.021211409718847194
+          ],
+          "reliable": true
+        }
+      },
+      {
+        "status": "ok",
+        "model": "convlstm",
+        "metric": "mse",
+        "reference_region": "conus",
+        "target_region": "ssa",
+        "n_ref": 500,
+        "n_tgt": 184,
+        "n_target_cities": 11,
+        "pooled_mean_ref": 0.0003220427826490777,
+        "pooled_mean_tgt": 0.0052368499448715265,
+        "pooled_gap": 0.004914807162222449,
+        "pooled_gap_ci": [
+          0.0034227400871326874,
+          0.007331199507144967
+        ],
+        "degenerate_small_gap": false,
+        "axes": {
+          "terrain": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 144,
+            "n_target_cities": 10,
+            "overlap_frac_tgt": 0.782608695652174,
+            "ref_mean": 0.0003220427826490777,
+            "psi_hat": 0.0004179263599954901,
+            "tgt_mean_insupport": 0.005550343659706414,
+            "standardized_gap": 0.005132417299710924,
+            "standardized_gap_ci": [
+              0.0033412218752507258,
+              0.008021381088659053
+            ],
+            "explained_share": 0.018339338075810768,
+            "explained_share_ci": [
+              -0.0051939711918499235,
+              0.05884067869948613
+            ],
+            "reliable": true
+          },
+          "transport": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 119,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.6467391304347826,
+            "ref_mean": 0.0003220427826490777,
+            "psi_hat": 0.0004057087908098049,
+            "tgt_mean_insupport": 0.004972550442771,
+            "standardized_gap": 0.0045668416519611945,
+            "standardized_gap_ci": [
+              0.003166998160038412,
+              0.006778270055864062
+            ],
+            "explained_share": 0.017990725803585444,
+            "explained_share_ci": [
+              -0.0020192635533000714,
+              0.045584634756395424
+            ],
+            "reliable": true
+          },
+          "settlement": {
+            "status": "ok",
+            "estimator": "gcomputation_clusterboot",
+            "n_ref": 500,
+            "n_tgt_insupport": 163,
+            "n_target_cities": 11,
+            "overlap_frac_tgt": 0.8858695652173914,
+            "ref_mean": 0.0003220427826490777,
+            "psi_hat": 0.000666978643673587,
+            "tgt_mean_insupport": 0.005039181793822787,
+            "standardized_gap": 0.0043722031501492,
+            "standardized_gap_ci": [
+              0.0031700624590651994,
+              0.00634306350905835
+            ],
+            "explained_share": 0.07312395505145035,
+            "explained_share_ci": [
+              0.053608592520493284,
+              0.10455195687792104
+            ],
+            "reliable": true
+          }
+        },
+        "all_Z": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 82,
+          "n_target_cities": 10,
+          "overlap_frac_tgt": 0.44565217391304346,
+          "ref_mean": 0.0003220427826490777,
+          "psi_hat": 0.0003813589190582264,
+          "tgt_mean_insupport": 0.005319214583567639,
+          "standardized_gap": 0.0049378556645094124,
+          "standardized_gap_ci": [
+            0.0031206541705222604,
+            0.0076080058338184806
+          ],
+          "explained_share": 0.01186994139329879,
+          "explained_share_ci": [
+            -0.015326024719842806,
+            0.06155602303351288
+          ],
+          "reliable": true
+        },
+        "base_rate": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 140,
+          "n_target_cities": 11,
+          "overlap_frac_tgt": 0.7608695652173914,
+          "ref_mean": 0.0003220427826490777,
+          "psi_hat": 0.0005715339994336574,
+          "tgt_mean_insupport": 0.004884898795613221,
+          "standardized_gap": 0.004313364796179563,
+          "standardized_gap_ci": [
+            0.0030388668969632614,
+            0.00677679452610076
+          ],
+          "explained_share": 0.054678739823416894,
+          "explained_share_ci": [
+            0.03534158470481432,
+            0.0869789092465293
+          ],
+          "reliable": true
+        },
+        "base_plus_allZ": {
+          "status": "ok",
+          "estimator": "gcomputation_clusterboot",
+          "n_ref": 500,
+          "n_tgt_insupport": 71,
+          "n_target_cities": 10,
+          "overlap_frac_tgt": 0.3858695652173913,
+          "ref_mean": 0.0003220427826490777,
+          "psi_hat": 0.00035185232669129163,
+          "tgt_mean_insupport": 0.0052081631171897475,
+          "standardized_gap": 0.004856310790498456,
+          "standardized_gap_ci": [
+            0.0031396036113445396,
+            0.0076349195390110515
+          ],
+          "explained_share": 0.006100861624607584,
+          "explained_share_ci": [
+            -0.018207620630219988,
+            0.028470919429577704
+          ],
+          "reliable": true
+        }
+      }
+    ]
+  }
+}

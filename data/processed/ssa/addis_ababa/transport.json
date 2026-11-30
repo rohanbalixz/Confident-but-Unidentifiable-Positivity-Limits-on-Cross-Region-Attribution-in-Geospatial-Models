@@ -1,0 +1,218 @@
+[
+  {
+    "tile_id": "addis_ababa_00128_00064",
+    "city": "addis_ababa",
+    "region": "ssa",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      432355.35338643816,
+      989466.602881437,
+      464350.0971281183,
+      1021462.0467675771
+    ],
+    "utm_crs": "EPSG:32637",
+    "road_density": 1.8650356262957142,
+    "intersection_density": 8.8369140625,
+    "grid_entropy": 2.8842111544232076,
+    "osm_completeness": 0.2706396501519416
+  },
+  {
+    "tile_id": "addis_ababa_00128_00128",
+    "city": "addis_ababa",
+    "region": "ssa",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      448352.72525727825,
+      989466.602881437,
+      480347.46899895836,
+      1021462.0467675771
+    ],
+    "utm_crs": "EPSG:32637",
+    "road_density": 5.332447329667767,
+    "intersection_density": 37.9189453125,
+    "grid_entropy": 2.883955535840324,
+    "osm_completeness": 0.773803813400246
+  },
+  {
+    "tile_id": "addis_ababa_00128_00192",
+    "city": "addis_ababa",
+    "region": "ssa",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      464350.0971281183,
+      989466.602881437,
+      496344.8408697984,
+      1021462.0467675771
+    ],
+    "utm_crs": "EPSG:32637",
+    "road_density": 6.078442756088532,
+    "intersection_density": 43.962890625,
+    "grid_entropy": 2.8784483083000816,
+    "osm_completeness": 0.8820569418525238
+  },
+  {
+    "tile_id": "addis_ababa_00128_00256",
+    "city": "addis_ababa",
+    "region": "ssa",
+    "i": 128,
+    "j": 256,
+    "bbox_utm": [
+      480347.46899895836,
+      989466.602881437,
+      512342.21274063847,
+      1021462.0467675771
+    ],
+    "utm_crs": "EPSG:32637",
+    "road_density": 2.415336224444193,
+    "intersection_density": 14.2333984375,
+    "grid_entropy": 2.8594048350344,
+    "osm_completeness": 0.35049504769044104
+  },
+  {
+    "tile_id": "addis_ababa_00192_00064",
+    "city": "addis_ababa",
+    "region": "ssa",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      432355.35338643816,
+      973468.880938367,
+      464350.0971281183,
+      1005464.3248245071
+    ],
+    "utm_crs": "EPSG:32637",
+    "road_density": 2.4000694719402533,
+    "intersection_density": 12.2822265625,
+    "grid_entropy": 2.8859762396596733,
+    "osm_completeness": 0.3482796537867712
+  },
+  {
+    "tile_id": "addis_ababa_00192_00128",
+    "city": "addis_ababa",
+    "region": "ssa",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      448352.72525727825,
+      973468.880938367,
+      480347.46899895836,
+      1005464.3248245071
+    ],
+    "utm_crs": "EPSG:32637",
+    "road_density": 6.981521424206888,
+    "intersection_density": 49.8359375,
+    "grid_entropy": 2.8853411901573827,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "addis_ababa_00192_00192",
+    "city": "addis_ababa",
+    "region": "ssa",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      464350.0971281183,
+      973468.880938367,
+      496344.8408697984,
+      1005464.3248245071
+    ],
+    "utm_crs": "EPSG:32637",
+    "road_density": 7.634943528250822,
+    "intersection_density": 54.0791015625,
+    "grid_entropy": 2.881001794077691,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "addis_ababa_00192_00256",
+    "city": "addis_ababa",
+    "region": "ssa",
+    "i": 192,
+    "j": 256,
+    "bbox_utm": [
+      480347.46899895836,
+      973468.880938367,
+      512342.21274063847,
+      1005464.3248245071
+    ],
+    "utm_crs": "EPSG:32637",
+    "road_density": 2.597392502828971,
+    "intersection_density": 14.484375,
+    "grid_entropy": 2.864703421830361,
+    "osm_completeness": 0.3769136569627384
+  },
+  {
+    "tile_id": "addis_ababa_00256_00064",
+    "city": "addis_ababa",
+    "region": "ssa",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      432355.35338643816,
+      957471.1589952969,
+      464350.0971281183,
+      989466.602881437
+    ],
+    "utm_crs": "EPSG:32637",
+    "road_density": 1.130678043438201,
+    "intersection_density": 3.8896484375,
+    "grid_entropy": 2.885306763253124,
+    "osm_completeness": 0.1640753162009985
+  },
+  {
+    "tile_id": "addis_ababa_00256_00128",
+    "city": "addis_ababa",
+    "region": "ssa",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      448352.72525727825,
+      957471.1589952969,
+      480347.46899895836,
+      989466.602881437
+    ],
+    "utm_crs": "EPSG:32637",
+    "road_density": 2.5447311326458064,
+    "intersection_density": 14.3994140625,
+    "grid_entropy": 2.8803572886321547,
+    "osm_completeness": 0.3692718432611948
+  },
+  {
+    "tile_id": "addis_ababa_00256_00192",
+    "city": "addis_ababa",
+    "region": "ssa",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      464350.0971281183,
+      957471.1589952969,
+      496344.8408697984,
+      989466.602881437
+    ],
+    "utm_crs": "EPSG:32637",
+    "road_density": 3.2937555995595673,
+    "intersection_density": 17.421875,
+    "grid_entropy": 2.8840831561258957,
+    "osm_completeness": 0.4779645228125305
+  },
+  {
+    "tile_id": "addis_ababa_00256_00256",
+    "city": "addis_ababa",
+    "region": "ssa",
+    "i": 256,
+    "j": 256,
+    "bbox_utm": [
+      480347.46899895836,
+      957471.1589952969,
+      512342.21274063847,
+      989466.602881437
+    ],
+    "utm_crs": "EPSG:32637",
+    "road_density": 2.427220895114824,
+    "intersection_density": 9.7763671875,
+    "grid_entropy": 2.8844413802372086,
+    "osm_completeness": 0.3522196598464346
+  }
+]

@@ -1,0 +1,200 @@
+[
+  {
+    "tile_id": "karachi_00064_00064",
+    "city": "karachi",
+    "region": "south_asia",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      263385.00629691593,
+      2757735.2292869305,
+      295362.80418909655,
+      2789675.7957558543
+    ],
+    "utm_crs": "EPSG:32642",
+    "road_density": 2.0655316339868777,
+    "intersection_density": 14.1376953125,
+    "grid_entropy": 2.6369939889682823,
+    "osm_completeness": 0.18083161115585003
+  },
+  {
+    "tile_id": "karachi_00064_00128",
+    "city": "karachi",
+    "region": "south_asia",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      279373.90524300624,
+      2757735.2292869305,
+      311351.70313518686,
+      2789675.7957558543
+    ],
+    "utm_crs": "EPSG:32642",
+    "road_density": 7.052306955769587,
+    "intersection_density": 59.1845703125,
+    "grid_entropy": 2.769059087194996,
+    "osm_completeness": 0.6174100692497669
+  },
+  {
+    "tile_id": "karachi_00064_00192",
+    "city": "karachi",
+    "region": "south_asia",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      295362.80418909655,
+      2757735.2292869305,
+      327340.6020812772,
+      2789675.7957558543
+    ],
+    "utm_crs": "EPSG:32642",
+    "road_density": 7.905065745277253,
+    "intersection_density": 60.8095703125,
+    "grid_entropy": 2.791499837271483,
+    "osm_completeness": 0.6920667548684405
+  },
+  {
+    "tile_id": "karachi_00064_00256",
+    "city": "karachi",
+    "region": "south_asia",
+    "i": 64,
+    "j": 256,
+    "bbox_utm": [
+      311351.70313518686,
+      2757735.2292869305,
+      343329.50102736754,
+      2789675.7957558543
+    ],
+    "utm_crs": "EPSG:32642",
+    "road_density": 4.481601761460004,
+    "intersection_density": 22.0615234375,
+    "grid_entropy": 2.8741643033457285,
+    "osm_completeness": 0.3923519028945826
+  },
+  {
+    "tile_id": "karachi_00128_00064",
+    "city": "karachi",
+    "region": "south_asia",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      263385.00629691593,
+      2741764.9460524684,
+      295362.80418909655,
+      2773705.5125213927
+    ],
+    "utm_crs": "EPSG:32642",
+    "road_density": 2.687396219019514,
+    "intersection_density": 19.0048828125,
+    "grid_entropy": 2.694479904229475,
+    "osm_completeness": 0.2352741444881331
+  },
+  {
+    "tile_id": "karachi_00128_00128",
+    "city": "karachi",
+    "region": "south_asia",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      279373.90524300624,
+      2741764.9460524684,
+      311351.70313518686,
+      2773705.5125213927
+    ],
+    "utm_crs": "EPSG:32642",
+    "road_density": 11.422403532127444,
+    "intersection_density": 96.2578125,
+    "grid_entropy": 2.8192351579330803,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "karachi_00128_00192",
+    "city": "karachi",
+    "region": "south_asia",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      295362.80418909655,
+      2741764.9460524684,
+      327340.6020812772,
+      2773705.5125213927
+    ],
+    "utm_crs": "EPSG:32642",
+    "road_density": 14.337142551140738,
+    "intersection_density": 119.5087890625,
+    "grid_entropy": 2.832374777879143,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "karachi_00128_00256",
+    "city": "karachi",
+    "region": "south_asia",
+    "i": 128,
+    "j": 256,
+    "bbox_utm": [
+      311351.70313518686,
+      2741764.9460524684,
+      343329.50102736754,
+      2773705.5125213927
+    ],
+    "utm_crs": "EPSG:32642",
+    "road_density": 7.603194043033515,
+    "intersection_density": 51.8076171875,
+    "grid_entropy": 2.8317341864113006,
+    "osm_completeness": 0.665638717950057
+  },
+  {
+    "tile_id": "karachi_00192_00128",
+    "city": "karachi",
+    "region": "south_asia",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      279373.90524300624,
+      2725794.6628180062,
+      311351.70313518686,
+      2757735.2292869305
+    ],
+    "utm_crs": "EPSG:32642",
+    "road_density": 5.06939511996197,
+    "intersection_density": 39.326171875,
+    "grid_entropy": 2.8430095926147034,
+    "osm_completeness": 0.44381159409256016
+  },
+  {
+    "tile_id": "karachi_00192_00192",
+    "city": "karachi",
+    "region": "south_asia",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      295362.80418909655,
+      2725794.6628180062,
+      327340.6020812772,
+      2757735.2292869305
+    ],
+    "utm_crs": "EPSG:32642",
+    "road_density": 7.4031402752934845,
+    "intersection_density": 61.7099609375,
+    "grid_entropy": 2.818353561774916,
+    "osm_completeness": 0.648124561041019
+  },
+  {
+    "tile_id": "karachi_00192_00256",
+    "city": "karachi",
+    "region": "south_asia",
+    "i": 192,
+    "j": 256,
+    "bbox_utm": [
+      311351.70313518686,
+      2725794.6628180062,
+      343329.50102736754,
+      2757735.2292869305
+    ],
+    "utm_crs": "EPSG:32642",
+    "road_density": 4.122205055228574,
+    "intersection_density": 32.70703125,
+    "grid_entropy": 2.747552619507266,
+    "osm_completeness": 0.3608877101596152
+  }
+]

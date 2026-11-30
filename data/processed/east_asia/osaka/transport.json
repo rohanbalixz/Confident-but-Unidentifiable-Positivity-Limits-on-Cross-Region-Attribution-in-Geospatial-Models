@@ -1,0 +1,362 @@
+[
+  {
+    "tile_id": "osaka_00000_00000",
+    "city": "osaka",
+    "region": "east_asia",
+    "i": 0,
+    "j": 0,
+    "bbox_utm": [
+      500000.0,
+      3862615.0564499847,
+      531926.983003074,
+      3894571.55634548
+    ],
+    "utm_crs": "EPSG:32653",
+    "road_density": 3.1148586264701272,
+    "intersection_density": 10.6171875,
+    "grid_entropy": 2.873113176410327,
+    "osm_completeness": 0.20525608917429855
+  },
+  {
+    "tile_id": "osaka_00000_00064",
+    "city": "osaka",
+    "region": "east_asia",
+    "i": 0,
+    "j": 64,
+    "bbox_utm": [
+      515963.491501537,
+      3862615.0564499847,
+      547890.4745046109,
+      3894571.55634548
+    ],
+    "utm_crs": "EPSG:32653",
+    "road_density": 3.1299409386277524,
+    "intersection_density": 11.6474609375,
+    "grid_entropy": 2.884440709369457,
+    "osm_completeness": 0.2062499501421359
+  },
+  {
+    "tile_id": "osaka_00000_00128",
+    "city": "osaka",
+    "region": "east_asia",
+    "i": 0,
+    "j": 128,
+    "bbox_utm": [
+      531926.983003074,
+      3862615.0564499847,
+      563853.9660061479,
+      3894571.55634548
+    ],
+    "utm_crs": "EPSG:32653",
+    "road_density": 3.8302857103709336,
+    "intersection_density": 19.15625,
+    "grid_entropy": 2.869394310333703,
+    "osm_completeness": 0.2523997264755084
+  },
+  {
+    "tile_id": "osaka_00000_00192",
+    "city": "osaka",
+    "region": "east_asia",
+    "i": 0,
+    "j": 192,
+    "bbox_utm": [
+      547890.4745046109,
+      3862615.0564499847,
+      579817.4575076848,
+      3894571.55634548
+    ],
+    "utm_crs": "EPSG:32653",
+    "road_density": 5.874402232403617,
+    "intersection_density": 39.7734375,
+    "grid_entropy": 2.764999489184747,
+    "osm_completeness": 0.38709841217620317
+  },
+  {
+    "tile_id": "osaka_00064_00000",
+    "city": "osaka",
+    "region": "east_asia",
+    "i": 64,
+    "j": 0,
+    "bbox_utm": [
+      500000.0,
+      3846636.8065022375,
+      531926.983003074,
+      3878593.3063977323
+    ],
+    "utm_crs": "EPSG:32653",
+    "road_density": 4.567094920648364,
+    "intersection_density": 19.4853515625,
+    "grid_entropy": 2.88703769933153,
+    "osm_completeness": 0.30095235601829223
+  },
+  {
+    "tile_id": "osaka_00064_00064",
+    "city": "osaka",
+    "region": "east_asia",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      515963.491501537,
+      3846636.8065022375,
+      547890.4745046109,
+      3878593.3063977323
+    ],
+    "utm_crs": "EPSG:32653",
+    "road_density": 7.199488732771072,
+    "intersection_density": 49.0185546875,
+    "grid_entropy": 2.868379941538084,
+    "osm_completeness": 0.47441604212312044
+  },
+  {
+    "tile_id": "osaka_00064_00128",
+    "city": "osaka",
+    "region": "east_asia",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      531926.983003074,
+      3846636.8065022375,
+      563853.9660061479,
+      3878593.3063977323
+    ],
+    "utm_crs": "EPSG:32653",
+    "road_density": 10.352608941302112,
+    "intersection_density": 83.912109375,
+    "grid_entropy": 2.83900156221068,
+    "osm_completeness": 0.6821934087103667
+  },
+  {
+    "tile_id": "osaka_00064_00192",
+    "city": "osaka",
+    "region": "east_asia",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      547890.4745046109,
+      3846636.8065022375,
+      579817.4575076848,
+      3878593.3063977323
+    ],
+    "utm_crs": "EPSG:32653",
+    "road_density": 11.078748988876852,
+    "intersection_density": 86.234375,
+    "grid_entropy": 2.787185033371184,
+    "osm_completeness": 0.7300429852823003
+  },
+  {
+    "tile_id": "osaka_00128_00000",
+    "city": "osaka",
+    "region": "east_asia",
+    "i": 128,
+    "j": 0,
+    "bbox_utm": [
+      500000.0,
+      3830658.55655449,
+      531926.983003074,
+      3862615.0564499847
+    ],
+    "utm_crs": "EPSG:32653",
+    "road_density": 7.798522720939202,
+    "intersection_density": 49.513671875,
+    "grid_entropy": 2.878162705802162,
+    "osm_completeness": 0.5138898637113608
+  },
+  {
+    "tile_id": "osaka_00128_00064",
+    "city": "osaka",
+    "region": "east_asia",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      515963.491501537,
+      3830658.55655449,
+      547890.4745046109,
+      3862615.0564499847
+    ],
+    "utm_crs": "EPSG:32653",
+    "road_density": 11.779103349910004,
+    "intersection_density": 94.6474609375,
+    "grid_entropy": 2.8310650786633085,
+    "osm_completeness": 0.7761933935095702
+  },
+  {
+    "tile_id": "osaka_00128_00128",
+    "city": "osaka",
+    "region": "east_asia",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      531926.983003074,
+      3830658.55655449,
+      563853.9660061479,
+      3862615.0564499847
+    ],
+    "utm_crs": "EPSG:32653",
+    "road_density": 17.369887761056585,
+    "intersection_density": 155.7802734375,
+    "grid_entropy": 2.768403599737968,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "osaka_00128_00192",
+    "city": "osaka",
+    "region": "east_asia",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      547890.4745046109,
+      3830658.55655449,
+      579817.4575076848,
+      3862615.0564499847
+    ],
+    "utm_crs": "EPSG:32653",
+    "road_density": 14.634281927324482,
+    "intersection_density": 123.1611328125,
+    "grid_entropy": 2.764562410828981,
+    "osm_completeness": 0.9643376590997097
+  },
+  {
+    "tile_id": "osaka_00192_00000",
+    "city": "osaka",
+    "region": "east_asia",
+    "i": 192,
+    "j": 0,
+    "bbox_utm": [
+      500000.0,
+      3814680.306606742,
+      531926.983003074,
+      3846636.8065022375
+    ],
+    "utm_crs": "EPSG:32653",
+    "road_density": 4.7834439626396685,
+    "intersection_density": 34.79296875,
+    "grid_entropy": 2.86109437867073,
+    "osm_completeness": 0.3152088483927359
+  },
+  {
+    "tile_id": "osaka_00192_00064",
+    "city": "osaka",
+    "region": "east_asia",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      515963.491501537,
+      3814680.306606742,
+      547890.4745046109,
+      3846636.8065022375
+    ],
+    "utm_crs": "EPSG:32653",
+    "road_density": 9.227349285598242,
+    "intersection_density": 76.474609375,
+    "grid_entropy": 2.8440465046150334,
+    "osm_completeness": 0.6080435277903669
+  },
+  {
+    "tile_id": "osaka_00192_00128",
+    "city": "osaka",
+    "region": "east_asia",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      531926.983003074,
+      3814680.306606742,
+      563853.9660061479,
+      3846636.8065022375
+    ],
+    "utm_crs": "EPSG:32653",
+    "road_density": 16.078568035012147,
+    "intersection_density": 140.849609375,
+    "grid_entropy": 2.75517244571664,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "osaka_00192_00192",
+    "city": "osaka",
+    "region": "east_asia",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      547890.4745046109,
+      3814680.306606742,
+      579817.4575076848,
+      3846636.8065022375
+    ],
+    "utm_crs": "EPSG:32653",
+    "road_density": 15.075131202814227,
+    "intersection_density": 123.3193359375,
+    "grid_entropy": 2.6896602418464033,
+    "osm_completeness": 0.9933877731027619
+  },
+  {
+    "tile_id": "osaka_00256_00000",
+    "city": "osaka",
+    "region": "east_asia",
+    "i": 256,
+    "j": 0,
+    "bbox_utm": [
+      500000.0,
+      3798702.0566589944,
+      531926.983003074,
+      3830658.55655449
+    ],
+    "utm_crs": "EPSG:32653",
+    "road_density": 1.3938257542402548,
+    "intersection_density": 9.0986328125,
+    "grid_entropy": 2.871826094555782,
+    "osm_completeness": 0.09184725780957219
+  },
+  {
+    "tile_id": "osaka_00256_00064",
+    "city": "osaka",
+    "region": "east_asia",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      515963.491501537,
+      3798702.0566589944,
+      547890.4745046109,
+      3830658.55655449
+    ],
+    "utm_crs": "EPSG:32653",
+    "road_density": 6.331458080983854,
+    "intersection_density": 46.9404296875,
+    "grid_entropy": 2.8841271110880555,
+    "osm_completeness": 0.4172164712163763
+  },
+  {
+    "tile_id": "osaka_00256_00128",
+    "city": "osaka",
+    "region": "east_asia",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      531926.983003074,
+      3798702.0566589944,
+      563853.9660061479,
+      3830658.55655449
+    ],
+    "utm_crs": "EPSG:32653",
+    "road_density": 9.825387946835178,
+    "intersection_density": 74.7314453125,
+    "grid_entropy": 2.861062213221281,
+    "osm_completeness": 0.6474517615180185
+  },
+  {
+    "tile_id": "osaka_00256_00192",
+    "city": "osaka",
+    "region": "east_asia",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      547890.4745046109,
+      3798702.0566589944,
+      579817.4575076848,
+      3830658.55655449
+    ],
+    "utm_crs": "EPSG:32653",
+    "road_density": 9.258192453006163,
+    "intersection_density": 62.9873046875,
+    "grid_entropy": 2.7622885858972754,
+    "osm_completeness": 0.6100759628633745
+  }
+]

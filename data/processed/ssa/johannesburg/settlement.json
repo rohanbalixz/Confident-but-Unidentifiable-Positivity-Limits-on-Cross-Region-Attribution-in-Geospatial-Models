@@ -1,0 +1,452 @@
+[
+  {
+    "tile_id": "johannesburg_00000_00000",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 0,
+    "j": 0,
+    "bbox_utm": [
+      554712.9168348679,
+      7124640.0202353215,
+      586653.1172040475,
+      7156626.155186964
+    ],
+    "utm_crs": "EPSG:32735",
+    "builtup_frac": 0.012456034310162067,
+    "fragmentation": 0.025146484375,
+    "compactness": 0.7753722948185627,
+    "contiguity": 0.7692307692307693
+  },
+  {
+    "tile_id": "johannesburg_00000_00064",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 0,
+    "j": 64,
+    "bbox_utm": [
+      570683.0170194576,
+      7124640.0202353215,
+      602623.2173886372,
+      7156626.155186964
+    ],
+    "utm_crs": "EPSG:32735",
+    "builtup_frac": 0.01782764308154583,
+    "fragmentation": 0.031005859375,
+    "compactness": 0.9301991068190186,
+    "contiguity": 0.44047619047619047
+  },
+  {
+    "tile_id": "johannesburg_00000_00128",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 0,
+    "j": 128,
+    "bbox_utm": [
+      586653.1172040475,
+      7124640.0202353215,
+      618593.317573227,
+      7156626.155186964
+    ],
+    "utm_crs": "EPSG:32735",
+    "builtup_frac": 0.08311842381954193,
+    "fragmentation": 0.292724609375,
+    "compactness": 0.8461675019876318,
+    "contiguity": 0.15359116022099448
+  },
+  {
+    "tile_id": "johannesburg_00000_00192",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 0,
+    "j": 192,
+    "bbox_utm": [
+      602623.2173886372,
+      7124640.0202353215,
+      634563.4177578167,
+      7156626.155186964
+    ],
+    "utm_crs": "EPSG:32735",
+    "builtup_frac": 0.15022113919258118,
+    "fragmentation": 0.621826171875,
+    "compactness": 0.7752797650786954,
+    "contiguity": 0.20636499254102436
+  },
+  {
+    "tile_id": "johannesburg_00000_00256",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 0,
+    "j": 256,
+    "bbox_utm": [
+      618593.317573227,
+      7124640.0202353215,
+      650533.5179424066,
+      7156626.155186964
+    ],
+    "utm_crs": "EPSG:32735",
+    "builtup_frac": 0.10522214323282242,
+    "fragmentation": 0.4423828125,
+    "compactness": 0.7844319424923227,
+    "contiguity": 0.2736987245777318
+  },
+  {
+    "tile_id": "johannesburg_00064_00000",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 64,
+    "j": 0,
+    "bbox_utm": [
+      554712.9168348679,
+      7108646.9527595,
+      586653.1172040475,
+      7140633.087711142
+    ],
+    "utm_crs": "EPSG:32735",
+    "builtup_frac": 0.02716195210814476,
+    "fragmentation": 0.085205078125,
+    "compactness": 0.8590106083973084,
+    "contiguity": 0.15932914046121593
+  },
+  {
+    "tile_id": "johannesburg_00064_00064",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      570683.0170194576,
+      7108646.9527595,
+      602623.2173886372,
+      7140633.087711142
+    ],
+    "utm_crs": "EPSG:32735",
+    "builtup_frac": 0.087496317923069,
+    "fragmentation": 0.360107421875,
+    "compactness": 0.77246519449139,
+    "contiguity": 0.3353738522081329
+  },
+  {
+    "tile_id": "johannesburg_00064_00128",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      586653.1172040475,
+      7108646.9527595,
+      618593.317573227,
+      7140633.087711142
+    ],
+    "utm_crs": "EPSG:32735",
+    "builtup_frac": 0.15511152148246765,
+    "fragmentation": 0.619140625,
+    "compactness": 0.785727456202512,
+    "contiguity": 0.4066115702479339
+  },
+  {
+    "tile_id": "johannesburg_00064_00192",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      602623.2173886372,
+      7108646.9527595,
+      634563.4177578167,
+      7140633.087711142
+    ],
+    "utm_crs": "EPSG:32735",
+    "builtup_frac": 0.15026284754276276,
+    "fragmentation": 0.564453125,
+    "compactness": 0.7894243251158294,
+    "contiguity": 0.22488038277511962
+  },
+  {
+    "tile_id": "johannesburg_00064_00256",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 64,
+    "j": 256,
+    "bbox_utm": [
+      618593.317573227,
+      7108646.9527595,
+      650533.5179424066,
+      7140633.087711142
+    ],
+    "utm_crs": "EPSG:32735",
+    "builtup_frac": 0.07636857032775879,
+    "fragmentation": 0.27734375,
+    "compactness": 0.7853774739918917,
+    "contiguity": 0.30345572354211664
+  },
+  {
+    "tile_id": "johannesburg_00128_00000",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 128,
+    "j": 0,
+    "bbox_utm": [
+      554712.9168348679,
+      7092653.885283678,
+      586653.1172040475,
+      7124640.0202353215
+    ],
+    "utm_crs": "EPSG:32735",
+    "builtup_frac": 0.0758802741765976,
+    "fragmentation": 0.30126953125,
+    "compactness": 0.830172686038643,
+    "contiguity": 0.23414376321353064
+  },
+  {
+    "tile_id": "johannesburg_00128_00064",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      570683.0170194576,
+      7092653.885283678,
+      602623.2173886372,
+      7124640.0202353215
+    ],
+    "utm_crs": "EPSG:32735",
+    "builtup_frac": 0.1805739402770996,
+    "fragmentation": 0.79541015625,
+    "compactness": 0.7854039494577963,
+    "contiguity": 0.1651031894934334
+  },
+  {
+    "tile_id": "johannesburg_00128_00128",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      586653.1172040475,
+      7092653.885283678,
+      618593.317573227,
+      7124640.0202353215
+    ],
+    "utm_crs": "EPSG:32735",
+    "builtup_frac": 0.24340292811393738,
+    "fragmentation": 1.0439453125,
+    "compactness": 0.7250363867312628,
+    "contiguity": 0.28346876248834424
+  },
+  {
+    "tile_id": "johannesburg_00128_00192",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      602623.2173886372,
+      7092653.885283678,
+      634563.4177578167,
+      7124640.0202353215
+    ],
+    "utm_crs": "EPSG:32735",
+    "builtup_frac": 0.21756087243556976,
+    "fragmentation": 0.8935546875,
+    "compactness": 0.7607186406047064,
+    "contiguity": 0.21309963099630996
+  },
+  {
+    "tile_id": "johannesburg_00128_00256",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 128,
+    "j": 256,
+    "bbox_utm": [
+      618593.317573227,
+      7092653.885283678,
+      650533.5179424066,
+      7124640.0202353215
+    ],
+    "utm_crs": "EPSG:32735",
+    "builtup_frac": 0.13300389051437378,
+    "fragmentation": 0.54443359375,
+    "compactness": 0.7931026374393706,
+    "contiguity": 0.23509655751469352
+  },
+  {
+    "tile_id": "johannesburg_00192_00000",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 192,
+    "j": 0,
+    "bbox_utm": [
+      554712.9168348679,
+      7076660.817807857,
+      586653.1172040475,
+      7108646.9527595
+    ],
+    "utm_crs": "EPSG:32735",
+    "builtup_frac": 0.07256922125816345,
+    "fragmentation": 0.30517578125,
+    "compactness": 0.8066075166241169,
+    "contiguity": 0.24858757062146894
+  },
+  {
+    "tile_id": "johannesburg_00192_00064",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      570683.0170194576,
+      7076660.817807857,
+      602623.2173886372,
+      7108646.9527595
+    ],
+    "utm_crs": "EPSG:32735",
+    "builtup_frac": 0.1342121809720993,
+    "fragmentation": 0.5888671875,
+    "compactness": 0.8130916113731154,
+    "contiguity": 0.21963095848282932
+  },
+  {
+    "tile_id": "johannesburg_00192_00128",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      586653.1172040475,
+      7076660.817807857,
+      618593.317573227,
+      7108646.9527595
+    ],
+    "utm_crs": "EPSG:32735",
+    "builtup_frac": 0.18621739745140076,
+    "fragmentation": 0.810791015625,
+    "compactness": 0.730856307175658,
+    "contiguity": 0.1283545197740113
+  },
+  {
+    "tile_id": "johannesburg_00192_00192",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      602623.2173886372,
+      7076660.817807857,
+      634563.4177578167,
+      7108646.9527595
+    ],
+    "utm_crs": "EPSG:32735",
+    "builtup_frac": 0.1759110987186432,
+    "fragmentation": 0.7685546875,
+    "compactness": 0.7447244597404926,
+    "contiguity": 0.20875232774674116
+  },
+  {
+    "tile_id": "johannesburg_00192_00256",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 192,
+    "j": 256,
+    "bbox_utm": [
+      618593.317573227,
+      7076660.817807857,
+      650533.5179424066,
+      7108646.9527595
+    ],
+    "utm_crs": "EPSG:32735",
+    "builtup_frac": 0.12085318565368652,
+    "fragmentation": 0.542724609375,
+    "compactness": 0.8038891322130716,
+    "contiguity": 0.21907060953530477
+  },
+  {
+    "tile_id": "johannesburg_00256_00000",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 256,
+    "j": 0,
+    "bbox_utm": [
+      554712.9168348679,
+      7060667.750332035,
+      586653.1172040475,
+      7092653.885283678
+    ],
+    "utm_crs": "EPSG:32735",
+    "builtup_frac": 0.04166539013385773,
+    "fragmentation": 0.19140625,
+    "compactness": 0.7517337617346656,
+    "contiguity": 0.16292134831460675
+  },
+  {
+    "tile_id": "johannesburg_00256_00064",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      570683.0170194576,
+      7060667.750332035,
+      602623.2173886372,
+      7092653.885283678
+    ],
+    "utm_crs": "EPSG:32735",
+    "builtup_frac": 0.06475239992141724,
+    "fragmentation": 0.2705078125,
+    "compactness": 0.8280958374607398,
+    "contiguity": 0.11394891944990176
+  },
+  {
+    "tile_id": "johannesburg_00256_00128",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      586653.1172040475,
+      7060667.750332035,
+      618593.317573227,
+      7092653.885283678
+    ],
+    "utm_crs": "EPSG:32735",
+    "builtup_frac": 0.07397238910198212,
+    "fragmentation": 0.27978515625,
+    "compactness": 0.8092931551376761,
+    "contiguity": 0.18221976808393153
+  },
+  {
+    "tile_id": "johannesburg_00256_00192",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      602623.2173886372,
+      7060667.750332035,
+      634563.4177578167,
+      7092653.885283678
+    ],
+    "utm_crs": "EPSG:32735",
+    "builtup_frac": 0.06336063891649246,
+    "fragmentation": 0.248779296875,
+    "compactness": 0.7416874226921022,
+    "contiguity": 0.1910828025477707
+  },
+  {
+    "tile_id": "johannesburg_00256_00256",
+    "city": "johannesburg",
+    "region": "ssa",
+    "i": 256,
+    "j": 256,
+    "bbox_utm": [
+      618593.317573227,
+      7060667.750332035,
+      650533.5179424066,
+      7092653.885283678
+    ],
+    "utm_crs": "EPSG:32735",
+    "builtup_frac": 0.05184546113014221,
+    "fragmentation": 0.23486328125,
+    "compactness": 0.8131927161200657,
+    "contiguity": 0.1850481125092524
+  }
+]

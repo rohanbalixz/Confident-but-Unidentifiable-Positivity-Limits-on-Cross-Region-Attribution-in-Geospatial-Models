@@ -1,0 +1,124 @@
+{
+  "description": "cluster-bootstrap by city on the corrected mean(L*d) bound",
+  "N_bootstrap": 2000,
+  "k": 15,
+  "percentile": 90,
+  "per_region": {
+    "andes": {
+      "n_cities": 11,
+      "cities": [
+        "arequipa",
+        "bogota",
+        "cali",
+        "caracas",
+        "cochabamba",
+        "cusco",
+        "la_paz",
+        "lima",
+        "medellin",
+        "quito",
+        "santiago"
+      ],
+      "observed_gap": -0.2945621503942624,
+      "coverage_probability": 0.377,
+      "bound_mean": 0.2777584244224452,
+      "bound_95ci": [
+        0.21344939144282518,
+        0.3464001268509657
+      ],
+      "excess_mean": 0.016976877018383577,
+      "excess_95ci": [
+        -0.0885600711209963,
+        0.11542878223803839
+      ],
+      "claim": "NOT bounded (cluster-bootstrap, 2000 reps)"
+    },
+    "east_asia": {
+      "n_cities": 11,
+      "cities": [
+        "beijing",
+        "busan",
+        "chengdu",
+        "chongqing",
+        "osaka",
+        "pearl_river_delta",
+        "seoul",
+        "shanghai",
+        "taipei",
+        "tokyo",
+        "wuhan"
+      ],
+      "observed_gap": -0.1826681093134992,
+      "coverage_probability": 1.0,
+      "bound_mean": 0.4806814483898697,
+      "bound_95ci": [
+        0.28783718151996174,
+        0.76673437954132
+      ],
+      "excess_mean": -0.2973083987922195,
+      "excess_95ci": [
+        -0.5250389502624141,
+        -0.11878431506703369
+      ],
+      "claim": "bounded (cluster-bootstrap, 2000 reps)"
+    },
+    "south_asia": {
+      "n_cities": 11,
+      "cities": [
+        "ahmedabad",
+        "bengaluru",
+        "chennai",
+        "delhi",
+        "dhaka",
+        "hyderabad",
+        "karachi",
+        "kolkata",
+        "lahore",
+        "mumbai",
+        "pune"
+      ],
+      "observed_gap": -0.26249499188904013,
+      "coverage_probability": 1.0,
+      "bound_mean": 0.5469178181056717,
+      "bound_95ci": [
+        0.40974347342249334,
+        0.6916038192857716
+      ],
+      "excess_mean": -0.28398522756297334,
+      "excess_95ci": [
+        -0.44442633853470653,
+        -0.12884735906114808
+      ],
+      "claim": "bounded (cluster-bootstrap, 2000 reps)"
+    },
+    "ssa": {
+      "n_cities": 11,
+      "cities": [
+        "abidjan",
+        "accra",
+        "addis_ababa",
+        "dakar",
+        "dar_es_salaam",
+        "johannesburg",
+        "kampala",
+        "kinshasa",
+        "lagos",
+        "luanda",
+        "nairobi"
+      ],
+      "observed_gap": -0.2740833599151346,
+      "coverage_probability": 0.9955,
+      "bound_mean": 0.3791840057964655,
+      "bound_95ci": [
+        0.3179234084481966,
+        0.4531654133174951
+      ],
+      "excess_mean": -0.10424667904828269,
+      "excess_95ci": [
+        -0.17712483262743173,
+        -0.02681197160969972
+      ],
+      "claim": "bounded (cluster-bootstrap, 2000 reps)"
+    }
+  }
+}

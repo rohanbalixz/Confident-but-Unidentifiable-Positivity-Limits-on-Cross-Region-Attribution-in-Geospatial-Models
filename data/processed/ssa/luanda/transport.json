@@ -1,0 +1,218 @@
+[
+  {
+    "tile_id": "luanda_00064_00256",
+    "city": "luanda",
+    "region": "ssa",
+    "i": 64,
+    "j": 256,
+    "bbox_utm": [
+      314661.0296011548,
+      9029939.806305256,
+      346656.35916764586,
+      9061906.252569893
+    ],
+    "utm_crs": "EPSG:32733",
+    "road_density": 1.3846806227638015,
+    "intersection_density": 4.9267578125,
+    "grid_entropy": 2.8756340460915077,
+    "osm_completeness": 0.15920864948845523
+  },
+  {
+    "tile_id": "luanda_00128_00128",
+    "city": "luanda",
+    "region": "ssa",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      282665.7000346638,
+      9013956.583172938,
+      314661.0296011548,
+      9045923.029437575
+    ],
+    "utm_crs": "EPSG:32733",
+    "road_density": 3.1370424442269274,
+    "intersection_density": 21.5654296875,
+    "grid_entropy": 2.8798541253946897,
+    "osm_completeness": 0.3606927711145755
+  },
+  {
+    "tile_id": "luanda_00128_00192",
+    "city": "luanda",
+    "region": "ssa",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      298663.3648179093,
+      9013956.583172938,
+      330658.6943844003,
+      9045923.029437575
+    ],
+    "utm_crs": "EPSG:32733",
+    "road_density": 7.222131314795748,
+    "intersection_density": 51.3427734375,
+    "grid_entropy": 2.87479116539928,
+    "osm_completeness": 0.8303905999362349
+  },
+  {
+    "tile_id": "luanda_00128_00256",
+    "city": "luanda",
+    "region": "ssa",
+    "i": 128,
+    "j": 256,
+    "bbox_utm": [
+      314661.0296011548,
+      9013956.583172938,
+      346656.35916764586,
+      9045923.029437575
+    ],
+    "utm_crs": "EPSG:32733",
+    "road_density": 5.4043812473035375,
+    "intersection_density": 35.00390625,
+    "grid_entropy": 2.8687526684932396,
+    "osm_completeness": 0.6213882288513113
+  },
+  {
+    "tile_id": "luanda_00192_00064",
+    "city": "luanda",
+    "region": "ssa",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      266668.03525141825,
+      8997973.36004062,
+      298663.3648179093,
+      9029939.806305256
+    ],
+    "utm_crs": "EPSG:32733",
+    "road_density": 1.716204567446335,
+    "intersection_density": 12.396484375,
+    "grid_entropy": 2.850616544567352,
+    "osm_completeness": 0.19732681091736326
+  },
+  {
+    "tile_id": "luanda_00192_00128",
+    "city": "luanda",
+    "region": "ssa",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      282665.7000346638,
+      8997973.36004062,
+      314661.0296011548,
+      9029939.806305256
+    ],
+    "utm_crs": "EPSG:32733",
+    "road_density": 8.039328196180202,
+    "intersection_density": 55.080078125,
+    "grid_entropy": 2.8609488556617366,
+    "osm_completeness": 0.9243507592050986
+  },
+  {
+    "tile_id": "luanda_00192_00192",
+    "city": "luanda",
+    "region": "ssa",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      298663.3648179093,
+      8997973.36004062,
+      330658.6943844003,
+      9029939.806305256
+    ],
+    "utm_crs": "EPSG:32733",
+    "road_density": 13.286213782093885,
+    "intersection_density": 93.15234375,
+    "grid_entropy": 2.863883795029045,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "luanda_00192_00256",
+    "city": "luanda",
+    "region": "ssa",
+    "i": 192,
+    "j": 256,
+    "bbox_utm": [
+      314661.0296011548,
+      8997973.36004062,
+      346656.35916764586,
+      9029939.806305256
+    ],
+    "utm_crs": "EPSG:32733",
+    "road_density": 8.770374727411454,
+    "intersection_density": 58.798828125,
+    "grid_entropy": 2.862915392183329,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "luanda_00256_00064",
+    "city": "luanda",
+    "region": "ssa",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      266668.03525141825,
+      8981990.136908302,
+      298663.3648179093,
+      9013956.583172938
+    ],
+    "utm_crs": "EPSG:32733",
+    "road_density": 2.039911733201139,
+    "intersection_density": 13.4931640625,
+    "grid_entropy": 2.8593428485498804,
+    "osm_completeness": 0.23454620999199666
+  },
+  {
+    "tile_id": "luanda_00256_00128",
+    "city": "luanda",
+    "region": "ssa",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      282665.7000346638,
+      8981990.136908302,
+      314661.0296011548,
+      9013956.583172938
+    ],
+    "utm_crs": "EPSG:32733",
+    "road_density": 5.887290143053137,
+    "intersection_density": 36.951171875,
+    "grid_entropy": 2.835911848117911,
+    "osm_completeness": 0.6769124211121931
+  },
+  {
+    "tile_id": "luanda_00256_00192",
+    "city": "luanda",
+    "region": "ssa",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      298663.3648179093,
+      8981990.136908302,
+      330658.6943844003,
+      9013956.583172938
+    ],
+    "utm_crs": "EPSG:32733",
+    "road_density": 7.992425679476803,
+    "intersection_density": 50.986328125,
+    "grid_entropy": 2.819992997858264,
+    "osm_completeness": 0.9189579731581231
+  },
+  {
+    "tile_id": "luanda_00256_00256",
+    "city": "luanda",
+    "region": "ssa",
+    "i": 256,
+    "j": 256,
+    "bbox_utm": [
+      314661.0296011548,
+      8981990.136908302,
+      346656.35916764586,
+      9013956.583172938
+    ],
+    "utm_crs": "EPSG:32733",
+    "road_density": 5.512966956337354,
+    "intersection_density": 33.6005859375,
+    "grid_entropy": 2.837245753667265,
+    "osm_completeness": 0.6338732624430388
+  }
+]

@@ -1,0 +1,56 @@
+{
+  "description": "Per-region bounds under two formulas: (correct) E[L_local(z)*d(z)] and (incorrect) mean(L_local)*mean(d). Local-L is k=15 nearest-src 90th-percentile of |dY|/||dZ||.",
+  "k": 15,
+  "percentile": 90,
+  "conus_fom": 0.580817825965774,
+  "per_region": {
+    "andes": {
+      "n_tiles": 120,
+      "observed_gap": -0.2945621503942624,
+      "bound_correct": 0.27820262806490786,
+      "bound_wrong_meanLmeand": 0.30491265787100197,
+      "mean_L_local": 0.07639789407117271,
+      "mean_d": 3.9911133883735537,
+      "rho_L_d": -0.3128912453505092,
+      "excess_correct": 0.01635952232935456,
+      "covered_correct": false,
+      "correct_formula": "E[L_local(z) * d(z)]"
+    },
+    "east_asia": {
+      "n_tiles": 241,
+      "observed_gap": -0.1826681093134992,
+      "bound_correct": 0.47696841452344496,
+      "bound_wrong_meanLmeand": 0.5101672200139717,
+      "mean_L_local": 0.1944419587387783,
+      "mean_d": 2.6237506725559805,
+      "rho_L_d": -0.17311808720173266,
+      "excess_correct": -0.29430030520994577,
+      "covered_correct": true,
+      "correct_formula": "E[L_local(z) * d(z)]"
+    },
+    "south_asia": {
+      "n_tiles": 241,
+      "observed_gap": -0.26249499188904013,
+      "bound_correct": 0.5493054444310624,
+      "bound_wrong_meanLmeand": 0.6234329518265175,
+      "mean_L_local": 0.237598454371064,
+      "mean_d": 2.6238931287527874,
+      "rho_L_d": -0.4297086558285719,
+      "excess_correct": -0.2868104525420223,
+      "covered_correct": true,
+      "correct_formula": "E[L_local(z) * d(z)]"
+    },
+    "ssa": {
+      "n_tiles": 184,
+      "observed_gap": -0.2740833599151346,
+      "bound_correct": 0.3784657833453436,
+      "bound_wrong_meanLmeand": 0.40882776541578036,
+      "mean_L_local": 0.17813712921643945,
+      "mean_d": 2.2950171433325846,
+      "rho_L_d": -0.35997971109584864,
+      "excess_correct": -0.10438242343020898,
+      "covered_correct": true,
+      "correct_formula": "E[L_local(z) * d(z)]"
+    }
+  }
+}

@@ -1,0 +1,416 @@
+[
+  {
+    "tile_id": "kampala_00000_00064",
+    "city": "kampala",
+    "region": "ssa",
+    "i": 0,
+    "j": 64,
+    "bbox_utm": [
+      413591.1075796799,
+      62013.58532684983,
+      445527.4156315222,
+      93950.7005866756
+    ],
+    "utm_crs": "EPSG:32636",
+    "road_density": 1.4831426250858133,
+    "intersection_density": 1.794921875,
+    "grid_entropy": 2.887045932445185,
+    "osm_completeness": 0.23488544183023127
+  },
+  {
+    "tile_id": "kampala_00000_00128",
+    "city": "kampala",
+    "region": "ssa",
+    "i": 0,
+    "j": 128,
+    "bbox_utm": [
+      429559.26160560106,
+      62013.58532684983,
+      461495.5696574433,
+      93950.7005866756
+    ],
+    "utm_crs": "EPSG:32636",
+    "road_density": 1.872763453473197,
+    "intersection_density": 3.0849609375,
+    "grid_entropy": 2.884888070538584,
+    "osm_completeness": 0.2965897303282685
+  },
+  {
+    "tile_id": "kampala_00000_00192",
+    "city": "kampala",
+    "region": "ssa",
+    "i": 0,
+    "j": 192,
+    "bbox_utm": [
+      445527.4156315222,
+      62013.58532684983,
+      477463.72368336446,
+      93950.7005866756
+    ],
+    "utm_crs": "EPSG:32636",
+    "road_density": 1.9667401412824639,
+    "intersection_density": 3.5234375,
+    "grid_entropy": 2.8837475938905244,
+    "osm_completeness": 0.3114728275196423
+  },
+  {
+    "tile_id": "kampala_00000_00256",
+    "city": "kampala",
+    "region": "ssa",
+    "i": 0,
+    "j": 256,
+    "bbox_utm": [
+      461495.5696574433,
+      62013.58532684983,
+      493431.8777092856,
+      93950.7005866756
+    ],
+    "utm_crs": "EPSG:32636",
+    "road_density": 1.8626701868116227,
+    "intersection_density": 3.3525390625,
+    "grid_entropy": 2.8838395148021303,
+    "osm_completeness": 0.29499125870509807
+  },
+  {
+    "tile_id": "kampala_00064_00000",
+    "city": "kampala",
+    "region": "ssa",
+    "i": 64,
+    "j": 0,
+    "bbox_utm": [
+      397622.9535537588,
+      46045.02769693695,
+      429559.26160560106,
+      77982.14295676272
+    ],
+    "utm_crs": "EPSG:32636",
+    "road_density": 1.828870776943229,
+    "intersection_density": 2.57421875,
+    "grid_entropy": 2.8890154200762366,
+    "osm_completeness": 0.2896384428758858
+  },
+  {
+    "tile_id": "kampala_00064_00064",
+    "city": "kampala",
+    "region": "ssa",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      413591.1075796799,
+      46045.02769693695,
+      445527.4156315222,
+      77982.14295676272
+    ],
+    "utm_crs": "EPSG:32636",
+    "road_density": 2.1029635971994107,
+    "intersection_density": 3.9404296875,
+    "grid_entropy": 2.8895767106319528,
+    "osm_completeness": 0.33304654948643003
+  },
+  {
+    "tile_id": "kampala_00064_00128",
+    "city": "kampala",
+    "region": "ssa",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      429559.26160560106,
+      46045.02769693695,
+      461495.5696574433,
+      77982.14295676272
+    ],
+    "utm_crs": "EPSG:32636",
+    "road_density": 3.063174369023059,
+    "intersection_density": 8.7568359375,
+    "grid_entropy": 2.8874159944863345,
+    "osm_completeness": 0.4851152228393353
+  },
+  {
+    "tile_id": "kampala_00064_00192",
+    "city": "kampala",
+    "region": "ssa",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      445527.4156315222,
+      46045.02769693695,
+      477463.72368336446,
+      77982.14295676272
+    ],
+    "utm_crs": "EPSG:32636",
+    "road_density": 3.325640294034731,
+    "intersection_density": 9.572265625,
+    "grid_entropy": 2.886781358003339,
+    "osm_completeness": 0.5266819769188225
+  },
+  {
+    "tile_id": "kampala_00064_00256",
+    "city": "kampala",
+    "region": "ssa",
+    "i": 64,
+    "j": 256,
+    "bbox_utm": [
+      461495.5696574433,
+      46045.02769693695,
+      493431.8777092856,
+      77982.14295676272
+    ],
+    "utm_crs": "EPSG:32636",
+    "road_density": 2.705125237214491,
+    "intersection_density": 6.47265625,
+    "grid_entropy": 2.8881360710300905,
+    "osm_completeness": 0.4284109470001049
+  },
+  {
+    "tile_id": "kampala_00128_00000",
+    "city": "kampala",
+    "region": "ssa",
+    "i": 128,
+    "j": 0,
+    "bbox_utm": [
+      397622.9535537588,
+      30076.47006702407,
+      429559.26160560106,
+      62013.58532684983
+    ],
+    "utm_crs": "EPSG:32636",
+    "road_density": 1.939967087856163,
+    "intersection_density": 3.0947265625,
+    "grid_entropy": 2.8898083491236926,
+    "osm_completeness": 0.3072327764437606
+  },
+  {
+    "tile_id": "kampala_00128_00064",
+    "city": "kampala",
+    "region": "ssa",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      413591.1075796799,
+      30076.47006702407,
+      445527.4156315222,
+      62013.58532684983
+    ],
+    "utm_crs": "EPSG:32636",
+    "road_density": 3.2237155174395467,
+    "intersection_density": 10.365234375,
+    "grid_entropy": 2.889619016586063,
+    "osm_completeness": 0.510540140133151
+  },
+  {
+    "tile_id": "kampala_00128_00128",
+    "city": "kampala",
+    "region": "ssa",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      429559.26160560106,
+      30076.47006702407,
+      461495.5696574433,
+      62013.58532684983
+    ],
+    "utm_crs": "EPSG:32636",
+    "road_density": 6.465175726815253,
+    "intersection_density": 29.9384765625,
+    "grid_entropy": 2.887325648307101,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "kampala_00128_00192",
+    "city": "kampala",
+    "region": "ssa",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      445527.4156315222,
+      30076.47006702407,
+      477463.72368336446,
+      62013.58532684983
+    ],
+    "utm_crs": "EPSG:32636",
+    "road_density": 6.427558624377895,
+    "intersection_density": 28.990234375,
+    "grid_entropy": 2.8864697195422298,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "kampala_00128_00256",
+    "city": "kampala",
+    "region": "ssa",
+    "i": 128,
+    "j": 256,
+    "bbox_utm": [
+      461495.5696574433,
+      30076.47006702407,
+      493431.8777092856,
+      62013.58532684983
+    ],
+    "utm_crs": "EPSG:32636",
+    "road_density": 3.6318496738792962,
+    "intersection_density": 11.2783203125,
+    "grid_entropy": 2.8877494073413437,
+    "osm_completeness": 0.5751763861960086
+  },
+  {
+    "tile_id": "kampala_00192_00000",
+    "city": "kampala",
+    "region": "ssa",
+    "i": 192,
+    "j": 0,
+    "bbox_utm": [
+      397622.9535537588,
+      14107.912437111183,
+      429559.26160560106,
+      46045.02769693695
+    ],
+    "utm_crs": "EPSG:32636",
+    "road_density": 2.0201426446386903,
+    "intersection_density": 3.609375,
+    "grid_entropy": 2.886179746997258,
+    "osm_completeness": 0.3199301871717134
+  },
+  {
+    "tile_id": "kampala_00192_00064",
+    "city": "kampala",
+    "region": "ssa",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      413591.1075796799,
+      14107.912437111183,
+      445527.4156315222,
+      46045.02769693695
+    ],
+    "utm_crs": "EPSG:32636",
+    "road_density": 3.3847975366527248,
+    "intersection_density": 11.6767578125,
+    "grid_entropy": 2.888180066801115,
+    "osm_completeness": 0.53605071518766
+  },
+  {
+    "tile_id": "kampala_00192_00128",
+    "city": "kampala",
+    "region": "ssa",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      429559.26160560106,
+      14107.912437111183,
+      461495.5696574433,
+      46045.02769693695
+    ],
+    "utm_crs": "EPSG:32636",
+    "road_density": 6.681429507357449,
+    "intersection_density": 33.01171875,
+    "grid_entropy": 2.8872919079124264,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "kampala_00192_00192",
+    "city": "kampala",
+    "region": "ssa",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      445527.4156315222,
+      14107.912437111183,
+      477463.72368336446,
+      46045.02769693695
+    ],
+    "utm_crs": "EPSG:32636",
+    "road_density": 5.861382149504542,
+    "intersection_density": 28.96875,
+    "grid_entropy": 2.88661179148852,
+    "osm_completeness": 0.9282676612726624
+  },
+  {
+    "tile_id": "kampala_00192_00256",
+    "city": "kampala",
+    "region": "ssa",
+    "i": 192,
+    "j": 256,
+    "bbox_utm": [
+      461495.5696574433,
+      14107.912437111183,
+      493431.8777092856,
+      46045.02769693695
+    ],
+    "utm_crs": "EPSG:32636",
+    "road_density": 2.726330857238753,
+    "intersection_density": 8.390625,
+    "grid_entropy": 2.886795955889169,
+    "osm_completeness": 0.4317692831064484
+  },
+  {
+    "tile_id": "kampala_00256_00000",
+    "city": "kampala",
+    "region": "ssa",
+    "i": 256,
+    "j": 0,
+    "bbox_utm": [
+      397622.9535537588,
+      -1860.6451928016904,
+      429559.26160560106,
+      30076.47006702407
+    ],
+    "utm_crs": "EPSG:32636",
+    "road_density": 1.5077804159402928,
+    "intersection_density": 2.740234375,
+    "grid_entropy": 2.8864987195354828,
+    "osm_completeness": 0.23878733116487325
+  },
+  {
+    "tile_id": "kampala_00256_00064",
+    "city": "kampala",
+    "region": "ssa",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      413591.1075796799,
+      -1860.6451928016904,
+      445527.4156315222,
+      30076.47006702407
+    ],
+    "utm_crs": "EPSG:32636",
+    "road_density": 2.1012490977505647,
+    "intersection_density": 6.3037109375,
+    "grid_entropy": 2.887256887944244,
+    "osm_completeness": 0.3327750240419121
+  },
+  {
+    "tile_id": "kampala_00256_00128",
+    "city": "kampala",
+    "region": "ssa",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      429559.26160560106,
+      -1860.6451928016904,
+      461495.5696574433,
+      30076.47006702407
+    ],
+    "utm_crs": "EPSG:32636",
+    "road_density": 3.0389063598876005,
+    "intersection_density": 13.0380859375,
+    "grid_entropy": 2.887839944311339,
+    "osm_completeness": 0.48127189587151087
+  },
+  {
+    "tile_id": "kampala_00256_00192",
+    "city": "kampala",
+    "region": "ssa",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      445527.4156315222,
+      -1860.6451928016904,
+      477463.72368336446,
+      30076.47006702407
+    ],
+    "utm_crs": "EPSG:32636",
+    "road_density": 2.051096435909618,
+    "intersection_density": 8.859375,
+    "grid_entropy": 2.888005558838243,
+    "osm_completeness": 0.3248323421067939
+  }
+]

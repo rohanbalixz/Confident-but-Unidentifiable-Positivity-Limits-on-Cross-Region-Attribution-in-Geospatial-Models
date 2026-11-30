@@ -1,0 +1,200 @@
+[
+  {
+    "tile_id": "medellin_00064_00128",
+    "city": "medellin",
+    "region": "andes",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      414627.99745451333,
+      698141.0837076943,
+      446624.53348930646,
+      730122.2182252645
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 2.048317094232957,
+    "intersection_density": 4.1025390625,
+    "grid_entropy": 2.8883850387347376,
+    "osm_completeness": 0.41467708605245784
+  },
+  {
+    "tile_id": "medellin_00064_00192",
+    "city": "medellin",
+    "region": "andes",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      430626.2654719099,
+      698141.0837076943,
+      462622.801506703,
+      730122.2182252645
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 2.316160054009883,
+    "intersection_density": 4.5966796875,
+    "grid_entropy": 2.8883322113473646,
+    "osm_completeness": 0.46890127741065846
+  },
+  {
+    "tile_id": "medellin_00128_00128",
+    "city": "medellin",
+    "region": "andes",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      414627.99745451333,
+      682150.5164489092,
+      446624.53348930646,
+      714131.6509664793
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 4.271143414195226,
+    "intersection_density": 20.298828125,
+    "grid_entropy": 2.8837355591500886,
+    "osm_completeness": 0.864683163606498
+  },
+  {
+    "tile_id": "medellin_00128_00192",
+    "city": "medellin",
+    "region": "andes",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      430626.2654719099,
+      682150.5164489092,
+      462622.801506703,
+      714131.6509664793
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 4.9395473324364945,
+    "intersection_density": 21.5625,
+    "grid_entropy": 2.8859915585031355,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "medellin_00128_00256",
+    "city": "medellin",
+    "region": "andes",
+    "i": 128,
+    "j": 256,
+    "bbox_utm": [
+      446624.53348930646,
+      682150.5164489092,
+      478621.0695240996,
+      714131.6509664793
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 2.3267952189134387,
+    "intersection_density": 4.046875,
+    "grid_entropy": 2.889673922893327,
+    "osm_completeness": 0.4710543420920551
+  },
+  {
+    "tile_id": "medellin_00192_00128",
+    "city": "medellin",
+    "region": "andes",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      414627.99745451333,
+      666159.9491901242,
+      446624.53348930646,
+      698141.0837076943
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 4.337361803362647,
+    "intersection_density": 21.59765625,
+    "grid_entropy": 2.883921683069985,
+    "osm_completeness": 0.8780889242381625
+  },
+  {
+    "tile_id": "medellin_00192_00192",
+    "city": "medellin",
+    "region": "andes",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      430626.2654719099,
+      666159.9491901242,
+      462622.801506703,
+      698141.0837076943
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 5.19113886872631,
+    "intersection_density": 23.966796875,
+    "grid_entropy": 2.885820027875878,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "medellin_00192_00256",
+    "city": "medellin",
+    "region": "andes",
+    "i": 192,
+    "j": 256,
+    "bbox_utm": [
+      446624.53348930646,
+      666159.9491901242,
+      478621.0695240996,
+      698141.0837076943
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 3.0030797999325314,
+    "intersection_density": 7.2392578125,
+    "grid_entropy": 2.889376341040549,
+    "osm_completeness": 0.6079666005449985
+  },
+  {
+    "tile_id": "medellin_00256_00128",
+    "city": "medellin",
+    "region": "andes",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      414627.99745451333,
+      650169.3819313392,
+      446624.53348930646,
+      682150.5164489092
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 2.103049230195043,
+    "intersection_density": 5.3369140625,
+    "grid_entropy": 2.887871525640535,
+    "osm_completeness": 0.4257574811329295
+  },
+  {
+    "tile_id": "medellin_00256_00192",
+    "city": "medellin",
+    "region": "andes",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      430626.2654719099,
+      650169.3819313392,
+      462622.801506703,
+      682150.5164489092
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 2.4968239795329086,
+    "intersection_density": 7.203125,
+    "grid_entropy": 2.8895701740409123,
+    "osm_completeness": 0.5054762737340384
+  },
+  {
+    "tile_id": "medellin_00256_00256",
+    "city": "medellin",
+    "region": "andes",
+    "i": 256,
+    "j": 256,
+    "bbox_utm": [
+      446624.53348930646,
+      650169.3819313392,
+      478621.0695240996,
+      682150.5164489092
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 2.0801830908594385,
+    "intersection_density": 5.2646484375,
+    "grid_entropy": 2.8886809131941553,
+    "osm_completeness": 0.4211282838003218
+  }
+]

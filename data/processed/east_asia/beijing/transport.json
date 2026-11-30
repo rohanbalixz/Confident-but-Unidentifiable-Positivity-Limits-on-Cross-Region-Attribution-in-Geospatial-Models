@@ -1,0 +1,362 @@
+[
+  {
+    "tile_id": "beijing_00000_00000",
+    "city": "beijing",
+    "region": "east_asia",
+    "i": 0,
+    "j": 0,
+    "bbox_utm": [
+      406147.61001847335,
+      4440180.303212076,
+      438134.6357952792,
+      4472158.73195386
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 3.2327669116591204,
+    "intersection_density": 10.2333984375,
+    "grid_entropy": 2.820379913481486,
+    "osm_completeness": 0.37700252049525385
+  },
+  {
+    "tile_id": "beijing_00000_00064",
+    "city": "beijing",
+    "region": "east_asia",
+    "i": 0,
+    "j": 64,
+    "bbox_utm": [
+      422141.12290687626,
+      4440180.303212076,
+      454128.1486836821,
+      4472158.73195386
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 3.6441790229115623,
+    "intersection_density": 10.888671875,
+    "grid_entropy": 2.773724355164814,
+    "osm_completeness": 0.42498105007777864
+  },
+  {
+    "tile_id": "beijing_00000_00128",
+    "city": "beijing",
+    "region": "east_asia",
+    "i": 0,
+    "j": 128,
+    "bbox_utm": [
+      438134.6357952792,
+      4440180.303212076,
+      470121.661572085,
+      4472158.73195386
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 3.0927655765259665,
+    "intersection_density": 6.6787109375,
+    "grid_entropy": 2.7172706731616714,
+    "osm_completeness": 0.3606756841781834
+  },
+  {
+    "tile_id": "beijing_00000_00192",
+    "city": "beijing",
+    "region": "east_asia",
+    "i": 0,
+    "j": 192,
+    "bbox_utm": [
+      454128.1486836821,
+      4440180.303212076,
+      486115.1744604879,
+      4472158.73195386
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 3.8327766747879406,
+    "intersection_density": 8.1748046875,
+    "grid_entropy": 2.677013365453504,
+    "osm_completeness": 0.44697514741292804
+  },
+  {
+    "tile_id": "beijing_00064_00000",
+    "city": "beijing",
+    "region": "east_asia",
+    "i": 64,
+    "j": 0,
+    "bbox_utm": [
+      406147.61001847335,
+      4424191.088841185,
+      438134.6357952792,
+      4456169.517582969
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 4.091664424019102,
+    "intersection_density": 12.330078125,
+    "grid_entropy": 2.811056139157548,
+    "osm_completeness": 0.47716641596170206
+  },
+  {
+    "tile_id": "beijing_00064_00064",
+    "city": "beijing",
+    "region": "east_asia",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      422141.12290687626,
+      4424191.088841185,
+      454128.1486836821,
+      4456169.517582969
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 6.929908776905563,
+    "intersection_density": 22.3115234375,
+    "grid_entropy": 2.690275938523487,
+    "osm_completeness": 0.8081600520820551
+  },
+  {
+    "tile_id": "beijing_00064_00128",
+    "city": "beijing",
+    "region": "east_asia",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      438134.6357952792,
+      4424191.088841185,
+      470121.661572085,
+      4456169.517582969
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 6.336037461820045,
+    "intersection_density": 17.6279296875,
+    "grid_entropy": 2.670114948484341,
+    "osm_completeness": 0.7389032857406284
+  },
+  {
+    "tile_id": "beijing_00064_00192",
+    "city": "beijing",
+    "region": "east_asia",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      454128.1486836821,
+      4424191.088841185,
+      486115.1744604879,
+      4456169.517582969
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 4.50002437216722,
+    "intersection_density": 9.2216796875,
+    "grid_entropy": 2.6977168382415333,
+    "osm_completeness": 0.5247890048857331
+  },
+  {
+    "tile_id": "beijing_00128_00000",
+    "city": "beijing",
+    "region": "east_asia",
+    "i": 128,
+    "j": 0,
+    "bbox_utm": [
+      406147.61001847335,
+      4408201.8744702935,
+      438134.6357952792,
+      4440180.303212076
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 4.262385494353689,
+    "intersection_density": 11.9482421875,
+    "grid_entropy": 2.8281617202694243,
+    "osm_completeness": 0.4970757616017051
+  },
+  {
+    "tile_id": "beijing_00128_00064",
+    "city": "beijing",
+    "region": "east_asia",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      422141.12290687626,
+      4408201.8744702935,
+      454128.1486836821,
+      4440180.303212076
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 8.890379739142945,
+    "intersection_density": 30.390625,
+    "grid_entropy": 2.6432899705420323,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "beijing_00128_00128",
+    "city": "beijing",
+    "region": "east_asia",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      438134.6357952792,
+      4408201.8744702935,
+      470121.661572085,
+      4440180.303212076
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 9.096731608278695,
+    "intersection_density": 29.619140625,
+    "grid_entropy": 2.597907805198298,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "beijing_00128_00192",
+    "city": "beijing",
+    "region": "east_asia",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      454128.1486836821,
+      4408201.8744702935,
+      486115.1744604879,
+      4440180.303212076
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 6.259179668499918,
+    "intersection_density": 15.5126953125,
+    "grid_entropy": 2.708174520540063,
+    "osm_completeness": 0.7299401954241291
+  },
+  {
+    "tile_id": "beijing_00192_00000",
+    "city": "beijing",
+    "region": "east_asia",
+    "i": 192,
+    "j": 0,
+    "bbox_utm": [
+      406147.61001847335,
+      4392212.660099401,
+      438134.6357952792,
+      4424191.088841185
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 5.180906409909668,
+    "intersection_density": 14.4619140625,
+    "grid_entropy": 2.797807164621142,
+    "osm_completeness": 0.6041928875050051
+  },
+  {
+    "tile_id": "beijing_00192_00064",
+    "city": "beijing",
+    "region": "east_asia",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      422141.12290687626,
+      4392212.660099401,
+      454128.1486836821,
+      4424191.088841185
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 8.489293591131217,
+    "intersection_density": 27.134765625,
+    "grid_entropy": 2.616228688185277,
+    "osm_completeness": 0.990014179351434
+  },
+  {
+    "tile_id": "beijing_00192_00128",
+    "city": "beijing",
+    "region": "east_asia",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      438134.6357952792,
+      4392212.660099401,
+      470121.661572085,
+      4424191.088841185
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 8.539870269511354,
+    "intersection_density": 26.5341796875,
+    "grid_entropy": 2.5959415894296773,
+    "osm_completeness": 0.9959123884548561
+  },
+  {
+    "tile_id": "beijing_00192_00192",
+    "city": "beijing",
+    "region": "east_asia",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      454128.1486836821,
+      4392212.660099401,
+      486115.1744604879,
+      4424191.088841185
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 6.849685207165425,
+    "intersection_density": 18.525390625,
+    "grid_entropy": 2.7175016391945204,
+    "osm_completeness": 0.7988044477896205
+  },
+  {
+    "tile_id": "beijing_00256_00000",
+    "city": "beijing",
+    "region": "east_asia",
+    "i": 256,
+    "j": 0,
+    "bbox_utm": [
+      406147.61001847335,
+      4376223.44572851,
+      438134.6357952792,
+      4408201.8744702935
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 5.206283692567212,
+    "intersection_density": 13.7841796875,
+    "grid_entropy": 2.6821138652065306,
+    "osm_completeness": 0.6071523645680466
+  },
+  {
+    "tile_id": "beijing_00256_00064",
+    "city": "beijing",
+    "region": "east_asia",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      422141.12290687626,
+      4376223.44572851,
+      454128.1486836821,
+      4408201.8744702935
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 6.124950266074647,
+    "intersection_density": 17.08984375,
+    "grid_entropy": 2.5528744354108155,
+    "osm_completeness": 0.7142864769774355
+  },
+  {
+    "tile_id": "beijing_00256_00128",
+    "city": "beijing",
+    "region": "east_asia",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      438134.6357952792,
+      4376223.44572851,
+      470121.661572085,
+      4408201.8744702935
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 6.121827555695516,
+    "intersection_density": 16.6806640625,
+    "grid_entropy": 2.6067821763473926,
+    "osm_completeness": 0.713922309155913
+  },
+  {
+    "tile_id": "beijing_00256_00192",
+    "city": "beijing",
+    "region": "east_asia",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      454128.1486836821,
+      4376223.44572851,
+      486115.1744604879,
+      4408201.8744702935
+    ],
+    "utm_crs": "EPSG:32650",
+    "road_density": 5.486890674718552,
+    "intersection_density": 14.333984375,
+    "grid_entropy": 2.7069329681783443,
+    "osm_completeness": 0.6398765115388929
+  }
+]

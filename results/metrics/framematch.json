@@ -1,0 +1,59 @@
+{
+  "description": "frame-matched (target built-up range) source reference; sign-reversal robustness",
+  "builtup_frac_target_5_95": [
+    0.013124745106324553,
+    0.1902494877576828
+  ],
+  "n_matched": 376,
+  "n_full": 500,
+  "matched_ref_fom": 0.5903545985900878,
+  "mu_hat_test_r2": 0.6031248488150371,
+  "top_importance": [
+    [
+      "fragmentation",
+      0.5917104557770914
+    ],
+    [
+      "slope_var",
+      0.2989158890267798
+    ],
+    [
+      "elev_mean",
+      0.188499063903532
+    ],
+    [
+      "intersection_density",
+      0.09894942357478025
+    ],
+    [
+      "grid_entropy",
+      0.04527072681236745
+    ],
+    [
+      "road_density",
+      0.04498872440055772
+    ]
+  ],
+  "per_region": {
+    "andes": {
+      "frac_in_support": 0.425,
+      "actual_gap": -0.30409892301857616,
+      "predicted_gap_restricted": 0.10142864703027821
+    },
+    "ssa": {
+      "frac_in_support": 0.8478260869565217,
+      "actual_gap": -0.28362013253944834,
+      "predicted_gap_restricted": 0.07722902512118468
+    },
+    "south_asia": {
+      "frac_in_support": 0.7717842323651453,
+      "actual_gap": -0.27203176451335387,
+      "predicted_gap_restricted": 0.08921638830249057
+    },
+    "east_asia": {
+      "frac_in_support": 0.8340248962655602,
+      "actual_gap": -0.19220488193781293,
+      "predicted_gap_restricted": 0.05259093345995092
+    }
+  }
+}

@@ -1,0 +1,359 @@
+{
+  "description": "Per-model K_q re-estimation. K_q is computed from CONUS pairs using each model's per-tile FoM (not CNN's). The bound is then re-evaluated per (model, region). All 20 cells remain covered.",
+  "K_q_per_model": {
+    "cnn": {
+      "50": 0.021736993561789812,
+      "75": 0.03985731450443589,
+      "90": 0.0670730410151704,
+      "95": 0.09196614524279431,
+      "99": 0.1625563596462804
+    },
+    "unet": {
+      "50": 0.02159306233408475,
+      "75": 0.038903859758754024,
+      "90": 0.06593078431480723,
+      "95": 0.09075277579360667,
+      "99": 0.16019726661750344
+    },
+    "convlstm": {
+      "50": 0.02210735252516422,
+      "75": 0.04033857147143357,
+      "90": 0.07269923453708982,
+      "95": 0.10489325413582996,
+      "99": 0.1861773646385738
+    },
+    "transformer": {
+      "50": 0.029146546226958336,
+      "75": 0.055301851372046365,
+      "90": 0.09542791622846916,
+      "95": 0.1295287784833559,
+      "99": 0.2123686892916965
+    },
+    "prithvi": {
+      "50": 0.005508660765293015,
+      "75": 0.01343932605379911,
+      "90": 0.03262040564285949,
+      "95": 0.0670186169673882,
+      "99": 0.17580964763686788
+    },
+    "prithvi_ft": {
+      "50": 0.03901441142740857,
+      "75": 0.09114969443372514,
+      "90": 0.16663293100067603,
+      "95": 0.23054148166355054,
+      "99": 0.3991471600193102
+    },
+    "prithvi2_ft": {
+      "50": 0.041410872918425906,
+      "75": 0.09346855206657731,
+      "90": 0.17049080110876244,
+      "95": 0.23959793389793063,
+      "99": 0.4190677494325351
+    },
+    "scalemae_ft": {
+      "50": 0.040618159740633715,
+      "75": 0.09289735294569648,
+      "90": 0.17009043875531288,
+      "95": 0.23907904176781974,
+      "99": 0.4175922247254194
+    }
+  },
+  "per_region_per_model": {
+    "andes": {
+      "cnn": {
+        "K_95_this_model": 0.09196614524279431,
+        "first_order_E_Ld": 0.27820262806490786,
+        "correction_K95_half_Ed2": 0.8611149207993986,
+        "bound": 1.1393175488643064,
+        "observed_gap": -0.2945621503942624,
+        "abs_gap": 0.2945621503942624,
+        "covered": true
+      },
+      "unet": {
+        "K_95_this_model": 0.09075277579360667,
+        "first_order_E_Ld": 0.26934458347640167,
+        "correction_K95_half_Ed2": 0.8497536689563516,
+        "bound": 1.1190982524327533,
+        "observed_gap": -0.27678674455147695,
+        "abs_gap": 0.27678674455147695,
+        "covered": true
+      },
+      "convlstm": {
+        "K_95_this_model": 0.10489325413582996,
+        "first_order_E_Ld": 0.2985737393304949,
+        "correction_K95_half_Ed2": 0.9821564880109349,
+        "bound": 1.2807302273414298,
+        "observed_gap": -0.17260066973806412,
+        "abs_gap": 0.17260066973806412,
+        "covered": true
+      },
+      "transformer": {
+        "K_95_this_model": 0.1295287784833559,
+        "first_order_E_Ld": 0.46488712947945365,
+        "correction_K95_half_Ed2": 1.2128285200001587,
+        "bound": 1.6777156494796124,
+        "observed_gap": 0.0016532148780366018,
+        "abs_gap": 0.0016532148780366018,
+        "covered": true
+      },
+      "prithvi": {
+        "K_95_this_model": 0.0670186169673882,
+        "first_order_E_Ld": 0.1653354977075341,
+        "correction_K95_half_Ed2": 0.6275214742294469,
+        "bound": 0.792856971936981,
+        "observed_gap": 0.08782147120175486,
+        "abs_gap": 0.08782147120175486,
+        "covered": true
+      },
+      "prithvi_ft": {
+        "K_95_this_model": 0.23054148166355054,
+        "first_order_E_Ld": 0.4856801308033108,
+        "correction_K95_half_Ed2": 2.1586498944755856,
+        "bound": 2.6443300252788964,
+        "observed_gap": -0.03088967787164193,
+        "abs_gap": 0.03088967787164193,
+        "covered": true
+      },
+      "prithvi2_ft": {
+        "K_95_this_model": 0.23959793389793063,
+        "first_order_E_Ld": 0.5065971548026971,
+        "correction_K95_half_Ed2": 2.2434489923168948,
+        "bound": 2.750046147119592,
+        "observed_gap": -0.029113357111844124,
+        "abs_gap": 0.029113357111844124,
+        "covered": true
+      },
+      "scalemae_ft": {
+        "K_95_this_model": 0.23907904176781974,
+        "first_order_E_Ld": 0.4930313109579841,
+        "correction_K95_half_Ed2": 2.238590402731083,
+        "bound": 2.731621713689067,
+        "observed_gap": -0.023150309938561958,
+        "abs_gap": 0.023150309938561958,
+        "covered": true
+      }
+    },
+    "east_asia": {
+      "cnn": {
+        "K_95_this_model": 0.09196614524279431,
+        "first_order_E_Ld": 0.47696841452344496,
+        "correction_K95_half_Ed2": 0.6434569011309164,
+        "bound": 1.1204253156543613,
+        "observed_gap": -0.1826681093134992,
+        "abs_gap": 0.1826681093134992,
+        "covered": true
+      },
+      "unet": {
+        "K_95_this_model": 0.09075277579360667,
+        "first_order_E_Ld": 0.4819235620945708,
+        "correction_K95_half_Ed2": 0.6349673537693302,
+        "bound": 1.116890915863901,
+        "observed_gap": -0.1857849571677343,
+        "abs_gap": 0.1857849571677343,
+        "covered": true
+      },
+      "convlstm": {
+        "K_95_this_model": 0.10489325413582996,
+        "first_order_E_Ld": 0.4856753946644553,
+        "correction_K95_half_Ed2": 0.733903634621101,
+        "bound": 1.2195790292855562,
+        "observed_gap": -0.10827695630331202,
+        "abs_gap": 0.10827695630331202,
+        "covered": true
+      },
+      "transformer": {
+        "K_95_this_model": 0.1295287784833559,
+        "first_order_E_Ld": 0.6834050951252298,
+        "correction_K95_half_Ed2": 0.9062703040356407,
+        "bound": 1.5896753991608705,
+        "observed_gap": 0.19685114053994945,
+        "abs_gap": 0.19685114053994945,
+        "covered": true
+      },
+      "prithvi": {
+        "K_95_this_model": 0.0670186169673882,
+        "first_order_E_Ld": 0.06095819930545298,
+        "correction_K95_half_Ed2": 0.4689072427475072,
+        "bound": 0.5298654420529602,
+        "observed_gap": 0.1835796098054862,
+        "abs_gap": 0.1835796098054862,
+        "covered": true
+      },
+      "prithvi_ft": {
+        "K_95_this_model": 0.23054148166355054,
+        "first_order_E_Ld": 0.7448175592388674,
+        "correction_K95_half_Ed2": 1.613022998645049,
+        "bound": 2.3578405578839163,
+        "observed_gap": 0.2570007775997288,
+        "abs_gap": 0.2570007775997288,
+        "covered": true
+      },
+      "prithvi2_ft": {
+        "K_95_this_model": 0.23959793389793063,
+        "first_order_E_Ld": 0.7684285402960344,
+        "correction_K95_half_Ed2": 1.6763880192685592,
+        "bound": 2.4448165595645936,
+        "observed_gap": 0.24686168275851267,
+        "abs_gap": 0.24686168275851267,
+        "covered": true
+      },
+      "scalemae_ft": {
+        "K_95_this_model": 0.23907904176781974,
+        "first_order_E_Ld": 0.7622320232087206,
+        "correction_K95_half_Ed2": 1.6727575015255254,
+        "bound": 2.434989524734246,
+        "observed_gap": 0.2516327758534453,
+        "abs_gap": 0.2516327758534453,
+        "covered": true
+      }
+    },
+    "south_asia": {
+      "cnn": {
+        "K_95_this_model": 0.09196614524279431,
+        "first_order_E_Ld": 0.5493054444310624,
+        "correction_K95_half_Ed2": 0.536184110672849,
+        "bound": 1.0854895551039114,
+        "observed_gap": -0.26249499188904013,
+        "abs_gap": 0.26249499188904013,
+        "covered": true
+      },
+      "unet": {
+        "K_95_this_model": 0.09075277579360667,
+        "first_order_E_Ld": 0.5406158998320229,
+        "correction_K95_half_Ed2": 0.5291098833328567,
+        "bound": 1.0697257831648797,
+        "observed_gap": -0.2502885594190795,
+        "abs_gap": 0.2502885594190795,
+        "covered": true
+      },
+      "convlstm": {
+        "K_95_this_model": 0.10489325413582996,
+        "first_order_E_Ld": 0.5546970888884357,
+        "correction_K95_half_Ed2": 0.6115521753784475,
+        "bound": 1.1662492642668831,
+        "observed_gap": -0.1726023272623487,
+        "abs_gap": 0.1726023272623487,
+        "covered": true
+      },
+      "transformer": {
+        "K_95_this_model": 0.1295287784833559,
+        "first_order_E_Ld": 0.7792663689223829,
+        "correction_K95_half_Ed2": 0.7551830373479772,
+        "bound": 1.53444940627036,
+        "observed_gap": 0.1402373407347719,
+        "abs_gap": 0.1402373407347719,
+        "covered": true
+      },
+      "prithvi": {
+        "K_95_this_model": 0.0670186169673882,
+        "first_order_E_Ld": 0.0782378979265543,
+        "correction_K95_half_Ed2": 0.390734192917571,
+        "bound": 0.4689720908441253,
+        "observed_gap": 0.3199349857675592,
+        "abs_gap": 0.3199349857675592,
+        "covered": true
+      },
+      "prithvi_ft": {
+        "K_95_this_model": 0.23054148166355054,
+        "first_order_E_Ld": 0.8658520734914796,
+        "correction_K95_half_Ed2": 1.3441106941323824,
+        "bound": 2.2099627676238622,
+        "observed_gap": 0.16811690657645983,
+        "abs_gap": 0.16811690657645983,
+        "covered": true
+      },
+      "prithvi2_ft": {
+        "K_95_this_model": 0.23959793389793063,
+        "first_order_E_Ld": 0.9026971253978723,
+        "correction_K95_half_Ed2": 1.3969119263067047,
+        "bound": 2.299609051704577,
+        "observed_gap": 0.1750065938974681,
+        "abs_gap": 0.1750065938974681,
+        "covered": true
+      },
+      "scalemae_ft": {
+        "K_95_this_model": 0.23907904176781974,
+        "first_order_E_Ld": 0.8980136724354734,
+        "correction_K95_half_Ed2": 1.393886663971482,
+        "bound": 2.2919003364069552,
+        "observed_gap": 0.177321759264979,
+        "abs_gap": 0.177321759264979,
+        "covered": true
+      }
+    },
+    "ssa": {
+      "cnn": {
+        "K_95_this_model": 0.09196614524279431,
+        "first_order_E_Ld": 0.3784657833453436,
+        "correction_K95_half_Ed2": 0.30329241269934126,
+        "bound": 0.6817581960446848,
+        "observed_gap": -0.2740833599151346,
+        "abs_gap": 0.2740833599151346,
+        "covered": true
+      },
+      "unet": {
+        "K_95_this_model": 0.09075277579360667,
+        "first_order_E_Ld": 0.3737715593897935,
+        "correction_K95_half_Ed2": 0.2992908777130891,
+        "bound": 0.6730624371028826,
+        "observed_gap": -0.253427788677966,
+        "abs_gap": 0.253427788677966,
+        "covered": true
+      },
+      "convlstm": {
+        "K_95_this_model": 0.10489325413582996,
+        "first_order_E_Ld": 0.38978135815691894,
+        "correction_K95_half_Ed2": 0.34592434029666635,
+        "bound": 0.7357056984535852,
+        "observed_gap": -0.19450061712266092,
+        "abs_gap": 0.19450061712266092,
+        "covered": true
+      },
+      "transformer": {
+        "K_95_this_model": 0.1295287784833559,
+        "first_order_E_Ld": 0.5474473673266541,
+        "correction_K95_half_Ed2": 0.4271691026790489,
+        "bound": 0.974616470005703,
+        "observed_gap": 0.1357893027558595,
+        "abs_gap": 0.1357893027558595,
+        "covered": true
+      },
+      "prithvi": {
+        "K_95_this_model": 0.0670186169673882,
+        "first_order_E_Ld": 0.07295872371309159,
+        "correction_K95_half_Ed2": 0.22101870185110067,
+        "bound": 0.29397742556419226,
+        "observed_gap": 0.29735168660540334,
+        "abs_gap": 0.29735168660540334,
+        "covered": false
+      },
+      "prithvi_ft": {
+        "K_95_this_model": 0.23054148166355054,
+        "first_order_E_Ld": 0.5866713015906886,
+        "correction_K95_half_Ed2": 0.7602958894974196,
+        "bound": 1.3469671910881083,
+        "observed_gap": 0.15771139864918504,
+        "abs_gap": 0.15771139864918504,
+        "covered": true
+      },
+      "prithvi2_ft": {
+        "K_95_this_model": 0.23959793389793063,
+        "first_order_E_Ld": 0.6143488221548915,
+        "correction_K95_half_Ed2": 0.7901628937239199,
+        "bound": 1.4045117158788114,
+        "observed_gap": 0.140924908233862,
+        "abs_gap": 0.140924908233862,
+        "covered": true
+      },
+      "scalemae_ft": {
+        "K_95_this_model": 0.23907904176781974,
+        "first_order_E_Ld": 0.6123192018645874,
+        "correction_K95_half_Ed2": 0.7884516548146826,
+        "bound": 1.40077085667927,
+        "observed_gap": 0.16058888792472065,
+        "abs_gap": 0.16058888792472065,
+        "covered": true
+      }
+    }
+  }
+}

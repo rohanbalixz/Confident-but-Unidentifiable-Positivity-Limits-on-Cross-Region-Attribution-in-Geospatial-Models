@@ -1,0 +1,137 @@
+{
+  "description": "A direct, cross-fitted check of Y _||_ R | Z on the common support.",
+  "tau_p95": 2.0544955190771232,
+  "reps": 10,
+  "nn_p95_support": {
+    "n_conus": 500,
+    "regions": {
+      "andes": {
+        "n_in_support": 13,
+        "n_cities": 4,
+        "mean_residual_given_Z": -0.08331362503588652,
+        "mean_residual_ci95": [
+          -0.1621137013479482,
+          0.05283773235753559
+        ],
+        "delta_mse_region_info": -0.030933485746153327,
+        "delta_mse_ci95": [
+          -0.04750132883189451,
+          -0.01882335365631633
+        ],
+        "mse_A": 0.032721720803120635
+      },
+      "ssa": {
+        "n_in_support": 92,
+        "n_cities": 11,
+        "mean_residual_given_Z": -0.057125272875919904,
+        "mean_residual_ci95": [
+          -0.13976611783819112,
+          0.011528031263128563
+        ],
+        "delta_mse_region_info": 0.0089014485423009,
+        "delta_mse_ci95": [
+          -0.0008505391450526148,
+          0.01943812956119822
+        ],
+        "mse_A": 0.03885856259336398
+      },
+      "south_asia": {
+        "n_in_support": 119,
+        "n_cities": 11,
+        "mean_residual_given_Z": -0.1267437370784115,
+        "mean_residual_ci95": [
+          -0.19663940949772246,
+          -0.05560367731574291
+        ],
+        "delta_mse_region_info": 0.023216737398677325,
+        "delta_mse_ci95": [
+          0.0038211907286954012,
+          0.04365844779713297
+        ],
+        "mse_A": 0.041981422322982055
+      },
+      "east_asia": {
+        "n_in_support": 138,
+        "n_cities": 10,
+        "mean_residual_given_Z": -0.05622858709527684,
+        "mean_residual_ci95": [
+          -0.1159787682814597,
+          0.00041433510714276856
+        ],
+        "delta_mse_region_info": 0.009620519005247592,
+        "delta_mse_ci95": [
+          0.004763578944814609,
+          0.016033366122700274
+        ],
+        "mse_A": 0.02231728283026503
+      }
+    },
+    "conus_benchmark_mean_residual": 0.03537526775018717
+  },
+  "box_2.5_support": {
+    "n_conus": 500,
+    "regions": {
+      "andes": {
+        "n_in_support": 7,
+        "n_cities": 2,
+        "mean_residual_given_Z": -0.047997584117511025,
+        "mean_residual_ci95": [
+          -0.167189092185622,
+          -0.00032098089026663115
+        ],
+        "delta_mse_region_info": -0.049681564635273234,
+        "delta_mse_ci95": [
+          -0.0640851764383695,
+          -0.04392011991403472
+        ],
+        "mse_A": 0.037150907538766216
+      },
+      "ssa": {
+        "n_in_support": 82,
+        "n_cities": 10,
+        "mean_residual_given_Z": -0.07210661643213559,
+        "mean_residual_ci95": [
+          -0.16249131128905525,
+          0.002508513336655322
+        ],
+        "delta_mse_region_info": 0.007247408622665203,
+        "delta_mse_ci95": [
+          -0.0009057325321399764,
+          0.017941543349919126
+        ],
+        "mse_A": 0.03753019079406362
+      },
+      "south_asia": {
+        "n_in_support": 121,
+        "n_cities": 11,
+        "mean_residual_given_Z": -0.11351807813530401,
+        "mean_residual_ci95": [
+          -0.19702293002480414,
+          -0.04373717193646124
+        ],
+        "delta_mse_region_info": 0.024319331493419048,
+        "delta_mse_ci95": [
+          0.0054307076078366975,
+          0.04483332146948581
+        ],
+        "mse_A": 0.037375508075235736
+      },
+      "east_asia": {
+        "n_in_support": 102,
+        "n_cities": 10,
+        "mean_residual_given_Z": -0.042408100516585646,
+        "mean_residual_ci95": [
+          -0.11404413701717567,
+          0.01647263177868962
+        ],
+        "delta_mse_region_info": 0.006811517040839051,
+        "delta_mse_ci95": [
+          0.0005349739616830003,
+          0.014311587073801063
+        ],
+        "mse_A": 0.01987420651959061
+      }
+    },
+    "conus_benchmark_mean_residual": 0.02774451391313227
+  }
+}

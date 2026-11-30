@@ -1,0 +1,116 @@
+{
+  "description": "The wrong-sign analysis on the primary support S_tau.",
+  "tau_p95": 2.0544955190771232,
+  "regions": {
+    "andes": {
+      "share_off_support": 0.8916666666666666,
+      "predicted_gap_in_support": 0.08917524001588051,
+      "predicted_gap_all_tiles": 0.12076390818967586,
+      "ci95_surface_fixed": [
+        -0.026668681357573498,
+        0.12306607525794692
+      ],
+      "ci95_surface_refit": [
+        0.002257614033754946,
+        0.1495213555905632
+      ],
+      "excludes_zero_surface_fixed": false,
+      "actual_gap": -0.2945621503942624,
+      "actual_gap_in_support": -0.3083473764467247,
+      "actual_gap_in_support_ci95": [
+        -0.41482746247319036,
+        -0.22375347558101655
+      ]
+    },
+    "ssa": {
+      "share_off_support": 0.5,
+      "predicted_gap_in_support": 0.07166956473252806,
+      "predicted_gap_all_tiles": 0.07524907386503654,
+      "ci95_surface_fixed": [
+        0.05395902758776222,
+        0.0983502810446186
+      ],
+      "ci95_surface_refit": [
+        0.023736665659341395,
+        0.12101202426974118
+      ],
+      "excludes_zero_surface_fixed": true,
+      "actual_gap": -0.2740833599151346,
+      "actual_gap_in_support": -0.249315156618038,
+      "actual_gap_in_support_ci95": [
+        -0.33384222859004303,
+        -0.1736829790619508
+      ]
+    },
+    "south_asia": {
+      "share_off_support": 0.5062240663900415,
+      "predicted_gap_in_support": 0.07051443114624312,
+      "predicted_gap_all_tiles": 0.09186629004008773,
+      "ci95_surface_fixed": [
+        0.035899059219796435,
+        0.10225985956392317
+      ],
+      "ci95_surface_refit": [
+        0.031819249144283884,
+        0.11307778787623214
+      ],
+      "excludes_zero_surface_fixed": true,
+      "actual_gap": -0.26249499188904013,
+      "actual_gap_in_support": -0.30382623212779647,
+      "actual_gap_in_support_ci95": [
+        -0.3454997756217129,
+        -0.25878009030817156
+      ]
+    },
+    "east_asia": {
+      "share_off_support": 0.4273858921161826,
+      "predicted_gap_in_support": 0.06535411399408253,
+      "predicted_gap_all_tiles": 0.048209339522893746,
+      "ci95_surface_fixed": [
+        -0.0020788780790964552,
+        0.14283048193592937
+      ],
+      "ci95_surface_refit": [
+        -0.02102372745947774,
+        0.13262068553493492
+      ],
+      "excludes_zero_surface_fixed": false,
+      "actual_gap": -0.1826681093134992,
+      "actual_gap_in_support": -0.13366497958131507,
+      "actual_gap_in_support_ci95": [
+        -0.1979548777577664,
+        -0.07436455704358053
+      ]
+    }
+  },
+  "framematch": {
+    "n_matched": 376,
+    "tau_p95_matched": 1.9761551901579018,
+    "regions": {
+      "andes": {
+        "share_in_support": 0.1,
+        "predicted_gap_in_support": 0.07003112827437186,
+        "actual_gap": -0.30409892301857616,
+        "actual_gap_in_support": -0.3146404155743166
+      },
+      "ssa": {
+        "share_in_support": 0.3804347826086957,
+        "predicted_gap_in_support": 0.06454617037276422,
+        "actual_gap": -0.28362013253944834,
+        "actual_gap_in_support": -0.25286941623902964
+      },
+      "south_asia": {
+        "share_in_support": 0.45228215767634855,
+        "predicted_gap_in_support": 0.057482936836730225,
+        "actual_gap": -0.27203176451335387,
+        "actual_gap_in_support": -0.3222465762003104
+      },
+      "east_asia": {
+        "share_in_support": 0.5103734439834025,
+        "predicted_gap_in_support": 0.031369659139348194,
+        "actual_gap": -0.19220488193781293,
+        "actual_gap_in_support": -0.15035288363972266
+      }
+    }
+  }
+}

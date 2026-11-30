@@ -1,0 +1,380 @@
+[
+  {
+    "tile_id": "pune_00000_00000",
+    "city": "pune",
+    "region": "south_asia",
+    "i": 0,
+    "j": 0,
+    "bbox_utm": [
+      326385.58362949797,
+      2071164.1861806465,
+      358313.8995893972,
+      2103163.006800626
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 1.3951890861099856,
+    "intersection_density": 3.2548828125,
+    "grid_entropy": 2.8703091388011543,
+    "osm_completeness": 0.23101166675736917
+  },
+  {
+    "tile_id": "pune_00000_00064",
+    "city": "pune",
+    "region": "south_asia",
+    "i": 0,
+    "j": 64,
+    "bbox_utm": [
+      342349.7416094476,
+      2071164.1861806465,
+      374278.05756934674,
+      2103163.006800626
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 1.4649865623612628,
+    "intersection_density": 3.1943359375,
+    "grid_entropy": 2.868986580871717,
+    "osm_completeness": 0.2425685456670386
+  },
+  {
+    "tile_id": "pune_00000_00128",
+    "city": "pune",
+    "region": "south_asia",
+    "i": 0,
+    "j": 128,
+    "bbox_utm": [
+      358313.8995893972,
+      2071164.1861806465,
+      390242.21554929635,
+      2103163.006800626
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 1.9799562396138883,
+    "intersection_density": 4.7470703125,
+    "grid_entropy": 2.853404146296034,
+    "osm_completeness": 0.3278358435953248
+  },
+  {
+    "tile_id": "pune_00000_00192",
+    "city": "pune",
+    "region": "south_asia",
+    "i": 0,
+    "j": 192,
+    "bbox_utm": [
+      374278.05756934674,
+      2071164.1861806465,
+      406206.37352924596,
+      2103163.006800626
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 1.8067717095399443,
+    "intersection_density": 3.3466796875,
+    "grid_entropy": 2.8557007446186495,
+    "osm_completeness": 0.29916041361434537
+  },
+  {
+    "tile_id": "pune_00000_00256",
+    "city": "pune",
+    "region": "south_asia",
+    "i": 0,
+    "j": 256,
+    "bbox_utm": [
+      390242.21554929635,
+      2071164.1861806465,
+      422170.53150919557,
+      2103163.006800626
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 1.5335745358127217,
+    "intersection_density": 1.7685546875,
+    "grid_entropy": 2.867401860548067,
+    "osm_completeness": 0.2539251583471944
+  },
+  {
+    "tile_id": "pune_00064_00000",
+    "city": "pune",
+    "region": "south_asia",
+    "i": 64,
+    "j": 0,
+    "bbox_utm": [
+      326385.58362949797,
+      2055164.7758706566,
+      358313.8995893972,
+      2087163.5964906362
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 1.6639527047752163,
+    "intersection_density": 3.833984375,
+    "grid_entropy": 2.8742178014644635,
+    "osm_completeness": 0.2755128258688607
+  },
+  {
+    "tile_id": "pune_00064_00064",
+    "city": "pune",
+    "region": "south_asia",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      342349.7416094476,
+      2055164.7758706566,
+      374278.05756934674,
+      2087163.5964906362
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 3.426910703110699,
+    "intersection_density": 15.205078125,
+    "grid_entropy": 2.8233488108508418,
+    "osm_completeness": 0.5674186826973664
+  },
+  {
+    "tile_id": "pune_00064_00128",
+    "city": "pune",
+    "region": "south_asia",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      358313.8995893972,
+      2055164.7758706566,
+      390242.21554929635,
+      2087163.5964906362
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 4.980872293225158,
+    "intersection_density": 25.1904296875,
+    "grid_entropy": 2.784632793298472,
+    "osm_completeness": 0.8247194748144956
+  },
+  {
+    "tile_id": "pune_00064_00192",
+    "city": "pune",
+    "region": "south_asia",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      374278.05756934674,
+      2055164.7758706566,
+      406206.37352924596,
+      2087163.5964906362
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 3.504292455472373,
+    "intersection_density": 14.642578125,
+    "grid_entropy": 2.791971727086596,
+    "osm_completeness": 0.5802313457031514
+  },
+  {
+    "tile_id": "pune_00064_00256",
+    "city": "pune",
+    "region": "south_asia",
+    "i": 64,
+    "j": 256,
+    "bbox_utm": [
+      390242.21554929635,
+      2055164.7758706566,
+      422170.53150919557,
+      2087163.5964906362
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 2.0302354404164222,
+    "intersection_density": 4.474609375,
+    "grid_entropy": 2.837678835972371,
+    "osm_completeness": 0.33616093880733405
+  },
+  {
+    "tile_id": "pune_00128_00064",
+    "city": "pune",
+    "region": "south_asia",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      342349.7416094476,
+      2039165.365560667,
+      374278.05756934674,
+      2071164.1861806465
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 3.8973012487386525,
+    "intersection_density": 19.1591796875,
+    "grid_entropy": 2.8291490047707377,
+    "osm_completeness": 0.6453046875796147
+  },
+  {
+    "tile_id": "pune_00128_00128",
+    "city": "pune",
+    "region": "south_asia",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      358313.8995893972,
+      2039165.365560667,
+      390242.21554929635,
+      2071164.1861806465
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 8.136112860291876,
+    "intersection_density": 51.99609375,
+    "grid_entropy": 2.773507168717516,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "pune_00128_00192",
+    "city": "pune",
+    "region": "south_asia",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      374278.05756934674,
+      2039165.365560667,
+      406206.37352924596,
+      2071164.1861806465
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 7.21878550288433,
+    "intersection_density": 43.9609375,
+    "grid_entropy": 2.749036983599871,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "pune_00128_00256",
+    "city": "pune",
+    "region": "south_asia",
+    "i": 128,
+    "j": 256,
+    "bbox_utm": [
+      390242.21554929635,
+      2039165.365560667,
+      422170.53150919557,
+      2071164.1861806465
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 3.4798545962867,
+    "intersection_density": 12.7197265625,
+    "grid_entropy": 2.775423838125552,
+    "osm_completeness": 0.5761849905254424
+  },
+  {
+    "tile_id": "pune_00192_00064",
+    "city": "pune",
+    "region": "south_asia",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      342349.7416094476,
+      2023165.9552506772,
+      374278.05756934674,
+      2055164.7758706566
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 2.1619823753970153,
+    "intersection_density": 8.0361328125,
+    "grid_entropy": 2.8602909277650648,
+    "osm_completeness": 0.35797524293502725
+  },
+  {
+    "tile_id": "pune_00192_00128",
+    "city": "pune",
+    "region": "south_asia",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      358313.8995893972,
+      2023165.9552506772,
+      390242.21554929635,
+      2055164.7758706566
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 5.537910453815869,
+    "intersection_density": 33.978515625,
+    "grid_entropy": 2.790854125419002,
+    "osm_completeness": 0.9169523593794879
+  },
+  {
+    "tile_id": "pune_00192_00192",
+    "city": "pune",
+    "region": "south_asia",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      374278.05756934674,
+      2023165.9552506772,
+      406206.37352924596,
+      2055164.7758706566
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 6.039474567210271,
+    "intersection_density": 35.6181640625,
+    "grid_entropy": 2.7646435487814474,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "pune_00192_00256",
+    "city": "pune",
+    "region": "south_asia",
+    "i": 192,
+    "j": 256,
+    "bbox_utm": [
+      390242.21554929635,
+      2023165.9552506772,
+      422170.53150919557,
+      2055164.7758706566
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 3.1765121950713433,
+    "intersection_density": 11.3359375,
+    "grid_entropy": 2.7810602824329567,
+    "osm_completeness": 0.5259583693451374
+  },
+  {
+    "tile_id": "pune_00256_00128",
+    "city": "pune",
+    "region": "south_asia",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      358313.8995893972,
+      2007166.5449406875,
+      390242.21554929635,
+      2039165.365560667
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 1.6888859035560908,
+    "intersection_density": 4.4384765625,
+    "grid_entropy": 2.8756467836504838,
+    "osm_completeness": 0.279641198048163
+  },
+  {
+    "tile_id": "pune_00256_00192",
+    "city": "pune",
+    "region": "south_asia",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      374278.05756934674,
+      2007166.5449406875,
+      406206.37352924596,
+      2039165.365560667
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 1.8579473514523495,
+    "intersection_density": 4.8232421875,
+    "grid_entropy": 2.864025288647682,
+    "osm_completeness": 0.3076339391409284
+  },
+  {
+    "tile_id": "pune_00256_00256",
+    "city": "pune",
+    "region": "south_asia",
+    "i": 256,
+    "j": 256,
+    "bbox_utm": [
+      390242.21554929635,
+      2007166.5449406875,
+      422170.53150919557,
+      2039165.365560667
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 1.5876731715155128,
+    "intersection_density": 2.9208984375,
+    "grid_entropy": 2.8523677564936314,
+    "osm_completeness": 0.2628826653456518
+  }
+]

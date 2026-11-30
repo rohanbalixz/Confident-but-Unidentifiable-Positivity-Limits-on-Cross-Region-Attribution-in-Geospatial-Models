@@ -1,0 +1,542 @@
+[
+  {
+    "tile_id": "bengaluru_00000_00000",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 0,
+    "j": 0,
+    "bbox_utm": [
+      727159.7238602374,
+      1459274.1076829422,
+      759138.2657549677,
+      1491215.31013877
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.018477773293852806,
+    "fragmentation": 0.036376953125,
+    "compactness": 0.8790773076424462,
+    "contiguity": 0.43352601156069365
+  },
+  {
+    "tile_id": "bengaluru_00000_00064",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 0,
+    "j": 64,
+    "bbox_utm": [
+      743148.9948076025,
+      1459274.1076829422,
+      775127.5367023328,
+      1491215.31013877
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.010973555967211723,
+    "fragmentation": 0.008056640625,
+    "compactness": 1.0,
+    "contiguity": 0.3783783783783784
+  },
+  {
+    "tile_id": "bengaluru_00000_00128",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 0,
+    "j": 128,
+    "bbox_utm": [
+      759138.2657549677,
+      1459274.1076829422,
+      791116.8076496979,
+      1491215.31013877
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.014634067192673683,
+    "fragmentation": 0.010498046875,
+    "compactness": 0.946028586620773,
+    "contiguity": 0.4791666666666667
+  },
+  {
+    "tile_id": "bengaluru_00000_00192",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 0,
+    "j": 192,
+    "bbox_utm": [
+      775127.5367023328,
+      1459274.1076829422,
+      807106.0785970631,
+      1491215.31013877
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.02016538754105568,
+    "fragmentation": 0.017822265625,
+    "compactness": 1.0,
+    "contiguity": 0.27058823529411763
+  },
+  {
+    "tile_id": "bengaluru_00000_00256",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 0,
+    "j": 256,
+    "bbox_utm": [
+      791116.8076496979,
+      1459274.1076829422,
+      823095.3495444282,
+      1491215.31013877
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.01728181168437004,
+    "fragmentation": 0.013427734375,
+    "compactness": 1.0,
+    "contiguity": 0.3382352941176471
+  },
+  {
+    "tile_id": "bengaluru_00064_00000",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 64,
+    "j": 0,
+    "bbox_utm": [
+      727159.7238602374,
+      1443303.5064550284,
+      759138.2657549677,
+      1475244.7089108562
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.01877216249704361,
+    "fragmentation": 0.023681640625,
+    "compactness": 0.8757085044420652,
+    "contiguity": 0.5213675213675214
+  },
+  {
+    "tile_id": "bengaluru_00064_00064",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      743148.9948076025,
+      1443303.5064550284,
+      775127.5367023328,
+      1475244.7089108562
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.028048155829310417,
+    "fragmentation": 0.05419921875,
+    "compactness": 0.9326297416603743,
+    "contiguity": 0.4340277777777778
+  },
+  {
+    "tile_id": "bengaluru_00064_00128",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      759138.2657549677,
+      1443303.5064550284,
+      791116.8076496979,
+      1475244.7089108562
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.05554082989692688,
+    "fragmentation": 0.144287109375,
+    "compactness": 0.9086104569560789,
+    "contiguity": 0.36107711138310894
+  },
+  {
+    "tile_id": "bengaluru_00064_00192",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      775127.5367023328,
+      1443303.5064550284,
+      807106.0785970631,
+      1475244.7089108562
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.050941769033670425,
+    "fragmentation": 0.11181640625,
+    "compactness": 0.9231714635627376,
+    "contiguity": 0.46021840873634945
+  },
+  {
+    "tile_id": "bengaluru_00064_00256",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 64,
+    "j": 256,
+    "bbox_utm": [
+      791116.8076496979,
+      1443303.5064550284,
+      823095.3495444282,
+      1475244.7089108562
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.021950121968984604,
+    "fragmentation": 0.016845703125,
+    "compactness": 1.0,
+    "contiguity": 0.3548387096774194
+  },
+  {
+    "tile_id": "bengaluru_00128_00000",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 128,
+    "j": 0,
+    "bbox_utm": [
+      727159.7238602374,
+      1427332.9052271147,
+      759138.2657549677,
+      1459274.1076829422
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.013405531644821167,
+    "fragmentation": 0.002685546875,
+    "compactness": 1.0,
+    "contiguity": 0.7272727272727273
+  },
+  {
+    "tile_id": "bengaluru_00128_00064",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      743148.9948076025,
+      1427332.9052271147,
+      775127.5367023328,
+      1459274.1076829422
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.06421048939228058,
+    "fragmentation": 0.15869140625,
+    "compactness": 0.9015682703269587,
+    "contiguity": 0.7708029197080292
+  },
+  {
+    "tile_id": "bengaluru_00128_00128",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      759138.2657549677,
+      1427332.9052271147,
+      791116.8076496979,
+      1459274.1076829422
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.17779235541820526,
+    "fragmentation": 0.45361328125,
+    "compactness": 0.8978907275684037,
+    "contiguity": 0.8706446901731693
+  },
+  {
+    "tile_id": "bengaluru_00128_00192",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      775127.5367023328,
+      1427332.9052271147,
+      807106.0785970631,
+      1459274.1076829422
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.1611344963312149,
+    "fragmentation": 0.432861328125,
+    "compactness": 0.8922979126567805,
+    "contiguity": 0.8838540424517052
+  },
+  {
+    "tile_id": "bengaluru_00128_00256",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 128,
+    "j": 256,
+    "bbox_utm": [
+      791116.8076496979,
+      1427332.9052271147,
+      823095.3495444282,
+      1459274.1076829422
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.04927430674433708,
+    "fragmentation": 0.135498046875,
+    "compactness": 0.8554717828672411,
+    "contiguity": 0.6508728179551122
+  },
+  {
+    "tile_id": "bengaluru_00192_00000",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 192,
+    "j": 0,
+    "bbox_utm": [
+      727159.7238602374,
+      1411362.303999201,
+      759138.2657549677,
+      1443303.5064550284
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.010716884396970272,
+    "fragmentation": 0.002685546875,
+    "compactness": 1.0,
+    "contiguity": 0.7272727272727273
+  },
+  {
+    "tile_id": "bengaluru_00192_00064",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      743148.9948076025,
+      1411362.303999201,
+      775127.5367023328,
+      1443303.5064550284
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.05781703442335129,
+    "fragmentation": 0.13232421875,
+    "compactness": 0.8753954332937205,
+    "contiguity": 0.7836700336700336
+  },
+  {
+    "tile_id": "bengaluru_00192_00128",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      759138.2657549677,
+      1411362.303999201,
+      791116.8076496979,
+      1443303.5064550284
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.17964337766170502,
+    "fragmentation": 0.45556640625,
+    "compactness": 0.7965785050963031,
+    "contiguity": 0.8484542331784198
+  },
+  {
+    "tile_id": "bengaluru_00192_00192",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      775127.5367023328,
+      1411362.303999201,
+      807106.0785970631,
+      1443303.5064550284
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.1746622771024704,
+    "fragmentation": 0.489501953125,
+    "compactness": 0.8384266544780226,
+    "contiguity": 0.8271499034956037
+  },
+  {
+    "tile_id": "bengaluru_00192_00256",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 192,
+    "j": 256,
+    "bbox_utm": [
+      791116.8076496979,
+      1411362.303999201,
+      823095.3495444282,
+      1443303.5064550284
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.05677246302366257,
+    "fragmentation": 0.1689453125,
+    "compactness": 0.8690685489363356,
+    "contiguity": 0.5535524920466596
+  },
+  {
+    "tile_id": "bengaluru_00256_00000",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 256,
+    "j": 0,
+    "bbox_utm": [
+      727159.7238602374,
+      1395391.702771287,
+      759138.2657549677,
+      1427332.9052271147
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.01636217162013054,
+    "fragmentation": 0.0205078125,
+    "compactness": 0.8532703467443011,
+    "contiguity": 0.3619047619047619
+  },
+  {
+    "tile_id": "bengaluru_00256_00064",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      743148.9948076025,
+      1395391.702771287,
+      775127.5367023328,
+      1427332.9052271147
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.02534291334450245,
+    "fragmentation": 0.03076171875,
+    "compactness": 1.0,
+    "contiguity": 0.23648648648648649
+  },
+  {
+    "tile_id": "bengaluru_00256_00128",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      759138.2657549677,
+      1395391.702771287,
+      791116.8076496979,
+      1427332.9052271147
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.053794752806425095,
+    "fragmentation": 0.145263671875,
+    "compactness": 0.8248298005954122,
+    "contiguity": 0.47729672650475186
+  },
+  {
+    "tile_id": "bengaluru_00256_00192",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      775127.5367023328,
+      1395391.702771287,
+      807106.0785970631,
+      1427332.9052271147
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.06310110539197922,
+    "fragmentation": 0.1884765625,
+    "compactness": 0.800159535824779,
+    "contiguity": 0.386986301369863
+  },
+  {
+    "tile_id": "bengaluru_00256_00256",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 256,
+    "j": 256,
+    "bbox_utm": [
+      791116.8076496979,
+      1395391.702771287,
+      823095.3495444282,
+      1427332.9052271147
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.03932594507932663,
+    "fragmentation": 0.087646484375,
+    "compactness": 0.8726145675065629,
+    "contiguity": 0.31894484412470026
+  },
+  {
+    "tile_id": "bengaluru_00320_00000",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 320,
+    "j": 0,
+    "bbox_utm": [
+      727159.7238602374,
+      1379421.1015433732,
+      759138.2657549677,
+      1411362.303999201
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.017577558755874634,
+    "fragmentation": 0.020263671875,
+    "compactness": 0.8532703467443011,
+    "contiguity": 0.36538461538461536
+  },
+  {
+    "tile_id": "bengaluru_00320_00064",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 320,
+    "j": 64,
+    "bbox_utm": [
+      743148.9948076025,
+      1379421.1015433732,
+      775127.5367023328,
+      1411362.303999201
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.017529329285025597,
+    "fragmentation": 0.0205078125,
+    "compactness": 0.9832516531547261,
+    "contiguity": 0.30973451327433627
+  },
+  {
+    "tile_id": "bengaluru_00320_00128",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 320,
+    "j": 128,
+    "bbox_utm": [
+      759138.2657549677,
+      1379421.1015433732,
+      791116.8076496979,
+      1411362.303999201
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.012853233143687248,
+    "fragmentation": 0.010498046875,
+    "compactness": 0.9706903930207706,
+    "contiguity": 0.6181818181818182
+  },
+  {
+    "tile_id": "bengaluru_00320_00192",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 320,
+    "j": 192,
+    "bbox_utm": [
+      775127.5367023328,
+      1379421.1015433732,
+      807106.0785970631,
+      1411362.303999201
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.01563400588929653,
+    "fragmentation": 0.026611328125,
+    "compactness": 0.8105971419568337,
+    "contiguity": 0.5081967213114754
+  },
+  {
+    "tile_id": "bengaluru_00320_00256",
+    "city": "bengaluru",
+    "region": "south_asia",
+    "i": 320,
+    "j": 256,
+    "bbox_utm": [
+      791116.8076496979,
+      1379421.1015433732,
+      823095.3495444282,
+      1411362.303999201
+    ],
+    "utm_crs": "EPSG:32643",
+    "builtup_frac": 0.023915551602840424,
+    "fragmentation": 0.0458984375,
+    "compactness": 0.8524433224934864,
+    "contiguity": 0.5315315315315315
+  }
+]

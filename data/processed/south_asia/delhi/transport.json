@@ -1,0 +1,542 @@
+[
+  {
+    "tile_id": "delhi_00000_00000",
+    "city": "delhi",
+    "region": "south_asia",
+    "i": 0,
+    "j": 0,
+    "bbox_utm": [
+      659564.2636372877,
+      3195506.5563402167,
+      691493.5426508067,
+      3227455.050275687
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 2.294124475259187,
+    "intersection_density": 8.736328125,
+    "grid_entropy": 2.8360353171127635,
+    "osm_completeness": 0.1766645690634411
+  },
+  {
+    "tile_id": "delhi_00000_00064",
+    "city": "delhi",
+    "region": "south_asia",
+    "i": 0,
+    "j": 64,
+    "bbox_utm": [
+      675528.9031440471,
+      3195506.5563402167,
+      707458.1821575663,
+      3227455.050275687
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 3.727799496413746,
+    "intersection_density": 19.3076171875,
+    "grid_entropy": 2.8380030665722034,
+    "osm_completeness": 0.2870681598540737
+  },
+  {
+    "tile_id": "delhi_00000_00128",
+    "city": "delhi",
+    "region": "south_asia",
+    "i": 0,
+    "j": 128,
+    "bbox_utm": [
+      691493.5426508067,
+      3195506.5563402167,
+      723422.8216643258,
+      3227455.050275687
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 3.7486264195823065,
+    "intersection_density": 17.6806640625,
+    "grid_entropy": 2.8373331670577726,
+    "osm_completeness": 0.2886719871294335
+  },
+  {
+    "tile_id": "delhi_00000_00192",
+    "city": "delhi",
+    "region": "south_asia",
+    "i": 0,
+    "j": 192,
+    "bbox_utm": [
+      707458.1821575663,
+      3195506.5563402167,
+      739387.4611710852,
+      3227455.050275687
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 1.9432720458822248,
+    "intersection_density": 4.08984375,
+    "grid_entropy": 2.841064700544156,
+    "osm_completeness": 0.14964633447800535
+  },
+  {
+    "tile_id": "delhi_00000_00256",
+    "city": "delhi",
+    "region": "south_asia",
+    "i": 0,
+    "j": 256,
+    "bbox_utm": [
+      723422.8216643258,
+      3195506.5563402167,
+      755352.1006778448,
+      3227455.050275687
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 1.4863754048644793,
+    "intersection_density": 2.5947265625,
+    "grid_entropy": 2.8039654842378092,
+    "osm_completeness": 0.11446191050170196
+  },
+  {
+    "tile_id": "delhi_00064_00000",
+    "city": "delhi",
+    "region": "south_asia",
+    "i": 64,
+    "j": 0,
+    "bbox_utm": [
+      659564.2636372877,
+      3179532.3093724814,
+      691493.5426508067,
+      3211480.803307952
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 2.9507431094019565,
+    "intersection_density": 12.9072265625,
+    "grid_entropy": 2.826904226418356,
+    "osm_completeness": 0.22722906514500268
+  },
+  {
+    "tile_id": "delhi_00064_00064",
+    "city": "delhi",
+    "region": "south_asia",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      675528.9031440471,
+      3179532.3093724814,
+      707458.1821575663,
+      3211480.803307952
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 5.542280050226104,
+    "intersection_density": 35.1806640625,
+    "grid_entropy": 2.8230655355771157,
+    "osm_completeness": 0.4267965959394951
+  },
+  {
+    "tile_id": "delhi_00064_00128",
+    "city": "delhi",
+    "region": "south_asia",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      691493.5426508067,
+      3179532.3093724814,
+      723422.8216643258,
+      3211480.803307952
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 7.259968335480467,
+    "intersection_density": 50.5234375,
+    "grid_entropy": 2.807303350402142,
+    "osm_completeness": 0.5590713107478532
+  },
+  {
+    "tile_id": "delhi_00064_00192",
+    "city": "delhi",
+    "region": "south_asia",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      707458.1821575663,
+      3179532.3093724814,
+      739387.4611710852,
+      3211480.803307952
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 5.019342504484076,
+    "intersection_density": 29.6806640625,
+    "grid_entropy": 2.830328455645307,
+    "osm_completeness": 0.3865265333679463
+  },
+  {
+    "tile_id": "delhi_00064_00256",
+    "city": "delhi",
+    "region": "south_asia",
+    "i": 64,
+    "j": 256,
+    "bbox_utm": [
+      723422.8216643258,
+      3179532.3093724814,
+      755352.1006778448,
+      3211480.803307952
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 3.615871008823241,
+    "intersection_density": 16.484375,
+    "grid_entropy": 2.7664659137789918,
+    "osm_completeness": 0.278448837651051
+  },
+  {
+    "tile_id": "delhi_00128_00000",
+    "city": "delhi",
+    "region": "south_asia",
+    "i": 128,
+    "j": 0,
+    "bbox_utm": [
+      659564.2636372877,
+      3163558.062404746,
+      691493.5426508067,
+      3195506.5563402167
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 3.428877445511173,
+    "intersection_density": 15.6943359375,
+    "grid_entropy": 2.8066278251153487,
+    "osm_completeness": 0.26404894887586516
+  },
+  {
+    "tile_id": "delhi_00128_00064",
+    "city": "delhi",
+    "region": "south_asia",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      675528.9031440471,
+      3163558.062404746,
+      707458.1821575663,
+      3195506.5563402167
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 9.599167882451779,
+    "intersection_density": 79.931640625,
+    "grid_entropy": 2.7286294246360665,
+    "osm_completeness": 0.7392069940448088
+  },
+  {
+    "tile_id": "delhi_00128_00128",
+    "city": "delhi",
+    "region": "south_asia",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      691493.5426508067,
+      3163558.062404746,
+      723422.8216643258,
+      3195506.5563402167
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 14.211770859350501,
+    "intersection_density": 127.3857421875,
+    "grid_entropy": 2.798601825271466,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "delhi_00128_00192",
+    "city": "delhi",
+    "region": "south_asia",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      707458.1821575663,
+      3163558.062404746,
+      739387.4611710852,
+      3195506.5563402167
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 12.849541482549238,
+    "intersection_density": 106.5517578125,
+    "grid_entropy": 2.8723353132011558,
+    "osm_completeness": 0.9895098252769843
+  },
+  {
+    "tile_id": "delhi_00128_00256",
+    "city": "delhi",
+    "region": "south_asia",
+    "i": 128,
+    "j": 256,
+    "bbox_utm": [
+      723422.8216643258,
+      3163558.062404746,
+      755352.1006778448,
+      3195506.5563402167
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 9.666473224362468,
+    "intersection_density": 69.5556640625,
+    "grid_entropy": 2.8350314888256767,
+    "osm_completeness": 0.7443900036646229
+  },
+  {
+    "tile_id": "delhi_00192_00000",
+    "city": "delhi",
+    "region": "south_asia",
+    "i": 192,
+    "j": 0,
+    "bbox_utm": [
+      659564.2636372877,
+      3147583.8154370105,
+      691493.5426508067,
+      3179532.3093724814
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 3.356201847584678,
+    "intersection_density": 15.0439453125,
+    "grid_entropy": 2.7887137244990665,
+    "osm_completeness": 0.2584523897843357
+  },
+  {
+    "tile_id": "delhi_00192_00064",
+    "city": "delhi",
+    "region": "south_asia",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      675528.9031440471,
+      3147583.8154370105,
+      707458.1821575663,
+      3179532.3093724814
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 10.689453931014778,
+    "intersection_density": 86.380859375,
+    "grid_entropy": 2.7511394153383892,
+    "osm_completeness": 0.823167091677917
+  },
+  {
+    "tile_id": "delhi_00192_00128",
+    "city": "delhi",
+    "region": "south_asia",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      691493.5426508067,
+      3147583.8154370105,
+      723422.8216643258,
+      3179532.3093724814
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 15.543836934117865,
+    "intersection_density": 134.3759765625,
+    "grid_entropy": 2.8241697631500418,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "delhi_00192_00192",
+    "city": "delhi",
+    "region": "south_asia",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      707458.1821575663,
+      3147583.8154370105,
+      739387.4611710852,
+      3179532.3093724814
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 15.124982728796217,
+    "intersection_density": 123.53125,
+    "grid_entropy": 2.8739005849157517,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "delhi_00192_00256",
+    "city": "delhi",
+    "region": "south_asia",
+    "i": 192,
+    "j": 256,
+    "bbox_utm": [
+      723422.8216643258,
+      3147583.8154370105,
+      755352.1006778448,
+      3179532.3093724814
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 12.753227707335212,
+    "intersection_density": 91.1650390625,
+    "grid_entropy": 2.861285130117044,
+    "osm_completeness": 0.9820929515299149
+  },
+  {
+    "tile_id": "delhi_00256_00000",
+    "city": "delhi",
+    "region": "south_asia",
+    "i": 256,
+    "j": 0,
+    "bbox_utm": [
+      659564.2636372877,
+      3131609.5684692753,
+      691493.5426508067,
+      3163558.062404746
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 3.6737977142792215,
+    "intersection_density": 14.89453125,
+    "grid_entropy": 2.7876462400622244,
+    "osm_completeness": 0.2829096228294531
+  },
+  {
+    "tile_id": "delhi_00256_00064",
+    "city": "delhi",
+    "region": "south_asia",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      675528.9031440471,
+      3131609.5684692753,
+      707458.1821575663,
+      3163558.062404746
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 7.5594102485938315,
+    "intersection_density": 45.5380859375,
+    "grid_entropy": 2.8200889088041747,
+    "osm_completeness": 0.5821305549650739
+  },
+  {
+    "tile_id": "delhi_00256_00128",
+    "city": "delhi",
+    "region": "south_asia",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      691493.5426508067,
+      3131609.5684692753,
+      723422.8216643258,
+      3163558.062404746
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 8.883660102829944,
+    "intersection_density": 61.0947265625,
+    "grid_entropy": 2.839976375021614,
+    "osm_completeness": 0.6841075977776774
+  },
+  {
+    "tile_id": "delhi_00256_00192",
+    "city": "delhi",
+    "region": "south_asia",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      707458.1821575663,
+      3131609.5684692753,
+      739387.4611710852,
+      3163558.062404746
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 9.829136008595297,
+    "intersection_density": 69.572265625,
+    "grid_entropy": 2.79066818169793,
+    "osm_completeness": 0.7569162423186548
+  },
+  {
+    "tile_id": "delhi_00256_00256",
+    "city": "delhi",
+    "region": "south_asia",
+    "i": 256,
+    "j": 256,
+    "bbox_utm": [
+      723422.8216643258,
+      3131609.5684692753,
+      755352.1006778448,
+      3163558.062404746
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 9.825595752653225,
+    "intersection_density": 60.830078125,
+    "grid_entropy": 2.818511414650742,
+    "osm_completeness": 0.7566436164009571
+  },
+  {
+    "tile_id": "delhi_00320_00000",
+    "city": "delhi",
+    "region": "south_asia",
+    "i": 320,
+    "j": 0,
+    "bbox_utm": [
+      659564.2636372877,
+      3115635.32150154,
+      691493.5426508067,
+      3147583.8154370105
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 4.287153569679784,
+    "intersection_density": 17.935546875,
+    "grid_entropy": 2.79360672006978,
+    "osm_completeness": 0.33014256465343
+  },
+  {
+    "tile_id": "delhi_00320_00064",
+    "city": "delhi",
+    "region": "south_asia",
+    "i": 320,
+    "j": 64,
+    "bbox_utm": [
+      675528.9031440471,
+      3115635.32150154,
+      707458.1821575663,
+      3147583.8154370105
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 5.099001730669698,
+    "intersection_density": 24.8193359375,
+    "grid_entropy": 2.789399433177567,
+    "osm_completeness": 0.3926608835384706
+  },
+  {
+    "tile_id": "delhi_00320_00128",
+    "city": "delhi",
+    "region": "south_asia",
+    "i": 320,
+    "j": 128,
+    "bbox_utm": [
+      691493.5426508067,
+      3115635.32150154,
+      723422.8216643258,
+      3147583.8154370105
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 4.370587293863876,
+    "intersection_density": 21.92578125,
+    "grid_entropy": 2.7946746098948028,
+    "osm_completeness": 0.3365675791141973
+  },
+  {
+    "tile_id": "delhi_00320_00192",
+    "city": "delhi",
+    "region": "south_asia",
+    "i": 320,
+    "j": 192,
+    "bbox_utm": [
+      707458.1821575663,
+      3115635.32150154,
+      739387.4611710852,
+      3147583.8154370105
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 5.7376104959954555,
+    "intersection_density": 33.025390625,
+    "grid_entropy": 2.680841937121152,
+    "osm_completeness": 0.4418384863857027
+  },
+  {
+    "tile_id": "delhi_00320_00256",
+    "city": "delhi",
+    "region": "south_asia",
+    "i": 320,
+    "j": 256,
+    "bbox_utm": [
+      723422.8216643258,
+      3115635.32150154,
+      755352.1006778448,
+      3147583.8154370105
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 5.931626804757799,
+    "intersection_density": 31.36328125,
+    "grid_entropy": 2.6993840005588363,
+    "osm_completeness": 0.45677917855320443
+  }
+]

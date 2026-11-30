@@ -1,0 +1,254 @@
+[
+  {
+    "tile_id": "dar_es_salaam_00064_00000",
+    "city": "dar_es_salaam",
+    "region": "ssa",
+    "i": 64,
+    "j": 0,
+    "bbox_utm": [
+      475717.6458828898,
+      9253362.718370061,
+      507661.4347496182,
+      9285358.959202198
+    ],
+    "utm_crs": "EPSG:32737",
+    "builtup_frac": 0.012511858716607094,
+    "fragmentation": 0.0078125,
+    "compactness": 1.0,
+    "contiguity": 0.25
+  },
+  {
+    "tile_id": "dar_es_salaam_00064_00064",
+    "city": "dar_es_salaam",
+    "region": "ssa",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      491689.54031625396,
+      9253362.718370061,
+      523633.3291829823,
+      9285358.959202198
+    ],
+    "utm_crs": "EPSG:32737",
+    "builtup_frac": 0.038281917572021484,
+    "fragmentation": 0.052490234375,
+    "compactness": 0.8984822700678138,
+    "contiguity": 0.17479674796747968
+  },
+  {
+    "tile_id": "dar_es_salaam_00064_00128",
+    "city": "dar_es_salaam",
+    "region": "ssa",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      507661.4347496182,
+      9253362.718370061,
+      539605.2236163465,
+      9285358.959202198
+    ],
+    "utm_crs": "EPSG:32737",
+    "builtup_frac": 0.036759499460458755,
+    "fragmentation": 0.0712890625,
+    "compactness": 0.8831946623601157,
+    "contiguity": 0.3507246376811594
+  },
+  {
+    "tile_id": "dar_es_salaam_00128_00000",
+    "city": "dar_es_salaam",
+    "region": "ssa",
+    "i": 128,
+    "j": 0,
+    "bbox_utm": [
+      475717.6458828898,
+      9237364.597953992,
+      507661.4347496182,
+      9269360.83878613
+    ],
+    "utm_crs": "EPSG:32737",
+    "builtup_frac": 0.01835666596889496,
+    "fragmentation": 0.015380859375,
+    "compactness": 0.9936186728022003,
+    "contiguity": 0.22727272727272727
+  },
+  {
+    "tile_id": "dar_es_salaam_00128_00064",
+    "city": "dar_es_salaam",
+    "region": "ssa",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      491689.54031625396,
+      9237364.597953992,
+      523633.3291829823,
+      9269360.83878613
+    ],
+    "utm_crs": "EPSG:32737",
+    "builtup_frac": 0.08491630852222443,
+    "fragmentation": 0.189208984375,
+    "compactness": 0.8781935760642494,
+    "contiguity": 0.22179363548698167
+  },
+  {
+    "tile_id": "dar_es_salaam_00128_00128",
+    "city": "dar_es_salaam",
+    "region": "ssa",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      507661.4347496182,
+      9237364.597953992,
+      539605.2236163465,
+      9269360.83878613
+    ],
+    "utm_crs": "EPSG:32737",
+    "builtup_frac": 0.1369336098432541,
+    "fragmentation": 0.334228515625,
+    "compactness": 0.847131524795061,
+    "contiguity": 0.6438547486033519
+  },
+  {
+    "tile_id": "dar_es_salaam_00128_00192",
+    "city": "dar_es_salaam",
+    "region": "ssa",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      523633.3291829823,
+      9237364.597953992,
+      555577.1180497108,
+      9269360.83878613
+    ],
+    "utm_crs": "EPSG:32737",
+    "builtup_frac": 0.06586997956037521,
+    "fragmentation": 0.16552734375,
+    "compactness": 0.6321639789885302,
+    "contiguity": 0.8162828066416711
+  },
+  {
+    "tile_id": "dar_es_salaam_00192_00000",
+    "city": "dar_es_salaam",
+    "region": "ssa",
+    "i": 192,
+    "j": 0,
+    "bbox_utm": [
+      475717.6458828898,
+      9221366.477537923,
+      507661.4347496182,
+      9253362.718370061
+    ],
+    "utm_crs": "EPSG:32737",
+    "builtup_frac": 0.011383702047169209,
+    "fragmentation": 0.0087890625,
+    "compactness": 1.0,
+    "contiguity": 0.3333333333333333
+  },
+  {
+    "tile_id": "dar_es_salaam_00192_00064",
+    "city": "dar_es_salaam",
+    "region": "ssa",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      491689.54031625396,
+      9221366.477537923,
+      523633.3291829823,
+      9253362.718370061
+    ],
+    "utm_crs": "EPSG:32737",
+    "builtup_frac": 0.08431866765022278,
+    "fragmentation": 0.210693359375,
+    "compactness": 0.853301682330894,
+    "contiguity": 0.23240589198036007
+  },
+  {
+    "tile_id": "dar_es_salaam_00192_00128",
+    "city": "dar_es_salaam",
+    "region": "ssa",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      507661.4347496182,
+      9221366.477537923,
+      539605.2236163465,
+      9253362.718370061
+    ],
+    "utm_crs": "EPSG:32737",
+    "builtup_frac": 0.16228660941123962,
+    "fragmentation": 0.406982421875,
+    "compactness": 0.8331695623376629,
+    "contiguity": 0.525042686397268
+  },
+  {
+    "tile_id": "dar_es_salaam_00192_00192",
+    "city": "dar_es_salaam",
+    "region": "ssa",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      523633.3291829823,
+      9221366.477537923,
+      555577.1180497108,
+      9253362.718370061
+    ],
+    "utm_crs": "EPSG:32737",
+    "builtup_frac": 0.09219047427177429,
+    "fragmentation": 0.21875,
+    "compactness": 0.7288916704452438,
+    "contiguity": 0.6545064377682404
+  },
+  {
+    "tile_id": "dar_es_salaam_00256_00064",
+    "city": "dar_es_salaam",
+    "region": "ssa",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      491689.54031625396,
+      9205368.357121855,
+      523633.3291829823,
+      9237364.597953992
+    ],
+    "utm_crs": "EPSG:32737",
+    "builtup_frac": 0.03423565998673439,
+    "fragmentation": 0.075439453125,
+    "compactness": 0.7458062987649794,
+    "contiguity": 0.29550827423167847
+  },
+  {
+    "tile_id": "dar_es_salaam_00256_00128",
+    "city": "dar_es_salaam",
+    "region": "ssa",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      507661.4347496182,
+      9205368.357121855,
+      539605.2236163465,
+      9237364.597953992
+    ],
+    "utm_crs": "EPSG:32737",
+    "builtup_frac": 0.06235077604651451,
+    "fragmentation": 0.1513671875,
+    "compactness": 0.78260978094352,
+    "contiguity": 0.4389505549949546
+  },
+  {
+    "tile_id": "dar_es_salaam_00256_00192",
+    "city": "dar_es_salaam",
+    "region": "ssa",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      523633.3291829823,
+      9205368.357121855,
+      555577.1180497108,
+      9237364.597953992
+    ],
+    "utm_crs": "EPSG:32737",
+    "builtup_frac": 0.03295616805553436,
+    "fragmentation": 0.078857421875,
+    "compactness": 0.8205814290764248,
+    "contiguity": 0.7644991212653779
+  }
+]

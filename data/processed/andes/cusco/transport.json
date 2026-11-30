@@ -1,0 +1,74 @@
+[
+  {
+    "tile_id": "cusco_00128_00128",
+    "city": "cusco",
+    "region": "andes",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      157114.02431178687,
+      8494362.282224007,
+      189111.0239484826,
+      8526303.238089055
+    ],
+    "utm_crs": "EPSG:32719",
+    "road_density": 2.9683831983066153,
+    "intersection_density": 11.2587890625,
+    "grid_entropy": 2.8813676532045758,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "cusco_00128_00192",
+    "city": "cusco",
+    "region": "andes",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      173112.52413013473,
+      8494362.282224007,
+      205109.52376683045,
+      8526303.238089055
+    ],
+    "utm_crs": "EPSG:32719",
+    "road_density": 2.4889686730561253,
+    "intersection_density": 9.705078125,
+    "grid_entropy": 2.8787681206478464,
+    "osm_completeness": 0.8811884663771294
+  },
+  {
+    "tile_id": "cusco_00192_00128",
+    "city": "cusco",
+    "region": "andes",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      157114.02431178687,
+      8478391.804291481,
+      189111.0239484826,
+      8510332.76015653
+    ],
+    "utm_crs": "EPSG:32719",
+    "road_density": 2.3898542175871795,
+    "intersection_density": 9.25,
+    "grid_entropy": 2.8804963943150135,
+    "osm_completeness": 0.8460982235966751
+  },
+  {
+    "tile_id": "cusco_00192_00192",
+    "city": "cusco",
+    "region": "andes",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      173112.52413013473,
+      8478391.804291481,
+      205109.52376683045,
+      8510332.76015653
+    ],
+    "utm_crs": "EPSG:32719",
+    "road_density": 2.4112559630139114,
+    "intersection_density": 9.3330078125,
+    "grid_entropy": 2.879270893092298,
+    "osm_completeness": 0.853675245933087
+  }
+]

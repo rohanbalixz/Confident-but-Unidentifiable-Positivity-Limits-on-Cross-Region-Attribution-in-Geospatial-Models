@@ -1,0 +1,362 @@
+[
+  {
+    "tile_id": "hyderabad_00000_00128",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 0,
+    "j": 128,
+    "bbox_utm": [
+      209078.54931280087,
+      1946132.398606735,
+      241010.6244890595,
+      1978079.4669098428
+    ],
+    "utm_crs": "EPSG:32644",
+    "builtup_frac": 0.013335726223886013,
+    "fragmentation": 0.01171875,
+    "compactness": 1.0,
+    "contiguity": 0.3220338983050847
+  },
+  {
+    "tile_id": "hyderabad_00000_00192",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 0,
+    "j": 192,
+    "bbox_utm": [
+      225044.58690093015,
+      1946132.398606735,
+      256976.66207718878,
+      1978079.4669098428
+    ],
+    "utm_crs": "EPSG:32644",
+    "builtup_frac": 0.013919243589043617,
+    "fragmentation": 0.012451171875,
+    "compactness": 0.9708932334555324,
+    "contiguity": 0.3064516129032258
+  },
+  {
+    "tile_id": "hyderabad_00064_00000",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 64,
+    "j": 0,
+    "bbox_utm": [
+      177146.47413654224,
+      1930158.8644551812,
+      209078.54931280087,
+      1962105.932758289
+    ],
+    "utm_crs": "EPSG:32644",
+    "builtup_frac": 0.017064576968550682,
+    "fragmentation": 0.0322265625,
+    "compactness": 0.8973263324274837,
+    "contiguity": 0.2974683544303797
+  },
+  {
+    "tile_id": "hyderabad_00064_00064",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      193112.51172467155,
+      1930158.8644551812,
+      225044.58690093015,
+      1962105.932758289
+    ],
+    "utm_crs": "EPSG:32644",
+    "builtup_frac": 0.04990588501095772,
+    "fragmentation": 0.161865234375,
+    "compactness": 0.8094654196057816,
+    "contiguity": 0.4224049331963001
+  },
+  {
+    "tile_id": "hyderabad_00064_00128",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      209078.54931280087,
+      1930158.8644551812,
+      241010.6244890595,
+      1962105.932758289
+    ],
+    "utm_crs": "EPSG:32644",
+    "builtup_frac": 0.09341372549533844,
+    "fragmentation": 0.2978515625,
+    "compactness": 0.8016210618776503,
+    "contiguity": 0.5310095065640561
+  },
+  {
+    "tile_id": "hyderabad_00064_00192",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      225044.58690093015,
+      1930158.8644551812,
+      256976.66207718878,
+      1962105.932758289
+    ],
+    "utm_crs": "EPSG:32644",
+    "builtup_frac": 0.07276993244886398,
+    "fragmentation": 0.205322265625,
+    "compactness": 0.7596446334150402,
+    "contiguity": 0.38663335415365396
+  },
+  {
+    "tile_id": "hyderabad_00064_00256",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 64,
+    "j": 256,
+    "bbox_utm": [
+      241010.6244890595,
+      1930158.8644551812,
+      272942.6996653181,
+      1962105.932758289
+    ],
+    "utm_crs": "EPSG:32644",
+    "builtup_frac": 0.02198951505124569,
+    "fragmentation": 0.048828125,
+    "compactness": 0.787458234323178,
+    "contiguity": 0.3193916349809886
+  },
+  {
+    "tile_id": "hyderabad_00128_00000",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 128,
+    "j": 0,
+    "bbox_utm": [
+      177146.47413654224,
+      1914185.3303036273,
+      209078.54931280087,
+      1946132.398606735
+    ],
+    "utm_crs": "EPSG:32644",
+    "builtup_frac": 0.014556767418980598,
+    "fragmentation": 0.021728515625,
+    "compactness": 0.8715294550381135,
+    "contiguity": 0.4351851851851852
+  },
+  {
+    "tile_id": "hyderabad_00128_00064",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      193112.51172467155,
+      1914185.3303036273,
+      225044.58690093015,
+      1946132.398606735
+    ],
+    "utm_crs": "EPSG:32644",
+    "builtup_frac": 0.06695422530174255,
+    "fragmentation": 0.216064453125,
+    "compactness": 0.8589177987540381,
+    "contiguity": 0.47234678624813153
+  },
+  {
+    "tile_id": "hyderabad_00128_00128",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      209078.54931280087,
+      1914185.3303036273,
+      241010.6244890595,
+      1946132.398606735
+    ],
+    "utm_crs": "EPSG:32644",
+    "builtup_frac": 0.19136261940002441,
+    "fragmentation": 0.5517578125,
+    "compactness": 0.8822241748093297,
+    "contiguity": 0.869343891402715
+  },
+  {
+    "tile_id": "hyderabad_00128_00192",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      225044.58690093015,
+      1914185.3303036273,
+      256976.66207718878,
+      1946132.398606735
+    ],
+    "utm_crs": "EPSG:32644",
+    "builtup_frac": 0.17254894971847534,
+    "fragmentation": 0.461181640625,
+    "compactness": 0.8679747618949503,
+    "contiguity": 0.9116541353383458
+  },
+  {
+    "tile_id": "hyderabad_00128_00256",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 128,
+    "j": 256,
+    "bbox_utm": [
+      241010.6244890595,
+      1914185.3303036273,
+      272942.6996653181,
+      1946132.398606735
+    ],
+    "utm_crs": "EPSG:32644",
+    "builtup_frac": 0.04267072305083275,
+    "fragmentation": 0.109619140625,
+    "compactness": 0.7470846881617006,
+    "contiguity": 0.3425034387895461
+  },
+  {
+    "tile_id": "hyderabad_00192_00064",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      193112.51172467155,
+      1898211.7961520734,
+      225044.58690093015,
+      1930158.8644551812
+    ],
+    "utm_crs": "EPSG:32644",
+    "builtup_frac": 0.02933625876903534,
+    "fragmentation": 0.06591796875,
+    "compactness": 0.9330831553426715,
+    "contiguity": 0.4875
+  },
+  {
+    "tile_id": "hyderabad_00192_00128",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      209078.54931280087,
+      1898211.7961520734,
+      241010.6244890595,
+      1930158.8644551812
+    ],
+    "utm_crs": "EPSG:32644",
+    "builtup_frac": 0.11805550754070282,
+    "fragmentation": 0.293701171875,
+    "compactness": 0.912949215688337,
+    "contiguity": 0.8883706467661692
+  },
+  {
+    "tile_id": "hyderabad_00192_00192",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      225044.58690093015,
+      1898211.7961520734,
+      256976.66207718878,
+      1930158.8644551812
+    ],
+    "utm_crs": "EPSG:32644",
+    "builtup_frac": 0.12080417573451996,
+    "fragmentation": 0.29345703125,
+    "compactness": 0.8703644896414966,
+    "contiguity": 0.85675430643699
+  },
+  {
+    "tile_id": "hyderabad_00192_00256",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 192,
+    "j": 256,
+    "bbox_utm": [
+      241010.6244890595,
+      1898211.7961520734,
+      272942.6996653181,
+      1930158.8644551812
+    ],
+    "utm_crs": "EPSG:32644",
+    "builtup_frac": 0.032029181718826294,
+    "fragmentation": 0.069091796875,
+    "compactness": 0.7594331923980467,
+    "contiguity": 0.4534412955465587
+  },
+  {
+    "tile_id": "hyderabad_00256_00064",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      193112.51172467155,
+      1882238.2620005195,
+      225044.58690093015,
+      1914185.3303036273
+    ],
+    "utm_crs": "EPSG:32644",
+    "builtup_frac": 0.01321430690586567,
+    "fragmentation": 0.011474609375,
+    "compactness": 1.0,
+    "contiguity": 0.5806451612903226
+  },
+  {
+    "tile_id": "hyderabad_00256_00128",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      209078.54931280087,
+      1882238.2620005195,
+      241010.6244890595,
+      1914185.3303036273
+    ],
+    "utm_crs": "EPSG:32644",
+    "builtup_frac": 0.015110008418560028,
+    "fragmentation": 0.01806640625,
+    "compactness": 0.969469014988891,
+    "contiguity": 0.32098765432098764
+  },
+  {
+    "tile_id": "hyderabad_00256_00192",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      225044.58690093015,
+      1882238.2620005195,
+      256976.66207718878,
+      1914185.3303036273
+    ],
+    "utm_crs": "EPSG:32644",
+    "builtup_frac": 0.015594935044646263,
+    "fragmentation": 0.01806640625,
+    "compactness": 0.969469014988891,
+    "contiguity": 0.3023255813953488
+  },
+  {
+    "tile_id": "hyderabad_00256_00256",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 256,
+    "j": 256,
+    "bbox_utm": [
+      241010.6244890595,
+      1882238.2620005195,
+      272942.6996653181,
+      1914185.3303036273
+    ],
+    "utm_crs": "EPSG:32644",
+    "builtup_frac": 0.010032514110207558,
+    "fragmentation": 0.00634765625,
+    "compactness": 1.0,
+    "contiguity": 0.5483870967741935
+  }
+]

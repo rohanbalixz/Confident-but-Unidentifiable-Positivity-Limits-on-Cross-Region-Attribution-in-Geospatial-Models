@@ -1,0 +1,218 @@
+[
+  {
+    "tile_id": "quito_00000_00256",
+    "city": "quito",
+    "region": "andes",
+    "i": 0,
+    "j": 256,
+    "bbox_utm": [
+      786518.7390991189,
+      10004007.873267343,
+      818488.066920865,
+      10035971.898503095
+    ],
+    "utm_crs": "EPSG:32717",
+    "road_density": 2.564662213685248,
+    "intersection_density": 6.994140625,
+    "grid_entropy": 2.8865967024075014,
+    "osm_completeness": 0.42387796707240993
+  },
+  {
+    "tile_id": "quito_00064_00128",
+    "city": "quito",
+    "region": "andes",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      754549.4112773727,
+      9988025.860649467,
+      786518.7390991189,
+      10019989.885885218
+    ],
+    "utm_crs": "EPSG:32717",
+    "road_density": 1.9368064049500902,
+    "intersection_density": 8.296875,
+    "grid_entropy": 2.8725968339377714,
+    "osm_completeness": 0.32010826110444723
+  },
+  {
+    "tile_id": "quito_00064_00192",
+    "city": "quito",
+    "region": "andes",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      770534.0751882459,
+      9988025.860649467,
+      802503.403009992,
+      10019989.885885218
+    ],
+    "utm_crs": "EPSG:32717",
+    "road_density": 3.09718065333879,
+    "intersection_density": 12.1865234375,
+    "grid_entropy": 2.8757855134048396,
+    "osm_completeness": 0.5118906622431189
+  },
+  {
+    "tile_id": "quito_00064_00256",
+    "city": "quito",
+    "region": "andes",
+    "i": 64,
+    "j": 256,
+    "bbox_utm": [
+      786518.7390991189,
+      9988025.860649467,
+      818488.066920865,
+      10019989.885885218
+    ],
+    "utm_crs": "EPSG:32717",
+    "road_density": 2.7500873795549015,
+    "intersection_density": 7.0244140625,
+    "grid_entropy": 2.883474384614486,
+    "osm_completeness": 0.4545243586063475
+  },
+  {
+    "tile_id": "quito_00128_00128",
+    "city": "quito",
+    "region": "andes",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      754549.4112773727,
+      9972043.84803159,
+      786518.7390991189,
+      10004007.873267343
+    ],
+    "utm_crs": "EPSG:32717",
+    "road_density": 4.083939212040547,
+    "intersection_density": 21.93359375,
+    "grid_entropy": 2.8733111012413417,
+    "osm_completeness": 0.6749784987706368
+  },
+  {
+    "tile_id": "quito_00128_00192",
+    "city": "quito",
+    "region": "andes",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      770534.0751882459,
+      9972043.84803159,
+      802503.403009992,
+      10004007.873267343
+    ],
+    "utm_crs": "EPSG:32717",
+    "road_density": 6.0919628398033785,
+    "intersection_density": 30.1328125,
+    "grid_entropy": 2.8803644748871204,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "quito_00128_00256",
+    "city": "quito",
+    "region": "andes",
+    "i": 128,
+    "j": 256,
+    "bbox_utm": [
+      786518.7390991189,
+      9972043.84803159,
+      818488.066920865,
+      10004007.873267343
+    ],
+    "utm_crs": "EPSG:32717",
+    "road_density": 3.0507494002613464,
+    "intersection_density": 9.939453125,
+    "grid_entropy": 2.885254950656417,
+    "osm_completeness": 0.5042166749795833
+  },
+  {
+    "tile_id": "quito_00192_00128",
+    "city": "quito",
+    "region": "andes",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      754549.4112773727,
+      9956061.835413713,
+      786518.7390991189,
+      9988025.860649467
+    ],
+    "utm_crs": "EPSG:32717",
+    "road_density": 5.677064881017301,
+    "intersection_density": 32.376953125,
+    "grid_entropy": 2.864244201995908,
+    "osm_completeness": 0.9382844679752096
+  },
+  {
+    "tile_id": "quito_00192_00192",
+    "city": "quito",
+    "region": "andes",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      770534.0751882459,
+      9956061.835413713,
+      802503.403009992,
+      9988025.860649467
+    ],
+    "utm_crs": "EPSG:32717",
+    "road_density": 7.274334247016774,
+    "intersection_density": 37.9853515625,
+    "grid_entropy": 2.873809262253052,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "quito_00192_00256",
+    "city": "quito",
+    "region": "andes",
+    "i": 192,
+    "j": 256,
+    "bbox_utm": [
+      786518.7390991189,
+      9956061.835413713,
+      818488.066920865,
+      9988025.860649467
+    ],
+    "utm_crs": "EPSG:32717",
+    "road_density": 2.1841822717858053,
+    "intersection_density": 7.0322265625,
+    "grid_entropy": 2.884903236445206,
+    "osm_completeness": 0.3609936373452526
+  },
+  {
+    "tile_id": "quito_00256_00128",
+    "city": "quito",
+    "region": "andes",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      754549.4112773727,
+      9940079.822795838,
+      786518.7390991189,
+      9972043.84803159
+    ],
+    "utm_crs": "EPSG:32717",
+    "road_density": 3.928613013891889,
+    "intersection_density": 20.3037109375,
+    "grid_entropy": 2.862208793484697,
+    "osm_completeness": 0.6493067542605742
+  },
+  {
+    "tile_id": "quito_00256_00192",
+    "city": "quito",
+    "region": "andes",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      770534.0751882459,
+      9940079.822795838,
+      802503.403009992,
+      9972043.84803159
+    ],
+    "utm_crs": "EPSG:32717",
+    "road_density": 4.115363610698842,
+    "intersection_density": 20.228515625,
+    "grid_entropy": 2.8619830099158783,
+    "osm_completeness": 0.6801722081599957
+  }
+]

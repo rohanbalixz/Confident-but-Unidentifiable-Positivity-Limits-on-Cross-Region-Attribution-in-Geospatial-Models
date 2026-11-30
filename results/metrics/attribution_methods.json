@@ -1,0 +1,119 @@
+{
+  "description": "Method- and learner-agnosticity of the wrong-sign attribution",
+  "actual_gap": {
+    "andes": -0.2945621503942624,
+    "ssa": -0.2740833599151346,
+    "south_asia": -0.26249499188904013,
+    "east_asia": -0.1826681093134992
+  },
+  "methods": {
+    "gradient_boosting_permutation": {
+      "r2": 0.571026975326726,
+      "r2_std": 0.05304879403209352,
+      "top3": [
+        "fragmentation",
+        "slope_var",
+        "elev_mean"
+      ],
+      "predicted_gap": {
+        "andes": 0.15089852698675443,
+        "ssa": 0.08334027564696081,
+        "south_asia": 0.10140770069469456,
+        "east_asia": 0.0448017193238794
+      }
+    },
+    "linear_additive": {
+      "r2": 0.36404957529074355,
+      "top3": [
+        "slope_mean",
+        "tri",
+        "road_density"
+      ],
+      "predicted_gap": {
+        "andes": 0.15691552581974902,
+        "ssa": 0.11855815236238071,
+        "south_asia": 0.030155387596696417,
+        "east_asia": 0.04135035939544768
+      },
+      "top_feature_contributions": {
+        "andes": {
+          "slope_mean": -2.193892678013787,
+          "tri": 2.123705550938787,
+          "road_density": -0.20028336152051243,
+          "intersection_density": 0.19215318155038746
+        },
+        "ssa": {
+          "road_density": -0.3388093020418267,
+          "intersection_density": 0.22296940476029872,
+          "fragmentation": 0.10406830488105322,
+          "tri": 0.09084345299164412
+        },
+        "south_asia": {
+          "road_density": -0.45392587213022517,
+          "intersection_density": 0.3520911098559634,
+          "slope_mean": 0.20329922025166525,
+          "tri": -0.19049853884287507
+        },
+        "east_asia": {
+          "road_density": -0.5724641060157024,
+          "tri": 0.41425343287003535,
+          "slope_mean": -0.40588309288798186,
+          "intersection_density": 0.26456074949293823
+        }
+      }
+    },
+    "random_forest": {
+      "r2": 0.5438102984929964,
+      "r2_std": 0.03971142550988715,
+      "top3": [
+        "fragmentation",
+        "elev_mean",
+        "slope_var"
+      ],
+      "predicted_gap": {
+        "andes": 0.10321359262016308,
+        "ssa": 0.07698446171873927,
+        "south_asia": 0.0900798874550146,
+        "east_asia": 0.05966038045962209
+      }
+    }
+  },
+  "partial_dependence_slope_sign": {
+    "elev_mean": 0.005502216147202232,
+    "fragmentation": 0.0451491435687609,
+    "road_density": -0.00942248277670326,
+    "slope_mean": -0.022594359274713895,
+    "slope_var": -0.0030423699851883043,
+    "tri": 0.0109729318760212
+  },
+  "n_conus_groups": 1,
+  "summary": {
+    "gradient_boosting_permutation": {
+      "wrong_sign_regions": 4,
+      "pred": {
+        "andes": 0.151,
+        "ssa": 0.083,
+        "south_asia": 0.101,
+        "east_asia": 0.045
+      }
+    },
+    "linear_additive": {
+      "wrong_sign_regions": 4,
+      "pred": {
+        "andes": 0.157,
+        "ssa": 0.119,
+        "south_asia": 0.03,
+        "east_asia": 0.041
+      }
+    },
+    "random_forest": {
+      "wrong_sign_regions": 4,
+      "pred": {
+        "andes": 0.103,
+        "ssa": 0.077,
+        "south_asia": 0.09,
+        "east_asia": 0.06
+      }
+    }
+  }
+}

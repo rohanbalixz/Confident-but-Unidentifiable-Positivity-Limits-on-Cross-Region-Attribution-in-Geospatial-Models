@@ -1,0 +1,218 @@
+[
+  {
+    "tile_id": "abidjan_00064_00128",
+    "city": "abidjan",
+    "region": "ssa",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      363441.57869885606,
+      598703.2183260199,
+      395439.14913740475,
+      630667.680360068
+    ],
+    "utm_crs": "EPSG:32630",
+    "road_density": 2.343259814451838,
+    "intersection_density": 11.046875,
+    "grid_entropy": 2.858313251413518,
+    "osm_completeness": 0.4122603371854508
+  },
+  {
+    "tile_id": "abidjan_00064_00192",
+    "city": "abidjan",
+    "region": "ssa",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      379440.3639181304,
+      598703.2183260199,
+      411437.9343566791,
+      630667.680360068
+    ],
+    "utm_crs": "EPSG:32630",
+    "road_density": 2.1089216079252084,
+    "intersection_density": 10.1962890625,
+    "grid_entropy": 2.8568939468728605,
+    "osm_completeness": 0.37103215265282696
+  },
+  {
+    "tile_id": "abidjan_00128_00064",
+    "city": "abidjan",
+    "region": "ssa",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      347442.7934795817,
+      582720.9873089959,
+      379440.3639181304,
+      614685.449343044
+    ],
+    "utm_crs": "EPSG:32630",
+    "road_density": 1.9151396194091692,
+    "intersection_density": 8.4794921875,
+    "grid_entropy": 2.86205021827149,
+    "osm_completeness": 0.3369392076736216
+  },
+  {
+    "tile_id": "abidjan_00128_00128",
+    "city": "abidjan",
+    "region": "ssa",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      363441.57869885606,
+      582720.9873089959,
+      395439.14913740475,
+      614685.449343044
+    ],
+    "utm_crs": "EPSG:32630",
+    "road_density": 5.87698555804766,
+    "intersection_density": 32.453125,
+    "grid_entropy": 2.841302964235797,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "abidjan_00128_00192",
+    "city": "abidjan",
+    "region": "ssa",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      379440.3639181304,
+      582720.9873089959,
+      411437.9343566791,
+      614685.449343044
+    ],
+    "utm_crs": "EPSG:32630",
+    "road_density": 5.796217861598056,
+    "intersection_density": 32.3359375,
+    "grid_entropy": 2.8422084925122477,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "abidjan_00128_00256",
+    "city": "abidjan",
+    "region": "ssa",
+    "i": 128,
+    "j": 256,
+    "bbox_utm": [
+      395439.14913740475,
+      582720.9873089959,
+      427436.71957595344,
+      614685.449343044
+    ],
+    "utm_crs": "EPSG:32630",
+    "road_density": 1.7008482273507497,
+    "intersection_density": 8.0302734375,
+    "grid_entropy": 2.8640641937747313,
+    "osm_completeness": 0.2992379502197571
+  },
+  {
+    "tile_id": "abidjan_00192_00064",
+    "city": "abidjan",
+    "region": "ssa",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      347442.7934795817,
+      566738.7562919719,
+      379440.3639181304,
+      598703.2183260199
+    ],
+    "utm_crs": "EPSG:32630",
+    "road_density": 2.1521320293672876,
+    "intersection_density": 10.8857421875,
+    "grid_entropy": 2.804941313680294,
+    "osm_completeness": 0.378634358265611
+  },
+  {
+    "tile_id": "abidjan_00192_00128",
+    "city": "abidjan",
+    "region": "ssa",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      363441.57869885606,
+      566738.7562919719,
+      395439.14913740475,
+      598703.2183260199
+    ],
+    "utm_crs": "EPSG:32630",
+    "road_density": 4.257860014798698,
+    "intersection_density": 23.7783203125,
+    "grid_entropy": 2.8300073027811976,
+    "osm_completeness": 0.7491046424145631
+  },
+  {
+    "tile_id": "abidjan_00192_00192",
+    "city": "abidjan",
+    "region": "ssa",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      379440.3639181304,
+      566738.7562919719,
+      411437.9343566791,
+      598703.2183260199
+    ],
+    "utm_crs": "EPSG:32630",
+    "road_density": 4.673361467336542,
+    "intersection_density": 26.6357421875,
+    "grid_entropy": 2.8185665085811027,
+    "osm_completeness": 0.8222056992704232
+  },
+  {
+    "tile_id": "abidjan_00192_00256",
+    "city": "abidjan",
+    "region": "ssa",
+    "i": 192,
+    "j": 256,
+    "bbox_utm": [
+      395439.14913740475,
+      566738.7562919719,
+      427436.71957595344,
+      598703.2183260199
+    ],
+    "utm_crs": "EPSG:32630",
+    "road_density": 2.313637688698447,
+    "intersection_density": 12.3681640625,
+    "grid_entropy": 2.798783303209833,
+    "osm_completeness": 0.4070487821218909
+  },
+  {
+    "tile_id": "abidjan_00256_00192",
+    "city": "abidjan",
+    "region": "ssa",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      379440.3639181304,
+      550756.5252749479,
+      411437.9343566791,
+      582720.9873089959
+    ],
+    "utm_crs": "EPSG:32630",
+    "road_density": 0.755389310160876,
+    "intersection_density": 4.1826171875,
+    "grid_entropy": 2.576605772001059,
+    "osm_completeness": 0.13289907068459583
+  },
+  {
+    "tile_id": "abidjan_00256_00256",
+    "city": "abidjan",
+    "region": "ssa",
+    "i": 256,
+    "j": 256,
+    "bbox_utm": [
+      395439.14913740475,
+      550756.5252749479,
+      427436.71957595344,
+      582720.9873089959
+    ],
+    "utm_crs": "EPSG:32630",
+    "road_density": 0.9345701552949093,
+    "intersection_density": 4.9267578125,
+    "grid_entropy": 2.5256027041648834,
+    "osm_completeness": 0.1644231702217233
+  }
+]

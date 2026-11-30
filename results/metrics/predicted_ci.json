@@ -1,0 +1,43 @@
+{
+  "description": "City-cluster bootstrap 95% CI on the CNN predicted (in-support) cross-region gap",
+  "n_boot": 2000,
+  "ref_mean_pred": 0.5806795580929739,
+  "per_region": {
+    "andes": {
+      "predicted_gap_insupport": 0.09900873742719218,
+      "ci95": [
+        0.07816163153687128,
+        0.11801053741151002
+      ],
+      "actual_gap": -0.2945621503942624,
+      "ci_excludes_zero": true
+    },
+    "ssa": {
+      "predicted_gap_insupport": 0.04887531413666002,
+      "ci95": [
+        0.025301044727650775,
+        0.07939892358054572
+      ],
+      "actual_gap": -0.2740833599151346,
+      "ci_excludes_zero": true
+    },
+    "south_asia": {
+      "predicted_gap_insupport": 0.08427793623636415,
+      "ci95": [
+        0.05403504063032723,
+        0.11267031462311691
+      ],
+      "actual_gap": -0.26249499188904013,
+      "ci_excludes_zero": true
+    },
+    "east_asia": {
+      "predicted_gap_insupport": 0.028620243649402632,
+      "ci95": [
+        -0.029349345335188525,
+        0.10372778492434329
+      ],
+      "actual_gap": -0.1826681093134992,
+      "ci_excludes_zero": false
+    }
+  }
+}

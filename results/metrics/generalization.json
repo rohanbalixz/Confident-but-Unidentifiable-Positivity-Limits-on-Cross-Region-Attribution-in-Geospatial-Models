@@ -1,0 +1,307 @@
+{
+  "description": "Generalisation of the wrong-sign attribution pathology across 5 architectures and 2 metrics",
+  "seeds": 10,
+  "models": [
+    "cnn",
+    "unet",
+    "convlstm",
+    "transformer",
+    "prithvi"
+  ],
+  "metrics": [
+    "fom_t0.01",
+    "mse"
+  ],
+  "per_cell": {
+    "cnn/fom_t0.01": {
+      "r2_mean": 0.571026975326726,
+      "r2_std": 0.05304879403209352,
+      "actual_gap": {
+        "andes": -0.2945621503942624,
+        "ssa": -0.2740833599151346,
+        "south_asia": -0.26249499188904013,
+        "east_asia": -0.1826681093134992
+      },
+      "predicted_gap_mean": {
+        "andes": 0.15089852698675443,
+        "ssa": 0.08334027564696081,
+        "south_asia": 0.10140770069469456,
+        "east_asia": 0.0448017193238794
+      },
+      "n_regions_wrong_sign": 4,
+      "wrong_sign_by_region": {
+        "andes": 1,
+        "ssa": 1,
+        "south_asia": 1,
+        "east_asia": 1
+      },
+      "wrong_sign_seedcount_by_region": {
+        "andes": 10,
+        "ssa": 10,
+        "south_asia": 10,
+        "east_asia": 10
+      }
+    },
+    "unet/fom_t0.01": {
+      "r2_mean": 0.5588311022402703,
+      "r2_std": 0.03611218480033233,
+      "actual_gap": {
+        "andes": -0.27678674455147695,
+        "ssa": -0.253427788677966,
+        "south_asia": -0.2502885594190795,
+        "east_asia": -0.1857849571677343
+      },
+      "predicted_gap_mean": {
+        "andes": 0.10731578232671776,
+        "ssa": 0.06127353544550895,
+        "south_asia": 0.07865900631802063,
+        "east_asia": 0.0406125748675372
+      },
+      "n_regions_wrong_sign": 4,
+      "wrong_sign_by_region": {
+        "andes": 1,
+        "ssa": 1,
+        "south_asia": 1,
+        "east_asia": 1
+      },
+      "wrong_sign_seedcount_by_region": {
+        "andes": 10,
+        "ssa": 10,
+        "south_asia": 10,
+        "east_asia": 10
+      }
+    },
+    "convlstm/fom_t0.01": {
+      "r2_mean": 0.48165566417135325,
+      "r2_std": 0.0457081747258218,
+      "actual_gap": {
+        "andes": -0.17260066973806412,
+        "ssa": -0.19450061712266092,
+        "south_asia": -0.1726023272623487,
+        "east_asia": -0.10827695630331202
+      },
+      "predicted_gap_mean": {
+        "andes": 0.20507376235422994,
+        "ssa": 0.1204061716306288,
+        "south_asia": 0.09609209560635497,
+        "east_asia": 0.084726423195575
+      },
+      "n_regions_wrong_sign": 4,
+      "wrong_sign_by_region": {
+        "andes": 1,
+        "ssa": 1,
+        "south_asia": 1,
+        "east_asia": 1
+      },
+      "wrong_sign_seedcount_by_region": {
+        "andes": 10,
+        "ssa": 10,
+        "south_asia": 10,
+        "east_asia": 10
+      }
+    },
+    "transformer/fom_t0.01": {
+      "r2_mean": 0.6855587913231579,
+      "r2_std": 0.057780499406070135,
+      "actual_gap": {
+        "andes": 0.0016532148780366018,
+        "ssa": 0.1357893027558595,
+        "south_asia": 0.1402373407347719,
+        "east_asia": 0.19685114053994945
+      },
+      "predicted_gap_mean": {
+        "andes": 0.25525451656572945,
+        "ssa": 0.18389420213748664,
+        "south_asia": 0.19250567332734864,
+        "east_asia": 0.15258089285559706
+      },
+      "n_regions_wrong_sign": 0,
+      "wrong_sign_by_region": {
+        "andes": 0,
+        "ssa": 0,
+        "south_asia": 0,
+        "east_asia": 0
+      },
+      "wrong_sign_seedcount_by_region": {
+        "andes": 0,
+        "ssa": 0,
+        "south_asia": 0,
+        "east_asia": 0
+      }
+    },
+    "prithvi/fom_t0.01": {
+      "r2_mean": -0.19743870070592168,
+      "r2_std": 0.23417938709674813,
+      "actual_gap": {
+        "andes": 0.08782147120175486,
+        "ssa": 0.29735168660540334,
+        "south_asia": 0.3199349857675592,
+        "east_asia": 0.1835796098054862
+      },
+      "predicted_gap_mean": {
+        "andes": 0.02087242016086136,
+        "ssa": 0.013076323457183217,
+        "south_asia": 0.005075734339560642,
+        "east_asia": -0.00016145995260803578
+      },
+      "n_regions_wrong_sign": 0,
+      "wrong_sign_by_region": {
+        "andes": 0,
+        "ssa": 0,
+        "south_asia": 0,
+        "east_asia": 0
+      },
+      "wrong_sign_seedcount_by_region": {
+        "andes": 0,
+        "ssa": 0,
+        "south_asia": 0,
+        "east_asia": 0
+      }
+    },
+    "cnn/mse": {
+      "r2_mean": 0.5349110132148833,
+      "r2_std": 0.11660857118610557,
+      "actual_gap": {
+        "andes": 0.0033536675082383835,
+        "ssa": 0.006090788975010028,
+        "south_asia": 0.006184416645114127,
+        "east_asia": 0.017528361141666577
+      },
+      "predicted_gap_mean": {
+        "andes": 9.763627029911364e-05,
+        "ssa": 5.381144024031198e-05,
+        "south_asia": 3.0005206769811127e-05,
+        "east_asia": 5.6243524689262724e-05
+      },
+      "n_regions_wrong_sign": 0,
+      "wrong_sign_by_region": {
+        "andes": 0,
+        "ssa": 0,
+        "south_asia": 0,
+        "east_asia": 0
+      },
+      "wrong_sign_seedcount_by_region": {
+        "andes": 0,
+        "ssa": 0,
+        "south_asia": 0,
+        "east_asia": 0
+      }
+    },
+    "unet/mse": {
+      "r2_mean": 0.4316221163981518,
+      "r2_std": 0.1827754570613687,
+      "actual_gap": {
+        "andes": 0.003508957781945355,
+        "ssa": 0.007228511703023484,
+        "south_asia": 0.005518687429104611,
+        "east_asia": 0.011146077002229601
+      },
+      "predicted_gap_mean": {
+        "andes": 0.00045055933974783057,
+        "ssa": 0.0003036042695048387,
+        "south_asia": 0.0001706951802142113,
+        "east_asia": 0.000391702203092983
+      },
+      "n_regions_wrong_sign": 0,
+      "wrong_sign_by_region": {
+        "andes": 0,
+        "ssa": 0,
+        "south_asia": 0,
+        "east_asia": 0
+      },
+      "wrong_sign_seedcount_by_region": {
+        "andes": 0,
+        "ssa": 0,
+        "south_asia": 1,
+        "east_asia": 0
+      }
+    },
+    "convlstm/mse": {
+      "r2_mean": 0.5520219109071403,
+      "r2_std": 0.09771960491600909,
+      "actual_gap": {
+        "andes": 0.002157983595045759,
+        "ssa": 0.004914807162222449,
+        "south_asia": 0.003953014825655136,
+        "east_asia": 0.0054398104501374766
+      },
+      "predicted_gap_mean": {
+        "andes": 0.00013044969572577884,
+        "ssa": 8.502867814287192e-05,
+        "south_asia": 7.484366932665899e-05,
+        "east_asia": 4.995013613595747e-05
+      },
+      "n_regions_wrong_sign": 0,
+      "wrong_sign_by_region": {
+        "andes": 0,
+        "ssa": 0,
+        "south_asia": 0,
+        "east_asia": 0
+      },
+      "wrong_sign_seedcount_by_region": {
+        "andes": 0,
+        "ssa": 0,
+        "south_asia": 0,
+        "east_asia": 0
+      }
+    },
+    "transformer/mse": {
+      "r2_mean": 0.7068601275069886,
+      "r2_std": 0.04215962236703333,
+      "actual_gap": {
+        "andes": -0.13102475269138814,
+        "ssa": -0.1601387005911573,
+        "south_asia": -0.19202403791242617,
+        "east_asia": -0.11101471245313582
+      },
+      "predicted_gap_mean": {
+        "andes": 0.0667298917338186,
+        "ssa": 0.07258407680121277,
+        "south_asia": 0.049997220985226014,
+        "east_asia": 0.07840862218557851
+      },
+      "n_regions_wrong_sign": 0,
+      "wrong_sign_by_region": {
+        "andes": 0,
+        "ssa": 0,
+        "south_asia": 0,
+        "east_asia": 0
+      },
+      "wrong_sign_seedcount_by_region": {
+        "andes": 0,
+        "ssa": 0,
+        "south_asia": 0,
+        "east_asia": 0
+      }
+    },
+    "prithvi/mse": {
+      "r2_mean": 0.6215795722494416,
+      "r2_std": 0.06825154696985956,
+      "actual_gap": {
+        "andes": 0.004539253790474807,
+        "ssa": 0.014262168553731223,
+        "south_asia": 0.008764682200969645,
+        "east_asia": 0.01858071859927193
+      },
+      "predicted_gap_mean": {
+        "andes": 0.010092348661609274,
+        "ssa": 0.016438266663994665,
+        "south_asia": 0.012856062003009927,
+        "east_asia": 0.018493455940896325
+      },
+      "n_regions_wrong_sign": 0,
+      "wrong_sign_by_region": {
+        "andes": 0,
+        "ssa": 0,
+        "south_asia": 0,
+        "east_asia": 0
+      },
+      "wrong_sign_seedcount_by_region": {
+        "andes": 0,
+        "ssa": 0,
+        "south_asia": 0,
+        "east_asia": 0
+      }
+    }
+  }
+}

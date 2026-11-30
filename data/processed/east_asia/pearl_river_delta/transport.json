@@ -1,0 +1,524 @@
+[
+  {
+    "tile_id": "pearl_river_delta_00000_00000",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 0,
+    "j": 0,
+    "bbox_utm": [
+      731797.9589149278,
+      2548476.28825562,
+      763766.1144873747,
+      2580462.530226437
+    ],
+    "utm_crs": "EPSG:32649",
+    "road_density": 6.155311096470151,
+    "intersection_density": 18.2841796875,
+    "grid_entropy": 2.8640492609786827,
+    "osm_completeness": 0.9821950412524058
+  },
+  {
+    "tile_id": "pearl_river_delta_00000_00064",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 0,
+    "j": 64,
+    "bbox_utm": [
+      747782.0367011513,
+      2548476.28825562,
+      779750.1922735982,
+      2580462.530226437
+    ],
+    "utm_crs": "EPSG:32649",
+    "road_density": 4.9526334546701,
+    "intersection_density": 12.466796875,
+    "grid_entropy": 2.87563066074762,
+    "osm_completeness": 0.7902853233701432
+  },
+  {
+    "tile_id": "pearl_river_delta_00000_00128",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 0,
+    "j": 128,
+    "bbox_utm": [
+      763766.1144873747,
+      2548476.28825562,
+      795734.2700598215,
+      2580462.530226437
+    ],
+    "utm_crs": "EPSG:32649",
+    "road_density": 4.987804581301126,
+    "intersection_density": 13.197265625,
+    "grid_entropy": 2.873560654206415,
+    "osm_completeness": 0.7958975346184202
+  },
+  {
+    "tile_id": "pearl_river_delta_00000_00192",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 0,
+    "j": 192,
+    "bbox_utm": [
+      779750.1922735982,
+      2548476.28825562,
+      811718.347846045,
+      2580462.530226437
+    ],
+    "utm_crs": "EPSG:32649",
+    "road_density": 4.313092771500297,
+    "intersection_density": 10.923828125,
+    "grid_entropy": 2.87753904077491,
+    "osm_completeness": 0.6882346426094615
+  },
+  {
+    "tile_id": "pearl_river_delta_00000_00256",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 0,
+    "j": 256,
+    "bbox_utm": [
+      795734.2700598215,
+      2548476.28825562,
+      827702.4256322684,
+      2580462.530226437
+    ],
+    "utm_crs": "EPSG:32649",
+    "road_density": 2.7307141995619184,
+    "intersection_density": 5.4833984375,
+    "grid_entropy": 2.8832103635530464,
+    "osm_completeness": 0.4357365377397956
+  },
+  {
+    "tile_id": "pearl_river_delta_00064_00000",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 64,
+    "j": 0,
+    "bbox_utm": [
+      731797.9589149278,
+      2532483.1672702115,
+      763766.1144873747,
+      2564469.4092410286
+    ],
+    "utm_crs": "EPSG:32649",
+    "road_density": 7.106816338313833,
+    "intersection_density": 22.337890625,
+    "grid_entropy": 2.8589756626701974,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "pearl_river_delta_00064_00064",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      747782.0367011513,
+      2532483.1672702115,
+      779750.1922735982,
+      2564469.4092410286
+    ],
+    "utm_crs": "EPSG:32649",
+    "road_density": 5.658627653232292,
+    "intersection_density": 15.1640625,
+    "grid_entropy": 2.879298334904607,
+    "osm_completeness": 0.9029399057483442
+  },
+  {
+    "tile_id": "pearl_river_delta_00064_00128",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      763766.1144873747,
+      2532483.1672702115,
+      795734.2700598215,
+      2564469.4092410286
+    ],
+    "utm_crs": "EPSG:32649",
+    "road_density": 6.232408010826199,
+    "intersection_density": 17.7119140625,
+    "grid_entropy": 2.8826334929000503,
+    "osm_completeness": 0.9944972962951764
+  },
+  {
+    "tile_id": "pearl_river_delta_00064_00192",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      779750.1922735982,
+      2532483.1672702115,
+      811718.347846045,
+      2564469.4092410286
+    ],
+    "utm_crs": "EPSG:32649",
+    "road_density": 6.165821249729789,
+    "intersection_density": 17.5,
+    "grid_entropy": 2.8866887409418918,
+    "osm_completeness": 0.9838721328327711
+  },
+  {
+    "tile_id": "pearl_river_delta_00064_00256",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 64,
+    "j": 256,
+    "bbox_utm": [
+      795734.2700598215,
+      2532483.1672702115,
+      827702.4256322684,
+      2564469.4092410286
+    ],
+    "utm_crs": "EPSG:32649",
+    "road_density": 4.43992726020369,
+    "intersection_density": 11.3310546875,
+    "grid_entropy": 2.8882667895920227,
+    "osm_completeness": 0.7084734581480777
+  },
+  {
+    "tile_id": "pearl_river_delta_00128_00000",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 128,
+    "j": 0,
+    "bbox_utm": [
+      731797.9589149278,
+      2516490.046284803,
+      763766.1144873747,
+      2548476.28825562
+    ],
+    "utm_crs": "EPSG:32649",
+    "road_density": 6.404832283767443,
+    "intersection_density": 18.6875,
+    "grid_entropy": 2.872205280846596,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "pearl_river_delta_00128_00064",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      747782.0367011513,
+      2516490.046284803,
+      779750.1922735982,
+      2548476.28825562
+    ],
+    "utm_crs": "EPSG:32649",
+    "road_density": 5.007151884199985,
+    "intersection_density": 12.4912109375,
+    "grid_entropy": 2.885696212002781,
+    "osm_completeness": 0.7989847587523498
+  },
+  {
+    "tile_id": "pearl_river_delta_00128_00128",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      763766.1144873747,
+      2516490.046284803,
+      795734.2700598215,
+      2548476.28825562
+    ],
+    "utm_crs": "EPSG:32649",
+    "road_density": 5.813529885779,
+    "intersection_density": 16.025390625,
+    "grid_entropy": 2.8812938253447893,
+    "osm_completeness": 0.9276574549187757
+  },
+  {
+    "tile_id": "pearl_river_delta_00128_00192",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      779750.1922735982,
+      2516490.046284803,
+      811718.347846045,
+      2548476.28825562
+    ],
+    "utm_crs": "EPSG:32649",
+    "road_density": 5.913714311892381,
+    "intersection_density": 16.66796875,
+    "grid_entropy": 2.883963219985205,
+    "osm_completeness": 0.9436437543920403
+  },
+  {
+    "tile_id": "pearl_river_delta_00128_00256",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 128,
+    "j": 256,
+    "bbox_utm": [
+      795734.2700598215,
+      2516490.046284803,
+      827702.4256322684,
+      2548476.28825562
+    ],
+    "utm_crs": "EPSG:32649",
+    "road_density": 5.027765820614185,
+    "intersection_density": 13.8212890625,
+    "grid_entropy": 2.8850877189568935,
+    "osm_completeness": 0.802274097960295
+  },
+  {
+    "tile_id": "pearl_river_delta_00192_00000",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 192,
+    "j": 0,
+    "bbox_utm": [
+      731797.9589149278,
+      2500496.925299395,
+      763766.1144873747,
+      2532483.1672702115
+    ],
+    "utm_crs": "EPSG:32649",
+    "road_density": 5.570702179502732,
+    "intersection_density": 13.6650390625,
+    "grid_entropy": 2.882992023112193,
+    "osm_completeness": 0.8889097514728815
+  },
+  {
+    "tile_id": "pearl_river_delta_00192_00064",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      747782.0367011513,
+      2500496.925299395,
+      779750.1922735982,
+      2532483.1672702115
+    ],
+    "utm_crs": "EPSG:32649",
+    "road_density": 3.7203251268383473,
+    "intersection_density": 7.99609375,
+    "grid_entropy": 2.8841369241089883,
+    "osm_completeness": 0.5936474751898142
+  },
+  {
+    "tile_id": "pearl_river_delta_00192_00128",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      763766.1144873747,
+      2500496.925299395,
+      795734.2700598215,
+      2532483.1672702115
+    ],
+    "utm_crs": "EPSG:32649",
+    "road_density": 4.316518456446141,
+    "intersection_density": 11.880859375,
+    "grid_entropy": 2.869136005859677,
+    "osm_completeness": 0.6887812747315374
+  },
+  {
+    "tile_id": "pearl_river_delta_00192_00192",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      779750.1922735982,
+      2500496.925299395,
+      811718.347846045,
+      2532483.1672702115
+    ],
+    "utm_crs": "EPSG:32649",
+    "road_density": 5.480705995559455,
+    "intersection_density": 16.1904296875,
+    "grid_entropy": 2.8752691047313816,
+    "osm_completeness": 0.8745491766432167
+  },
+  {
+    "tile_id": "pearl_river_delta_00192_00256",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 192,
+    "j": 256,
+    "bbox_utm": [
+      795734.2700598215,
+      2500496.925299395,
+      827702.4256322684,
+      2532483.1672702115
+    ],
+    "utm_crs": "EPSG:32649",
+    "road_density": 6.036962997434279,
+    "intersection_density": 18.1474609375,
+    "grid_entropy": 2.8795010061023865,
+    "osm_completeness": 0.9633103879517233
+  },
+  {
+    "tile_id": "pearl_river_delta_00256_00000",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 256,
+    "j": 0,
+    "bbox_utm": [
+      731797.9589149278,
+      2484503.804313986,
+      763766.1144873747,
+      2516490.046284803
+    ],
+    "utm_crs": "EPSG:32649",
+    "road_density": 5.738107538995573,
+    "intersection_density": 16.9814453125,
+    "grid_entropy": 2.8794242267014587,
+    "osm_completeness": 0.9156224084606391
+  },
+  {
+    "tile_id": "pearl_river_delta_00256_00064",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      747782.0367011513,
+      2484503.804313986,
+      779750.1922735982,
+      2516490.046284803
+    ],
+    "utm_crs": "EPSG:32649",
+    "road_density": 3.0750568754709695,
+    "intersection_density": 7.990234375,
+    "grid_entropy": 2.8812900805777644,
+    "osm_completeness": 0.4906828537697695
+  },
+  {
+    "tile_id": "pearl_river_delta_00256_00128",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      763766.1144873747,
+      2484503.804313986,
+      795734.2700598215,
+      2516490.046284803
+    ],
+    "utm_crs": "EPSG:32649",
+    "road_density": 2.140729373680113,
+    "intersection_density": 6.119140625,
+    "grid_entropy": 2.869919413511612,
+    "osm_completeness": 0.34159342111851154
+  },
+  {
+    "tile_id": "pearl_river_delta_00256_00192",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      779750.1922735982,
+      2484503.804313986,
+      811718.347846045,
+      2516490.046284803
+    ],
+    "utm_crs": "EPSG:32649",
+    "road_density": 4.850259314055232,
+    "intersection_density": 16.8525390625,
+    "grid_entropy": 2.870897249636621,
+    "osm_completeness": 0.7739496139821866
+  },
+  {
+    "tile_id": "pearl_river_delta_00256_00256",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 256,
+    "j": 256,
+    "bbox_utm": [
+      795734.2700598215,
+      2484503.804313986,
+      827702.4256322684,
+      2516490.046284803
+    ],
+    "utm_crs": "EPSG:32649",
+    "road_density": 7.15366006803413,
+    "intersection_density": 25.986328125,
+    "grid_entropy": 2.868312855652443,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "pearl_river_delta_00320_00000",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 320,
+    "j": 0,
+    "bbox_utm": [
+      731797.9589149278,
+      2468510.683328578,
+      763766.1144873747,
+      2500496.925299395
+    ],
+    "utm_crs": "EPSG:32649",
+    "road_density": 5.1592040790464155,
+    "intersection_density": 16.8134765625,
+    "grid_entropy": 2.875991163879366,
+    "osm_completeness": 0.8232475310881546
+  },
+  {
+    "tile_id": "pearl_river_delta_00320_00064",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 320,
+    "j": 64,
+    "bbox_utm": [
+      747782.0367011513,
+      2468510.683328578,
+      779750.1922735982,
+      2500496.925299395
+    ],
+    "utm_crs": "EPSG:32649",
+    "road_density": 3.061939665969447,
+    "intersection_density": 9.42578125,
+    "grid_entropy": 2.8763142755817546,
+    "osm_completeness": 0.4885897575922501
+  },
+  {
+    "tile_id": "pearl_river_delta_00320_00192",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 320,
+    "j": 192,
+    "bbox_utm": [
+      779750.1922735982,
+      2468510.683328578,
+      811718.347846045,
+      2500496.925299395
+    ],
+    "utm_crs": "EPSG:32649",
+    "road_density": 2.5722435432832675,
+    "intersection_density": 9.8173828125,
+    "grid_entropy": 2.869807701359068,
+    "osm_completeness": 0.4104495798035567
+  },
+  {
+    "tile_id": "pearl_river_delta_00320_00256",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 320,
+    "j": 256,
+    "bbox_utm": [
+      795734.2700598215,
+      2468510.683328578,
+      827702.4256322684,
+      2500496.925299395
+    ],
+    "utm_crs": "EPSG:32649",
+    "road_density": 5.0388785175312725,
+    "intersection_density": 20.291015625,
+    "grid_entropy": 2.8739399915875214,
+    "osm_completeness": 0.8040473366538134
+  }
+]

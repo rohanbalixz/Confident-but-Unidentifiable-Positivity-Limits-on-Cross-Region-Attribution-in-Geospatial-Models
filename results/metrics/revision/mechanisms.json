@@ -1,0 +1,607 @@
+{
+  "description": "Supporting analyses: performance levels, MSE ratios, covariate drivers, learners and architectures.",
+  "absolute_levels": {
+    "cnn": {
+      "conus_all500": {
+        "fom": 0.580817825965774,
+        "mse": 8.362331651733256e-05
+      },
+      "conus_heldout85": {
+        "fom": 0.6029372494204195,
+        "mse": 7.38320194025565e-05
+      },
+      "andes": {
+        "fom": 0.2862556755715116,
+        "mse": 0.003437290824755716
+      },
+      "ssa": {
+        "fom": 0.3067344660506394,
+        "mse": 0.006174412291527361
+      },
+      "south_asia": {
+        "fom": 0.3183228340767339,
+        "mse": 0.00626803996163146
+      },
+      "east_asia": {
+        "fom": 0.39814971665227483,
+        "mse": 0.017611984458183908
+      }
+    },
+    "unet": {
+      "conus_all500": {
+        "fom": 0.5582123718903703,
+        "mse": 0.00015120254154317081
+      },
+      "conus_heldout85": {
+        "fom": 0.5839245808010866,
+        "mse": 0.000103632202530314
+      },
+      "andes": {
+        "fom": 0.28142562733889337,
+        "mse": 0.003660160323488526
+      },
+      "ssa": {
+        "fom": 0.3047845832124043,
+        "mse": 0.007379714244566655
+      },
+      "south_asia": {
+        "fom": 0.3079238124712908,
+        "mse": 0.005669889970647782
+      },
+      "east_asia": {
+        "fom": 0.372427414722636,
+        "mse": 0.011297279543772772
+      }
+    },
+    "convlstm": {
+      "conus_all500": {
+        "fom": 0.3911668968108225,
+        "mse": 0.0003220427826490777
+      },
+      "conus_heldout85": {
+        "fom": 0.41298912223420087,
+        "mse": 0.00026032182953820347
+      },
+      "andes": {
+        "fom": 0.21856622707275838,
+        "mse": 0.0024800263776948365
+      },
+      "ssa": {
+        "fom": 0.19666627968816158,
+        "mse": 0.0052368499448715265
+      },
+      "south_asia": {
+        "fom": 0.2185645695484738,
+        "mse": 0.004275057608304213
+      },
+      "east_asia": {
+        "fom": 0.2828899405075105,
+        "mse": 0.005761853232786554
+      }
+    },
+    "transformer": {
+      "conus_all500": {
+        "fom": 0.2474363664929447,
+        "mse": 0.4858167198896408
+      },
+      "conus_heldout85": {
+        "fom": 0.25382079401074475,
+        "mse": 0.4918827428537257
+      },
+      "andes": {
+        "fom": 0.2490895813709813,
+        "mse": 0.3547919671982527
+      },
+      "ssa": {
+        "fom": 0.3832256692488042,
+        "mse": 0.3256780192984835
+      },
+      "south_asia": {
+        "fom": 0.3876737072277166,
+        "mse": 0.29379268197721464
+      },
+      "east_asia": {
+        "fom": 0.44428750703289416,
+        "mse": 0.374802007436505
+      }
+    },
+    "prithvi": {
+      "conus_all500": {
+        "fom": 0.019123591191531147,
+        "mse": 0.006134186642593704
+      },
+      "conus_heldout85": {
+        "fom": 0.01946132851931919,
+        "mse": 0.005122377694009201
+      },
+      "andes": {
+        "fom": 0.10694506239328601,
+        "mse": 0.010673440433068511
+      },
+      "ssa": {
+        "fom": 0.31647527779693446,
+        "mse": 0.020396355196324926
+      },
+      "south_asia": {
+        "fom": 0.33905857695909036,
+        "mse": 0.014898868843563349
+      },
+      "east_asia": {
+        "fom": 0.20270320099701736,
+        "mse": 0.024714905241865634
+      }
+    }
+  },
+  "mse_ratio_target_over_heldout_conus": {
+    "cnn": {
+      "andes": {
+        "ratio": 46.55555750161016,
+        "ci95": [
+          30.42363020386774,
+          71.36849337505518
+        ]
+      },
+      "ssa": {
+        "ratio": 83.6278398111046,
+        "ci95": [
+          56.988474404766166,
+          123.33231695905684
+        ]
+      },
+      "south_asia": {
+        "ratio": 84.89595723308122,
+        "ci95": [
+          60.595543053018865,
+          118.6591327144076
+        ]
+      },
+      "east_asia": {
+        "ratio": 238.54128060831664,
+        "ci95": [
+          94.8449065746352,
+          478.6301258861367
+        ]
+      }
+    },
+    "unet": {
+      "andes": {
+        "ratio": 35.31875453884977,
+        "ci95": [
+          19.441438785537144,
+          66.12875593965
+        ]
+      },
+      "ssa": {
+        "ratio": 71.21062820611166,
+        "ci95": [
+          40.49016072823714,
+          138.6418516104238
+        ]
+      },
+      "south_asia": {
+        "ratio": 54.71166135824675,
+        "ci95": [
+          30.734275492029898,
+          100.59146162514365
+        ]
+      },
+      "east_asia": {
+        "ratio": 109.01321469519232,
+        "ci95": [
+          51.970222485611764,
+          239.9758743113665
+        ]
+      }
+    },
+    "convlstm": {
+      "andes": {
+        "ratio": 9.526770698002032,
+        "ci95": [
+          6.555204519595063,
+          13.642682671138918
+        ]
+      },
+      "ssa": {
+        "ratio": 20.11682982622475,
+        "ci95": [
+          12.904428664813613,
+          31.52876465504559
+        ]
+      },
+      "south_asia": {
+        "ratio": 16.422201764208282,
+        "ci95": [
+          11.628391220821706,
+          22.310162220838503
+        ]
+      },
+      "east_asia": {
+        "ratio": 22.133576899823435,
+        "ci95": [
+          15.005618327621221,
+          30.636971153788544
+        ]
+      }
+    }
+  },
+  "drivers": {
+    "slope_mean": {
+      "pd_slope_per_sd": -0.0017825460878909422,
+      "mean_shift_sd": {
+        "andes": 3.8510240348601883,
+        "ssa": 0.14384024003745594,
+        "south_asia": -0.3568589253719994,
+        "east_asia": 0.712462173614668
+      },
+      "pd_slope_x_shift": {
+        "andes": -0.0068646278277140205,
+        "ssa": -0.00025640185716006115,
+        "south_asia": 0.0006361174813508233,
+        "east_asia": -0.0012699966603471038
+      }
+    },
+    "slope_var": {
+      "pd_slope_per_sd": -0.0111016029926619,
+      "mean_shift_sd": {
+        "andes": 3.7356127115053153,
+        "ssa": 0.11201580346304628,
+        "south_asia": 0.08435374065823636,
+        "east_asia": 0.9698352103066665
+      },
+      "pd_slope_x_shift": {
+        "andes": -0.04147128925747324,
+        "ssa": -0.0012435549789507818,
+        "south_asia": -0.0009364617397337025,
+        "east_asia": -0.010766725473129372
+      }
+    },
+    "tri": {
+      "pd_slope_per_sd": 0.007728843976674575,
+      "mean_shift_sd": {
+        "andes": 3.9153469530814826,
+        "ssa": 0.16748255741997928,
+        "south_asia": -0.351210587218748,
+        "east_asia": 0.7637338968550754
+      },
+      "pd_slope_x_shift": {
+        "andes": 0.030261105714914967,
+        "ssa": 0.0012944465551134605,
+        "south_asia": -0.002714451831569961,
+        "east_asia": 0.005902780128490551
+      }
+    },
+    "elev_mean": {
+      "pd_slope_per_sd": 0.010141945279205722,
+      "mean_shift_sd": {
+        "andes": 4.228444438498362,
+        "ssa": 1.2941775703784117,
+        "south_asia": -0.033138455952671515,
+        "east_asia": -0.3407385925153274
+      },
+      "pd_slope_x_shift": {
+        "andes": 0.04288465211141215,
+        "ssa": 0.013125478100353265,
+        "south_asia": -0.00033608840690936364,
+        "east_asia": -0.003455752159804027
+      }
+    },
+    "road_density": {
+      "pd_slope_per_sd": -0.009208673612391262,
+      "mean_shift_sd": {
+        "andes": 0.6200976989577901,
+        "ssa": 1.0489881285526266,
+        "south_asia": 1.4054007615432005,
+        "east_asia": 1.7724072143651777
+      },
+      "pd_slope_x_shift": {
+        "andes": -0.005710277317497142,
+        "ssa": -0.009659789299114265,
+        "south_asia": -0.012941876907657454,
+        "east_asia": -0.016321519545336515
+      }
+    },
+    "intersection_density": {
+      "pd_slope_per_sd": 0.014885429058198788,
+      "mean_shift_sd": {
+        "andes": 1.6921000448377486,
+        "ssa": 1.9634675665956294,
+        "south_asia": 3.100512715778381,
+        "east_asia": 2.3297207595905465
+      },
+      "pd_slope_x_shift": {
+        "andes": 0.025187635176807294,
+        "ssa": 0.029227057170633446,
+        "south_asia": 0.046152462074762354,
+        "east_asia": 0.034678893092298074
+      }
+    },
+    "grid_entropy": {
+      "pd_slope_per_sd": 0.006630087511924945,
+      "mean_shift_sd": {
+        "andes": 0.31186723370837854,
+        "ssa": 0.46516417910692626,
+        "south_asia": 0.37552098220101454,
+        "east_asia": 0.4453213603306211
+      },
+      "pd_slope_x_shift": {
+        "andes": 0.002067707051588499,
+        "ssa": 0.00308407921489165,
+        "south_asia": 0.002489736974556736,
+        "east_asia": 0.0029525195899214795
+      }
+    },
+    "osm_completeness": {
+      "pd_slope_per_sd": 1.857096080114873e-27,
+      "mean_shift_sd": {
+        "andes": 0.31504369252685793,
+        "ssa": 0.3504440132354706,
+        "south_asia": 0.12922525737697746,
+        "east_asia": 0.6424437404726465
+      },
+      "pd_slope_x_shift": {
+        "andes": 5.850664064565431e-28,
+        "ssa": 6.508082032793171e-28,
+        "south_asia": 2.3998371892662038e-28,
+        "east_asia": 1.1930797521260886e-27
+      }
+    },
+    "builtup_frac": {
+      "pd_slope_per_sd": -0.02279754616398628,
+      "mean_shift_sd": {
+        "andes": 0.30392755404412125,
+        "ssa": 0.867253031542545,
+        "south_asia": 0.5533272494429272,
+        "east_asia": 1.6465943853084064
+      },
+      "pd_slope_x_shift": {
+        "andes": -0.00692880244382829,
+        "ssa": -0.01977124102244822,
+        "south_asia": -0.012614503512966686,
+        "east_asia": -0.03753831151242901
+      }
+    },
+    "fragmentation": {
+      "pd_slope_per_sd": 0.07230500298253707,
+      "mean_shift_sd": {
+        "andes": 0.5143432179594376,
+        "ssa": 1.0339634232455635,
+        "south_asia": 0.6369859365061283,
+        "east_asia": 1.7316693009320652
+      },
+      "pd_slope_x_shift": {
+        "andes": 0.037189587908604854,
+        "ssa": 0.0747607284016047,
+        "south_asia": 0.04605727003890978,
+        "east_asia": 0.12520835396866087
+      }
+    },
+    "compactness": {
+      "pd_slope_per_sd": -0.00038355471646823953,
+      "mean_shift_sd": {
+        "andes": 0.24983649976493313,
+        "ssa": 0.13681788073619638,
+        "south_asia": 0.30907363571636537,
+        "east_asia": 0.37254613503958595
+      },
+      "pd_slope_x_shift": {
+        "andes": -9.582596783075632e-05,
+        "ssa": -5.247714345355722e-05,
+        "south_asia": -0.00011854665071499847,
+        "east_asia": -0.00014289182719644686
+      }
+    },
+    "contiguity": {
+      "pd_slope_per_sd": 0.013944175449261877,
+      "mean_shift_sd": {
+        "andes": 0.9026280764613162,
+        "ssa": 0.5474797189415044,
+        "south_asia": 0.4354016527023657,
+        "east_asia": -0.22100559568330508
+      },
+      "pd_slope_x_shift": {
+        "andes": 0.012586404263606358,
+        "ssa": 0.0076341532558329185,
+        "south_asia": 0.006071317036180374,
+        "east_asia": -0.0030817408014766393
+      }
+    }
+  },
+  "learners_on_common_support": {
+    "gradient_boosting": {
+      "spatial_block_cv_r2": 0.4888846737381758,
+      "gaps": {
+        "andes": {
+          "predicted_gap_in_support": 0.08917524001588051,
+          "predicted_gap_all": 0.12076390818967586,
+          "actual_gap": -0.2945621503942624
+        },
+        "ssa": {
+          "predicted_gap_in_support": 0.07166956473252806,
+          "predicted_gap_all": 0.07524907386503654,
+          "actual_gap": -0.2740833599151346
+        },
+        "south_asia": {
+          "predicted_gap_in_support": 0.07051443114624312,
+          "predicted_gap_all": 0.09186629004008773,
+          "actual_gap": -0.26249499188904013
+        },
+        "east_asia": {
+          "predicted_gap_in_support": 0.06535411399408253,
+          "predicted_gap_all": 0.048209339522893746,
+          "actual_gap": -0.1826681093134992
+        }
+      },
+      "wrong_sign_regions_in_support": 4
+    },
+    "random_forest": {
+      "spatial_block_cv_r2": 0.48138449153060203,
+      "gaps": {
+        "andes": {
+          "predicted_gap_in_support": 0.07157161337696605,
+          "predicted_gap_all": 0.11170441899609718,
+          "actual_gap": -0.2945621503942624
+        },
+        "ssa": {
+          "predicted_gap_in_support": 0.07817072079109122,
+          "predicted_gap_all": 0.08482614980215031,
+          "actual_gap": -0.2740833599151346
+        },
+        "south_asia": {
+          "predicted_gap_in_support": 0.0721672336801159,
+          "predicted_gap_all": 0.09065913375039014,
+          "actual_gap": -0.26249499188904013
+        },
+        "east_asia": {
+          "predicted_gap_in_support": 0.07796816059117095,
+          "predicted_gap_all": 0.06366398757966207,
+          "actual_gap": -0.1826681093134992
+        }
+      },
+      "wrong_sign_regions_in_support": 4
+    },
+    "ridge_linear": {
+      "spatial_block_cv_r2": 0.2555107286253898,
+      "gaps": {
+        "andes": {
+          "predicted_gap_in_support": 0.07205641176864597,
+          "predicted_gap_all": 0.14782720883152656,
+          "actual_gap": -0.2945621503942624
+        },
+        "ssa": {
+          "predicted_gap_in_support": 0.043128848988010726,
+          "predicted_gap_all": 0.11330486688709429,
+          "actual_gap": -0.2740833599151346
+        },
+        "south_asia": {
+          "predicted_gap_in_support": -0.02254204657455139,
+          "predicted_gap_all": 0.024567130019399586,
+          "actual_gap": -0.26249499188904013
+        },
+        "east_asia": {
+          "predicted_gap_in_support": -0.01081517062727555,
+          "predicted_gap_all": 0.03663452400173006,
+          "actual_gap": -0.1826681093134992
+        }
+      },
+      "wrong_sign_regions_in_support": 2
+    }
+  },
+  "architectures_on_common_support": {
+    "cnn": {
+      "spatial_block_cv_r2": 0.4888846737381758,
+      "gaps": {
+        "andes": {
+          "predicted_gap_in_support": 0.08917524001588051,
+          "actual_gap": -0.2945621503942624
+        },
+        "ssa": {
+          "predicted_gap_in_support": 0.07166956473252806,
+          "actual_gap": -0.2740833599151346
+        },
+        "south_asia": {
+          "predicted_gap_in_support": 0.07051443114624312,
+          "actual_gap": -0.26249499188904013
+        },
+        "east_asia": {
+          "predicted_gap_in_support": 0.06535411399408253,
+          "actual_gap": -0.1826681093134992
+        }
+      },
+      "degrades_in_all_regions": true,
+      "wrong_sign_regions_in_support": 4
+    },
+    "unet": {
+      "spatial_block_cv_r2": 0.49278368357300806,
+      "gaps": {
+        "andes": {
+          "predicted_gap_in_support": 0.08944422561793142,
+          "actual_gap": -0.27678674455147695
+        },
+        "ssa": {
+          "predicted_gap_in_support": 0.07714685522757458,
+          "actual_gap": -0.253427788677966
+        },
+        "south_asia": {
+          "predicted_gap_in_support": 0.08401008487290162,
+          "actual_gap": -0.2502885594190795
+        },
+        "east_asia": {
+          "predicted_gap_in_support": 0.08056716890969551,
+          "actual_gap": -0.1857849571677343
+        }
+      },
+      "degrades_in_all_regions": true,
+      "wrong_sign_regions_in_support": 4
+    },
+    "convlstm": {
+      "spatial_block_cv_r2": 0.36918815270312333,
+      "gaps": {
+        "andes": {
+          "predicted_gap_in_support": 0.15069951021733136,
+          "actual_gap": -0.17260066973806412
+        },
+        "ssa": {
+          "predicted_gap_in_support": 0.11377852051726794,
+          "actual_gap": -0.19450061712266092
+        },
+        "south_asia": {
+          "predicted_gap_in_support": 0.07784233298260973,
+          "actual_gap": -0.1726023272623487
+        },
+        "east_asia": {
+          "predicted_gap_in_support": 0.0961304730747829,
+          "actual_gap": -0.10827695630331202
+        }
+      },
+      "degrades_in_all_regions": true,
+      "wrong_sign_regions_in_support": 4
+    },
+    "transformer": {
+      "spatial_block_cv_r2": 0.6266688088408723,
+      "gaps": {
+        "andes": {
+          "predicted_gap_in_support": 0.12065208496558,
+          "actual_gap": 0.0016532148780366018
+        },
+        "ssa": {
+          "predicted_gap_in_support": 0.14664203264401798,
+          "actual_gap": 0.1357893027558595
+        },
+        "south_asia": {
+          "predicted_gap_in_support": 0.11931521773275472,
+          "actual_gap": 0.1402373407347719
+        },
+        "east_asia": {
+          "predicted_gap_in_support": 0.14915014201384913,
+          "actual_gap": 0.19685114053994945
+        }
+      },
+      "degrades_in_all_regions": false,
+      "wrong_sign_regions_in_support": 0
+    },
+    "prithvi": {
+      "spatial_block_cv_r2": -0.08551793672457708,
+      "gaps": {
+        "andes": {
+          "predicted_gap_in_support": 0.006486582125099595,
+          "actual_gap": 0.08782147120175486
+        },
+        "ssa": {
+          "predicted_gap_in_support": 0.00823003657881492,
+          "actual_gap": 0.29735168660540334
+        },
+        "south_asia": {
+          "predicted_gap_in_support": 0.004094365859780978,
+          "actual_gap": 0.3199349857675592
+        },
+        "east_asia": {
+          "predicted_gap_in_support": 0.002830156814755392,
+          "actual_gap": 0.1835796098054862
+        }
+      },
+      "degrades_in_all_regions": false,
+      "wrong_sign_regions_in_support": 0
+    }
+  },
+  "corr_slope_mean_tri_conus": 0.9994642435110348
+}

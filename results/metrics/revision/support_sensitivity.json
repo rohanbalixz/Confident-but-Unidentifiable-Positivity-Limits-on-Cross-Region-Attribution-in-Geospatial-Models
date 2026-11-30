@@ -1,0 +1,524 @@
+{
+  "description": "Sensitivity of the positivity diagnostic to the support estimator.",
+  "definitions": {
+    "box_1": {
+      "heldout_conus_mean": 0.8767551820183963,
+      "heldout_conus_sd": 0.029843298469859926,
+      "regions": {
+        "andes": {
+          "share": 0.15833333333333333,
+          "ci95_city_cluster": [
+            0.04236397949010112,
+            0.28703703703703703
+          ],
+          "n_in": 19,
+          "n_tiles": 120,
+          "n_cities_in": 4,
+          "n_distinct_footprint_groups_in": 4,
+          "ratio_to_heldout": 0.18059013117987038
+        },
+        "ssa": {
+          "share": 0.717391304347826,
+          "ci95_city_cluster": [
+            0.5821824408468244,
+            0.8254029304029303
+          ],
+          "n_in": 132,
+          "n_tiles": 184,
+          "n_cities_in": 10,
+          "n_distinct_footprint_groups_in": 10,
+          "ratio_to_heldout": 0.818234461638772
+        },
+        "south_asia": {
+          "share": 0.6970954356846473,
+          "ci95_city_cluster": [
+            0.5877138157894737,
+            0.8106400543900542
+          ],
+          "n_in": 168,
+          "n_tiles": 241,
+          "n_cities_in": 11,
+          "n_distinct_footprint_groups_in": 11,
+          "ratio_to_heldout": 0.7950856179485012
+        },
+        "east_asia": {
+          "share": 0.6887966804979253,
+          "ci95_city_cluster": [
+            0.48623210151761986,
+            0.8692557251908396
+          ],
+          "n_in": 166,
+          "n_tiles": 241,
+          "n_cities_in": 11,
+          "n_distinct_footprint_groups_in": 11,
+          "ratio_to_heldout": 0.7856203129729238
+        }
+      },
+      "andes_lowest_ratio": true
+    },
+    "box_2.5 (primary)": {
+      "heldout_conus_mean": 0.7718006024096384,
+      "heldout_conus_sd": 0.04043807303513221,
+      "regions": {
+        "andes": {
+          "share": 0.058333333333333334,
+          "ci95_city_cluster": [
+            0.0,
+            0.13934902783072814
+          ],
+          "n_in": 7,
+          "n_tiles": 120,
+          "n_cities_in": 2,
+          "n_distinct_footprint_groups_in": 2,
+          "ratio_to_heldout": 0.07558083415743762
+        },
+        "ssa": {
+          "share": 0.44565217391304346,
+          "ci95_city_cluster": [
+            0.3370755984367367,
+            0.5444576719576718
+          ],
+          "n_in": 82,
+          "n_tiles": 184,
+          "n_cities_in": 10,
+          "n_distinct_footprint_groups_in": 10,
+          "ratio_to_heldout": 0.5774187951158277
+        },
+        "south_asia": {
+          "share": 0.5020746887966805,
+          "ci95_city_cluster": [
+            0.3876443501749425,
+            0.6270556076462404
+          ],
+          "n_in": 121,
+          "n_tiles": 241,
+          "n_cities_in": 11,
+          "n_distinct_footprint_groups_in": 11,
+          "ratio_to_heldout": 0.6505238363758117
+        },
+        "east_asia": {
+          "share": 0.42323651452282157,
+          "ci95_city_cluster": [
+            0.23664036941112324,
+            0.607552456083279
+          ],
+          "n_in": 102,
+          "n_tiles": 241,
+          "n_cities_in": 10,
+          "n_distinct_footprint_groups_in": 10,
+          "ratio_to_heldout": 0.5483754653746511
+        }
+      },
+      "andes_lowest_ratio": true
+    },
+    "box_5": {
+      "heldout_conus_mean": 0.6133495400958674,
+      "heldout_conus_sd": 0.04367465487675344,
+      "regions": {
+        "andes": {
+          "share": 0.016666666666666666,
+          "ci95_city_cluster": [
+            0.0,
+            0.049586776859504134
+          ],
+          "n_in": 2,
+          "n_tiles": 120,
+          "n_cities_in": 1,
+          "n_distinct_footprint_groups_in": 1,
+          "ratio_to_heldout": 0.027173195017088696
+        },
+        "ssa": {
+          "share": 0.17391304347826086,
+          "ci95_city_cluster": [
+            0.08196130201765447,
+            0.27778520499108733
+          ],
+          "n_in": 32,
+          "n_tiles": 184,
+          "n_cities_in": 7,
+          "n_distinct_footprint_groups_in": 7,
+          "ratio_to_heldout": 0.28354638278701244
+        },
+        "south_asia": {
+          "share": 0.3153526970954357,
+          "ci95_city_cluster": [
+            0.2510099048358905,
+            0.3864924452667282
+          ],
+          "n_in": 76,
+          "n_tiles": 241,
+          "n_cities_in": 11,
+          "n_distinct_footprint_groups_in": 11,
+          "ratio_to_heldout": 0.5141484202403503
+        },
+        "east_asia": {
+          "share": 0.21161825726141079,
+          "ci95_city_cluster": [
+            0.08635971786833856,
+            0.379753164556962
+          ],
+          "n_in": 51,
+          "n_tiles": 241,
+          "n_cities_in": 9,
+          "n_distinct_footprint_groups_in": 9,
+          "ratio_to_heldout": 0.3450206504244457
+        }
+      },
+      "andes_lowest_ratio": true
+    },
+    "nn_p95": {
+      "heldout_conus_mean": 0.9508864490218942,
+      "heldout_conus_sd": 0.02449520791647369,
+      "regions": {
+        "andes": {
+          "share": 0.10833333333333334,
+          "ci95_city_cluster": [
+            0.02608133433283358,
+            0.21009509066784604
+          ],
+          "n_in": 13,
+          "n_tiles": 120,
+          "n_cities_in": 4,
+          "n_distinct_footprint_groups_in": 4,
+          "ratio_to_heldout": 0.11392878029208191
+        },
+        "ssa": {
+          "share": 0.5,
+          "ci95_city_cluster": [
+            0.34233152173913045,
+            0.6453209130484592
+          ],
+          "n_in": 92,
+          "n_tiles": 184,
+          "n_cities_in": 11,
+          "n_distinct_footprint_groups_in": 11,
+          "ratio_to_heldout": 0.5258251398096088
+        },
+        "south_asia": {
+          "share": 0.49377593360995853,
+          "ci95_city_cluster": [
+            0.3373936471922859,
+            0.6561439843647447
+          ],
+          "n_in": 119,
+          "n_tiles": 241,
+          "n_cities_in": 11,
+          "n_distinct_footprint_groups_in": 11,
+          "ratio_to_heldout": 0.5192795986501532
+        },
+        "east_asia": {
+          "share": 0.5726141078838174,
+          "ci95_city_cluster": [
+            0.3876651982378855,
+            0.74297466546026
+          ],
+          "n_in": 138,
+          "n_tiles": 241,
+          "n_cities_in": 10,
+          "n_distinct_footprint_groups_in": 10,
+          "ratio_to_heldout": 0.6021897866699254
+        }
+      },
+      "andes_lowest_ratio": true
+    },
+    "nn_p99": {
+      "heldout_conus_mean": 0.9903750356263764,
+      "heldout_conus_sd": 0.006660523344339166,
+      "regions": {
+        "andes": {
+          "share": 0.43333333333333335,
+          "ci95_city_cluster": [
+            0.2806935563207083,
+            0.5594470827679783
+          ],
+          "n_in": 52,
+          "n_tiles": 120,
+          "n_cities_in": 8,
+          "n_distinct_footprint_groups_in": 8,
+          "ratio_to_heldout": 0.4375446853416147
+        },
+        "ssa": {
+          "share": 0.8532608695652174,
+          "ci95_city_cluster": [
+            0.7055467244701349,
+            0.9545454545454546
+          ],
+          "n_in": 157,
+          "n_tiles": 184,
+          "n_cities_in": 11,
+          "n_distinct_footprint_groups_in": 11,
+          "ratio_to_heldout": 0.8615532892805207
+        },
+        "south_asia": {
+          "share": 0.7427385892116183,
+          "ci95_city_cluster": [
+            0.6297785938006264,
+            0.8650869963369964
+          ],
+          "n_in": 179,
+          "n_tiles": 241,
+          "n_cities_in": 11,
+          "n_distinct_footprint_groups_in": 11,
+          "ratio_to_heldout": 0.74995689763309
+        },
+        "east_asia": {
+          "share": 0.8215767634854771,
+          "ci95_city_cluster": [
+            0.6329071916657332,
+            0.95703125
+          ],
+          "n_in": 198,
+          "n_tiles": 241,
+          "n_cities_in": 11,
+          "n_distinct_footprint_groups_in": 11,
+          "ratio_to_heldout": 0.8295612610690045
+        }
+      },
+      "andes_lowest_ratio": true
+    },
+    "maha_95": {
+      "heldout_conus_mean": 0.8475077665500711,
+      "heldout_conus_sd": 0.03924284660763086,
+      "regions": {
+        "andes": {
+          "share": 0.016666666666666666,
+          "ci95_city_cluster": [
+            0.0,
+            0.057692307692307696
+          ],
+          "n_in": 2,
+          "n_tiles": 120,
+          "n_cities_in": 1,
+          "n_distinct_footprint_groups_in": 1,
+          "ratio_to_heldout": 0.019665503166432625
+        },
+        "ssa": {
+          "share": 0.27717391304347827,
+          "ci95_city_cluster": [
+            0.09267677802828449,
+            0.4741960897806932
+          ],
+          "n_in": 51,
+          "n_tiles": 184,
+          "n_cities_in": 8,
+          "n_distinct_footprint_groups_in": 8,
+          "ratio_to_heldout": 0.3270458678765426
+        },
+        "south_asia": {
+          "share": 0.3070539419087137,
+          "ci95_city_cluster": [
+            0.12447989368415015,
+            0.5020931017034911
+          ],
+          "n_in": 74,
+          "n_tiles": 241,
+          "n_cities_in": 8,
+          "n_distinct_footprint_groups_in": 8,
+          "ratio_to_heldout": 0.36230221601228574
+        },
+        "east_asia": {
+          "share": 0.21161825726141079,
+          "ci95_city_cluster": [
+            0.08592529932326913,
+            0.358589196931283
+          ],
+          "n_in": 51,
+          "n_tiles": 241,
+          "n_cities_in": 6,
+          "n_distinct_footprint_groups_in": 6,
+          "ratio_to_heldout": 0.24969477049495367
+        }
+      },
+      "andes_lowest_ratio": true
+    },
+    "maha_99": {
+      "heldout_conus_mean": 0.885974549812152,
+      "heldout_conus_sd": 0.03071446092156476,
+      "regions": {
+        "andes": {
+          "share": 0.016666666666666666,
+          "ci95_city_cluster": [
+            0.0,
+            0.05555555555555555
+          ],
+          "n_in": 2,
+          "n_tiles": 120,
+          "n_cities_in": 1,
+          "n_distinct_footprint_groups_in": 1,
+          "ratio_to_heldout": 0.018811676554592233
+        },
+        "ssa": {
+          "share": 0.30978260869565216,
+          "ci95_city_cluster": [
+            0.1267384024426278,
+            0.49231155778894475
+          ],
+          "n_in": 57,
+          "n_tiles": 184,
+          "n_cities_in": 9,
+          "n_distinct_footprint_groups_in": 9,
+          "ratio_to_heldout": 0.34965181422122515
+        },
+        "south_asia": {
+          "share": 0.35269709543568467,
+          "ci95_city_cluster": [
+            0.18143089791990524,
+            0.5481171548117155
+          ],
+          "n_in": 85,
+          "n_tiles": 241,
+          "n_cities_in": 10,
+          "n_distinct_footprint_groups_in": 10,
+          "ratio_to_heldout": 0.3980894208648149
+        },
+        "east_asia": {
+          "share": 0.24066390041493776,
+          "ci95_city_cluster": [
+            0.1052466417088747,
+            0.39608638049814515
+          ],
+          "n_in": 58,
+          "n_tiles": 241,
+          "n_cities_in": 7,
+          "n_distinct_footprint_groups_in": 7,
+          "ratio_to_heldout": 0.2716374871783443
+        }
+      },
+      "andes_lowest_ratio": true
+    },
+    "kde_95": {
+      "heldout_conus_mean": 0.9390526363518591,
+      "heldout_conus_sd": 0.027566939461548944,
+      "regions": {
+        "andes": {
+          "share": 0.041666666666666664,
+          "ci95_city_cluster": [
+            0.0,
+            0.10909472880061112
+          ],
+          "n_in": 5,
+          "n_tiles": 120,
+          "n_cities_in": 2,
+          "n_distinct_footprint_groups_in": 2,
+          "ratio_to_heldout": 0.044370959681811
+        },
+        "ssa": {
+          "share": 0.33695652173913043,
+          "ci95_city_cluster": [
+            0.15425210084033614,
+            0.49762195121951186
+          ],
+          "n_in": 62,
+          "n_tiles": 184,
+          "n_cities_in": 10,
+          "n_distinct_footprint_groups_in": 10,
+          "ratio_to_heldout": 0.35882602177464545
+        },
+        "south_asia": {
+          "share": 0.3070539419087137,
+          "ci95_city_cluster": [
+            0.12901441621467313,
+            0.5193909435508657
+          ],
+          "n_in": 74,
+          "n_tiles": 241,
+          "n_cities_in": 7,
+          "n_distinct_footprint_groups_in": 7,
+          "ratio_to_heldout": 0.32698267383774415
+        },
+        "east_asia": {
+          "share": 0.24481327800829875,
+          "ci95_city_cluster": [
+            0.09635685599541022,
+            0.4043478260869565
+          ],
+          "n_in": 59,
+          "n_tiles": 241,
+          "n_cities_in": 7,
+          "n_distinct_footprint_groups_in": 7,
+          "ratio_to_heldout": 0.2607024021138771
+        }
+      },
+      "andes_lowest_ratio": true
+    },
+    "kde_99": {
+      "heldout_conus_mean": 0.9823524873688303,
+      "heldout_conus_sd": 0.010687901191722327,
+      "regions": {
+        "andes": {
+          "share": 0.2916666666666667,
+          "ci95_city_cluster": [
+            0.17886178861788618,
+            0.4148986350863107
+          ],
+          "n_in": 35,
+          "n_tiles": 120,
+          "n_cities_in": 8,
+          "n_distinct_footprint_groups_in": 8,
+          "ratio_to_heldout": 0.2969063247835587
+        },
+        "ssa": {
+          "share": 0.5760869565217391,
+          "ci95_city_cluster": [
+            0.4284990347490347,
+            0.7083434466019417
+          ],
+          "n_in": 106,
+          "n_tiles": 184,
+          "n_cities_in": 10,
+          "n_distinct_footprint_groups_in": 10,
+          "ratio_to_heldout": 0.5864360949141098
+        },
+        "south_asia": {
+          "share": 0.5103734439834025,
+          "ci95_city_cluster": [
+            0.3652898588468149,
+            0.6625514403292181
+          ],
+          "n_in": 123,
+          "n_tiles": 241,
+          "n_cities_in": 11,
+          "n_distinct_footprint_groups_in": 11,
+          "ratio_to_heldout": 0.5195420692122497
+        },
+        "east_asia": {
+          "share": 0.5850622406639004,
+          "ci95_city_cluster": [
+            0.3829437290033595,
+            0.7590716478079617
+          ],
+          "n_in": 141,
+          "n_tiles": 241,
+          "n_cities_in": 10,
+          "n_distinct_footprint_groups_in": 10,
+          "ratio_to_heldout": 0.5955726159262376
+        }
+      },
+      "andes_lowest_ratio": true
+    }
+  },
+  "per_axis_box_2.5": {
+    "terrain": {
+      "heldout_conus_mean": 0.9036180334240187,
+      "andes": 0.09166666666666666,
+      "ssa": 0.782608695652174,
+      "south_asia": 0.8215767634854771,
+      "east_asia": 0.7385892116182573
+    },
+    "transport": {
+      "heldout_conus_mean": 0.9388800103640366,
+      "andes": 0.75,
+      "ssa": 0.6467391304347826,
+      "south_asia": 0.6514522821576764,
+      "east_asia": 0.7427385892116183
+    },
+    "settlement": {
+      "heldout_conus_mean": 0.8819929848425963,
+      "andes": 0.975,
+      "ssa": 0.8858695652173914,
+      "south_asia": 0.9336099585062241,
+      "east_asia": 0.7676348547717843
+    }
+  },
+  "andes_lowest_under_every_definition": true
+}

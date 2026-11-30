@@ -1,0 +1,164 @@
+[
+  {
+    "tile_id": "cochabamba_00128_00064",
+    "city": "cochabamba",
+    "region": "andes",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      763923.2084408118,
+      8065644.909070129,
+      795913.692524152,
+      8097621.148195918
+    ],
+    "utm_crs": "EPSG:32719",
+    "road_density": 2.416972362125385,
+    "intersection_density": 8.173828125,
+    "grid_entropy": 2.8600292409374313,
+    "osm_completeness": 0.4177943026526999
+  },
+  {
+    "tile_id": "cochabamba_00128_00128",
+    "city": "cochabamba",
+    "region": "andes",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      779918.450482482,
+      8065644.909070129,
+      811908.9345658221,
+      8097621.148195918
+    ],
+    "utm_crs": "EPSG:32719",
+    "road_density": 5.410881779325914,
+    "intersection_density": 27.9921875,
+    "grid_entropy": 2.8423733406739196,
+    "osm_completeness": 0.9353170996716574
+  },
+  {
+    "tile_id": "cochabamba_00128_00192",
+    "city": "cochabamba",
+    "region": "andes",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      795913.692524152,
+      8065644.909070129,
+      827904.1766074921,
+      8097621.148195918
+    ],
+    "utm_crs": "EPSG:32719",
+    "road_density": 4.532187549103325,
+    "intersection_density": 23.3701171875,
+    "grid_entropy": 2.86112602618541,
+    "osm_completeness": 0.7834273019587977
+  },
+  {
+    "tile_id": "cochabamba_00192_00064",
+    "city": "cochabamba",
+    "region": "andes",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      763923.2084408118,
+      8049656.789507234,
+      795913.692524152,
+      8081633.028633023
+    ],
+    "utm_crs": "EPSG:32719",
+    "road_density": 2.563861142074,
+    "intersection_density": 8.4951171875,
+    "grid_entropy": 2.865071354605016,
+    "osm_completeness": 0.44318528202334184
+  },
+  {
+    "tile_id": "cochabamba_00192_00128",
+    "city": "cochabamba",
+    "region": "andes",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      779918.450482482,
+      8049656.789507234,
+      811908.9345658221,
+      8081633.028633023
+    ],
+    "utm_crs": "EPSG:32719",
+    "road_density": 6.224123338593134,
+    "intersection_density": 33.25,
+    "grid_entropy": 2.8494297288431216,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "cochabamba_00192_00192",
+    "city": "cochabamba",
+    "region": "andes",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      795913.692524152,
+      8049656.789507234,
+      827904.1766074921,
+      8081633.028633023
+    ],
+    "utm_crs": "EPSG:32719",
+    "road_density": 5.675315867482738,
+    "intersection_density": 29.681640625,
+    "grid_entropy": 2.861820882600411,
+    "osm_completeness": 0.9810267888639378
+  },
+  {
+    "tile_id": "cochabamba_00192_00256",
+    "city": "cochabamba",
+    "region": "andes",
+    "i": 192,
+    "j": 256,
+    "bbox_utm": [
+      811908.9345658221,
+      8049656.789507234,
+      843899.4186491622,
+      8081633.028633023
+    ],
+    "utm_crs": "EPSG:32719",
+    "road_density": 2.6228228581053648,
+    "intersection_density": 6.6455078125,
+    "grid_entropy": 2.8807762768192817,
+    "osm_completeness": 0.45337731790200975
+  },
+  {
+    "tile_id": "cochabamba_00256_00192",
+    "city": "cochabamba",
+    "region": "andes",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      795913.692524152,
+      8033668.669944339,
+      827904.1766074921,
+      8065644.909070129
+    ],
+    "utm_crs": "EPSG:32719",
+    "road_density": 1.9762882610036592,
+    "intersection_density": 6.9873046875,
+    "grid_entropy": 2.884380736201402,
+    "osm_completeness": 0.3416182943526381
+  },
+  {
+    "tile_id": "cochabamba_00256_00256",
+    "city": "cochabamba",
+    "region": "andes",
+    "i": 256,
+    "j": 256,
+    "bbox_utm": [
+      811908.9345658221,
+      8033668.669944339,
+      843899.4186491622,
+      8065644.909070129
+    ],
+    "utm_crs": "EPSG:32719",
+    "road_density": 1.7624943805700108,
+    "intersection_density": 3.5283203125,
+    "grid_entropy": 2.8732311760208016,
+    "osm_completeness": 0.3046621973004381
+  }
+]

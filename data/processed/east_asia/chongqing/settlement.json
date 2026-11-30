@@ -1,0 +1,380 @@
+[
+  {
+    "tile_id": "chongqing_00000_00000",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 0,
+    "j": 0,
+    "bbox_utm": [
+      602213.8570215745,
+      3295243.1001622267,
+      634182.3638839722,
+      3327205.224024048
+    ],
+    "utm_crs": "EPSG:32648",
+    "builtup_frac": 0.02045762911438942,
+    "fragmentation": 0.041259765625,
+    "compactness": 0.924430793065168,
+    "contiguity": 0.20657276995305165
+  },
+  {
+    "tile_id": "chongqing_00000_00064",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 0,
+    "j": 64,
+    "bbox_utm": [
+      618198.1104527733,
+      3295243.1001622267,
+      650166.6173151709,
+      3327205.224024048
+    ],
+    "utm_crs": "EPSG:32648",
+    "builtup_frac": 0.023350300267338753,
+    "fragmentation": 0.035400390625,
+    "compactness": 0.9558804639208235,
+    "contiguity": 0.23783783783783785
+  },
+  {
+    "tile_id": "chongqing_00000_00128",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 0,
+    "j": 128,
+    "bbox_utm": [
+      634182.3638839722,
+      3295243.1001622267,
+      666150.8707463698,
+      3327205.224024048
+    ],
+    "utm_crs": "EPSG:32648",
+    "builtup_frac": 0.014622516930103302,
+    "fragmentation": 0.011962890625,
+    "compactness": 1.0,
+    "contiguity": 0.32075471698113206
+  },
+  {
+    "tile_id": "chongqing_00064_00000",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 64,
+    "j": 0,
+    "bbox_utm": [
+      602213.8570215745,
+      3279262.038231316,
+      634182.3638839722,
+      3311224.1620931374
+    ],
+    "utm_crs": "EPSG:32648",
+    "builtup_frac": 0.018713433295488358,
+    "fragmentation": 0.0263671875,
+    "compactness": 0.9402306258940447,
+    "contiguity": 0.23275862068965517
+  },
+  {
+    "tile_id": "chongqing_00064_00064",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      618198.1104527733,
+      3279262.038231316,
+      650166.6173151709,
+      3311224.1620931374
+    ],
+    "utm_crs": "EPSG:32648",
+    "builtup_frac": 0.03143557161092758,
+    "fragmentation": 0.04296875,
+    "compactness": 1.0,
+    "contiguity": 0.16585365853658537
+  },
+  {
+    "tile_id": "chongqing_00064_00128",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      634182.3638839722,
+      3279262.038231316,
+      666150.8707463698,
+      3311224.1620931374
+    ],
+    "utm_crs": "EPSG:32648",
+    "builtup_frac": 0.04334641993045807,
+    "fragmentation": 0.09765625,
+    "compactness": 0.915942467717664,
+    "contiguity": 0.33589251439539347
+  },
+  {
+    "tile_id": "chongqing_00064_00192",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      650166.6173151709,
+      3279262.038231316,
+      682135.1241775686,
+      3311224.1620931374
+    ],
+    "utm_crs": "EPSG:32648",
+    "builtup_frac": 0.0264437198638916,
+    "fragmentation": 0.06884765625,
+    "compactness": 0.8500637628098047,
+    "contiguity": 0.46419098143236076
+  },
+  {
+    "tile_id": "chongqing_00128_00000",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 128,
+    "j": 0,
+    "bbox_utm": [
+      602213.8570215745,
+      3263280.9763004053,
+      634182.3638839722,
+      3295243.1001622267
+    ],
+    "utm_crs": "EPSG:32648",
+    "builtup_frac": 0.031085878610610962,
+    "fragmentation": 0.054443359375,
+    "compactness": 0.9326683052484127,
+    "contiguity": 0.25461254612546125
+  },
+  {
+    "tile_id": "chongqing_00128_00064",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      618198.1104527733,
+      3263280.9763004053,
+      650166.6173151709,
+      3295243.1001622267
+    ],
+    "utm_crs": "EPSG:32648",
+    "builtup_frac": 0.085597924888134,
+    "fragmentation": 0.23779296875,
+    "compactness": 0.8786958355758046,
+    "contiguity": 0.156227501799856
+  },
+  {
+    "tile_id": "chongqing_00128_00128",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      634182.3638839722,
+      3263280.9763004053,
+      666150.8707463698,
+      3295243.1001622267
+    ],
+    "utm_crs": "EPSG:32648",
+    "builtup_frac": 0.10188335180282593,
+    "fragmentation": 0.29931640625,
+    "compactness": 0.832016535227513,
+    "contiguity": 0.12143256855064354
+  },
+  {
+    "tile_id": "chongqing_00128_00192",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      650166.6173151709,
+      3263280.9763004053,
+      682135.1241775686,
+      3295243.1001622267
+    ],
+    "utm_crs": "EPSG:32648",
+    "builtup_frac": 0.04765990749001503,
+    "fragmentation": 0.12255859375,
+    "compactness": 0.8557576426853052,
+    "contiguity": 0.25697503671071953
+  },
+  {
+    "tile_id": "chongqing_00192_00000",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 192,
+    "j": 0,
+    "bbox_utm": [
+      602213.8570215745,
+      3247299.9143694947,
+      634182.3638839722,
+      3279262.038231316
+    ],
+    "utm_crs": "EPSG:32648",
+    "builtup_frac": 0.03712998330593109,
+    "fragmentation": 0.0791015625,
+    "compactness": 0.9355856765966973,
+    "contiguity": 0.203125
+  },
+  {
+    "tile_id": "chongqing_00192_00064",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      618198.1104527733,
+      3247299.9143694947,
+      650166.6173151709,
+      3279262.038231316
+    ],
+    "utm_crs": "EPSG:32648",
+    "builtup_frac": 0.10282360017299652,
+    "fragmentation": 0.30126953125,
+    "compactness": 0.875247227210345,
+    "contiguity": 0.13400236127508855
+  },
+  {
+    "tile_id": "chongqing_00192_00128",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      634182.3638839722,
+      3247299.9143694947,
+      666150.8707463698,
+      3279262.038231316
+    ],
+    "utm_crs": "EPSG:32648",
+    "builtup_frac": 0.10287695378065109,
+    "fragmentation": 0.29638671875,
+    "compactness": 0.8448829082576935,
+    "contiguity": 0.13197674418604652
+  },
+  {
+    "tile_id": "chongqing_00192_00192",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      650166.6173151709,
+      3247299.9143694947,
+      682135.1241775686,
+      3279262.038231316
+    ],
+    "utm_crs": "EPSG:32648",
+    "builtup_frac": 0.03363822028040886,
+    "fragmentation": 0.072021484375,
+    "compactness": 0.9037632490342152,
+    "contiguity": 0.2845953002610966
+  },
+  {
+    "tile_id": "chongqing_00256_00000",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 256,
+    "j": 0,
+    "bbox_utm": [
+      602213.8570215745,
+      3231318.852438584,
+      634182.3638839722,
+      3263280.9763004053
+    ],
+    "utm_crs": "EPSG:32648",
+    "builtup_frac": 0.029787078499794006,
+    "fragmentation": 0.0634765625,
+    "compactness": 0.9219117995371612,
+    "contiguity": 0.15081967213114755
+  },
+  {
+    "tile_id": "chongqing_00256_00064",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      618198.1104527733,
+      3231318.852438584,
+      650166.6173151709,
+      3263280.9763004053
+    ],
+    "utm_crs": "EPSG:32648",
+    "builtup_frac": 0.05257401615381241,
+    "fragmentation": 0.131591796875,
+    "compactness": 0.9083926469108518,
+    "contiguity": 0.11181102362204724
+  },
+  {
+    "tile_id": "chongqing_00256_00128",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      634182.3638839722,
+      3231318.852438584,
+      666150.8707463698,
+      3263280.9763004053
+    ],
+    "utm_crs": "EPSG:32648",
+    "builtup_frac": 0.0394522100687027,
+    "fragmentation": 0.095947265625,
+    "compactness": 0.8921000803134791,
+    "contiguity": 0.15604395604395604
+  },
+  {
+    "tile_id": "chongqing_00256_00192",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      650166.6173151709,
+      3231318.852438584,
+      682135.1241775686,
+      3263280.9763004053
+    ],
+    "utm_crs": "EPSG:32648",
+    "builtup_frac": 0.01064779981970787,
+    "fragmentation": 0.016845703125,
+    "compactness": 0.898052833885205,
+    "contiguity": 0.2987012987012987
+  },
+  {
+    "tile_id": "chongqing_00320_00000",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 320,
+    "j": 0,
+    "bbox_utm": [
+      602213.8570215745,
+      3215337.7905076738,
+      634182.3638839722,
+      3247299.9143694947
+    ],
+    "utm_crs": "EPSG:32648",
+    "builtup_frac": 0.017845313996076584,
+    "fragmentation": 0.03369140625,
+    "compactness": 0.8742656432133528,
+    "contiguity": 0.26436781609195403
+  },
+  {
+    "tile_id": "chongqing_00320_00064",
+    "city": "chongqing",
+    "region": "east_asia",
+    "i": 320,
+    "j": 64,
+    "bbox_utm": [
+      618198.1104527733,
+      3215337.7905076738,
+      650166.6173151709,
+      3247299.9143694947
+    ],
+    "utm_crs": "EPSG:32648",
+    "builtup_frac": 0.017851989716291428,
+    "fragmentation": 0.036376953125,
+    "compactness": 0.8429157165231185,
+    "contiguity": 0.25274725274725274
+  }
+]

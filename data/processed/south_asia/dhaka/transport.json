@@ -1,0 +1,452 @@
+[
+  {
+    "tile_id": "dhaka_00000_00000",
+    "city": "dhaka",
+    "region": "south_asia",
+    "i": 0,
+    "j": 0,
+    "bbox_utm": [
+      185465.56304758938,
+      2657028.6638638363,
+      217448.77496045837,
+      2689011.055404235
+    ],
+    "utm_crs": "EPSG:32646",
+    "road_density": 1.6088537827784684,
+    "intersection_density": 2.056640625,
+    "grid_entropy": 2.8128989406787577,
+    "osm_completeness": 0.2830357674635189
+  },
+  {
+    "tile_id": "dhaka_00000_00064",
+    "city": "dhaka",
+    "region": "south_asia",
+    "i": 0,
+    "j": 64,
+    "bbox_utm": [
+      201457.16900402386,
+      2657028.6638638363,
+      233440.38091689284,
+      2689011.055404235
+    ],
+    "utm_crs": "EPSG:32646",
+    "road_density": 1.7845168730150465,
+    "intersection_density": 2.322265625,
+    "grid_entropy": 2.8254170658881836,
+    "osm_completeness": 0.3139390963379796
+  },
+  {
+    "tile_id": "dhaka_00000_00128",
+    "city": "dhaka",
+    "region": "south_asia",
+    "i": 0,
+    "j": 128,
+    "bbox_utm": [
+      217448.77496045837,
+      2657028.6638638363,
+      249431.98687332735,
+      2689011.055404235
+    ],
+    "utm_crs": "EPSG:32646",
+    "road_density": 1.6899875997599918,
+    "intersection_density": 2.06640625,
+    "grid_entropy": 2.839484429046033,
+    "osm_completeness": 0.2973091417144418
+  },
+  {
+    "tile_id": "dhaka_00000_00192",
+    "city": "dhaka",
+    "region": "south_asia",
+    "i": 0,
+    "j": 192,
+    "bbox_utm": [
+      233440.38091689284,
+      2657028.6638638363,
+      265423.5928297618,
+      2689011.055404235
+    ],
+    "utm_crs": "EPSG:32646",
+    "road_density": 1.680028746828165,
+    "intersection_density": 1.89453125,
+    "grid_entropy": 2.842676684188673,
+    "osm_completeness": 0.29555714186660725
+  },
+  {
+    "tile_id": "dhaka_00000_00256",
+    "city": "dhaka",
+    "region": "south_asia",
+    "i": 0,
+    "j": 256,
+    "bbox_utm": [
+      249431.98687332735,
+      2657028.6638638363,
+      281415.1987861963,
+      2689011.055404235
+    ],
+    "utm_crs": "EPSG:32646",
+    "road_density": 1.6138643728302264,
+    "intersection_density": 1.93359375,
+    "grid_entropy": 2.846638333492945,
+    "osm_completeness": 0.2839172498057459
+  },
+  {
+    "tile_id": "dhaka_00064_00000",
+    "city": "dhaka",
+    "region": "south_asia",
+    "i": 64,
+    "j": 0,
+    "bbox_utm": [
+      185465.56304758938,
+      2641037.468093637,
+      217448.77496045837,
+      2673019.8596340357
+    ],
+    "utm_crs": "EPSG:32646",
+    "road_density": 1.956938736863101,
+    "intersection_density": 2.84765625,
+    "grid_entropy": 2.8050294466400376,
+    "osm_completeness": 0.344272216155397
+  },
+  {
+    "tile_id": "dhaka_00064_00064",
+    "city": "dhaka",
+    "region": "south_asia",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      201457.16900402386,
+      2641037.468093637,
+      233440.38091689284,
+      2673019.8596340357
+    ],
+    "utm_crs": "EPSG:32646",
+    "road_density": 3.495578766930871,
+    "intersection_density": 10.03125,
+    "grid_entropy": 2.7659181932264976,
+    "osm_completeness": 0.6149557092247532
+  },
+  {
+    "tile_id": "dhaka_00064_00128",
+    "city": "dhaka",
+    "region": "south_asia",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      217448.77496045837,
+      2641037.468093637,
+      249431.98687332735,
+      2673019.8596340357
+    ],
+    "utm_crs": "EPSG:32646",
+    "road_density": 3.8636642790876268,
+    "intersection_density": 13.3935546875,
+    "grid_entropy": 2.7446065734058083,
+    "osm_completeness": 0.6797107332926147
+  },
+  {
+    "tile_id": "dhaka_00064_00192",
+    "city": "dhaka",
+    "region": "south_asia",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      233440.38091689284,
+      2641037.468093637,
+      265423.5928297618,
+      2673019.8596340357
+    ],
+    "utm_crs": "EPSG:32646",
+    "road_density": 2.6054270847953993,
+    "intersection_density": 6.5810546875,
+    "grid_entropy": 2.7858270756532773,
+    "osm_completeness": 0.45835678941673286
+  },
+  {
+    "tile_id": "dhaka_00064_00256",
+    "city": "dhaka",
+    "region": "south_asia",
+    "i": 64,
+    "j": 256,
+    "bbox_utm": [
+      249431.98687332735,
+      2641037.468093637,
+      281415.1987861963,
+      2673019.8596340357
+    ],
+    "utm_crs": "EPSG:32646",
+    "road_density": 1.8057557438130147,
+    "intersection_density": 2.587890625,
+    "grid_entropy": 2.842080357552755,
+    "osm_completeness": 0.31767552046844344
+  },
+  {
+    "tile_id": "dhaka_00128_00000",
+    "city": "dhaka",
+    "region": "south_asia",
+    "i": 128,
+    "j": 0,
+    "bbox_utm": [
+      185465.56304758938,
+      2625046.2723234375,
+      217448.77496045837,
+      2657028.6638638363
+    ],
+    "utm_crs": "EPSG:32646",
+    "road_density": 1.8904027991250758,
+    "intersection_density": 2.798828125,
+    "grid_entropy": 2.8206331460807257,
+    "osm_completeness": 0.33256695716718476
+  },
+  {
+    "tile_id": "dhaka_00128_00064",
+    "city": "dhaka",
+    "region": "south_asia",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      201457.16900402386,
+      2625046.2723234375,
+      233440.38091689284,
+      2657028.6638638363
+    ],
+    "utm_crs": "EPSG:32646",
+    "road_density": 5.017051859153672,
+    "intersection_density": 21.5732421875,
+    "grid_entropy": 2.752584712941825,
+    "osm_completeness": 0.8826191283259467
+  },
+  {
+    "tile_id": "dhaka_00128_00128",
+    "city": "dhaka",
+    "region": "south_asia",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      217448.77496045837,
+      2625046.2723234375,
+      249431.98687332735,
+      2657028.6638638363
+    ],
+    "utm_crs": "EPSG:32646",
+    "road_density": 7.67964190346734,
+    "intersection_density": 39.3798828125,
+    "grid_entropy": 2.7272020112041226,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "dhaka_00128_00192",
+    "city": "dhaka",
+    "region": "south_asia",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      233440.38091689284,
+      2625046.2723234375,
+      265423.5928297618,
+      2657028.6638638363
+    ],
+    "utm_crs": "EPSG:32646",
+    "road_density": 5.181225883592385,
+    "intersection_density": 21.876953125,
+    "grid_entropy": 2.746115210667632,
+    "osm_completeness": 0.9115012563987274
+  },
+  {
+    "tile_id": "dhaka_00128_00256",
+    "city": "dhaka",
+    "region": "south_asia",
+    "i": 128,
+    "j": 256,
+    "bbox_utm": [
+      249431.98687332735,
+      2625046.2723234375,
+      281415.1987861963,
+      2657028.6638638363
+    ],
+    "utm_crs": "EPSG:32646",
+    "road_density": 1.9791602379956341,
+    "intersection_density": 3.1640625,
+    "grid_entropy": 2.841951476441036,
+    "osm_completeness": 0.34818150840716156
+  },
+  {
+    "tile_id": "dhaka_00192_00000",
+    "city": "dhaka",
+    "region": "south_asia",
+    "i": 192,
+    "j": 0,
+    "bbox_utm": [
+      185465.56304758938,
+      2609055.076553238,
+      217448.77496045837,
+      2641037.468093637
+    ],
+    "utm_crs": "EPSG:32646",
+    "road_density": 1.444675948865534,
+    "intersection_density": 1.9541015625,
+    "grid_entropy": 2.8303266633004345,
+    "osm_completeness": 0.25415296921332886
+  },
+  {
+    "tile_id": "dhaka_00192_00064",
+    "city": "dhaka",
+    "region": "south_asia",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      201457.16900402386,
+      2609055.076553238,
+      233440.38091689284,
+      2641037.468093637
+    ],
+    "utm_crs": "EPSG:32646",
+    "road_density": 3.6231597712293406,
+    "intersection_density": 15.287109375,
+    "grid_entropy": 2.7918749055271332,
+    "osm_completeness": 0.6374002519494639
+  },
+  {
+    "tile_id": "dhaka_00192_00128",
+    "city": "dhaka",
+    "region": "south_asia",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      217448.77496045837,
+      2609055.076553238,
+      249431.98687332735,
+      2641037.468093637
+    ],
+    "utm_crs": "EPSG:32646",
+    "road_density": 7.232714133216019,
+    "intersection_density": 38.9765625,
+    "grid_entropy": 2.7374747831628694,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "dhaka_00192_00192",
+    "city": "dhaka",
+    "region": "south_asia",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      233440.38091689284,
+      2609055.076553238,
+      265423.5928297618,
+      2641037.468093637
+    ],
+    "utm_crs": "EPSG:32646",
+    "road_density": 6.0196448797144955,
+    "intersection_density": 27.900390625,
+    "grid_entropy": 2.748020113966489,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "dhaka_00192_00256",
+    "city": "dhaka",
+    "region": "south_asia",
+    "i": 192,
+    "j": 256,
+    "bbox_utm": [
+      249431.98687332735,
+      2609055.076553238,
+      281415.1987861963,
+      2641037.468093637
+    ],
+    "utm_crs": "EPSG:32646",
+    "road_density": 2.1497422865379177,
+    "intersection_density": 3.7900390625,
+    "grid_entropy": 2.8511478078323504,
+    "osm_completeness": 0.3781909608145047
+  },
+  {
+    "tile_id": "dhaka_00256_00000",
+    "city": "dhaka",
+    "region": "south_asia",
+    "i": 256,
+    "j": 0,
+    "bbox_utm": [
+      185465.56304758938,
+      2593063.8807830387,
+      217448.77496045837,
+      2625046.2723234375
+    ],
+    "utm_crs": "EPSG:32646",
+    "road_density": 0.9540162696020454,
+    "intersection_density": 1.087890625,
+    "grid_entropy": 2.8641527319433564,
+    "osm_completeness": 0.16783422454536306
+  },
+  {
+    "tile_id": "dhaka_00256_00064",
+    "city": "dhaka",
+    "region": "south_asia",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      201457.16900402386,
+      2593063.8807830387,
+      233440.38091689284,
+      2625046.2723234375
+    ],
+    "utm_crs": "EPSG:32646",
+    "road_density": 1.4170897363644612,
+    "intersection_density": 2.685546875,
+    "grid_entropy": 2.8461411591886505,
+    "osm_completeness": 0.24929989623042004
+  },
+  {
+    "tile_id": "dhaka_00256_00128",
+    "city": "dhaka",
+    "region": "south_asia",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      217448.77496045837,
+      2593063.8807830387,
+      249431.98687332735,
+      2625046.2723234375
+    ],
+    "utm_crs": "EPSG:32646",
+    "road_density": 3.318846756769185,
+    "intersection_density": 12.92578125,
+    "grid_entropy": 2.747672286622157,
+    "osm_completeness": 0.583864331831155
+  },
+  {
+    "tile_id": "dhaka_00256_00192",
+    "city": "dhaka",
+    "region": "south_asia",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      233440.38091689284,
+      2593063.8807830387,
+      265423.5928297618,
+      2625046.2723234375
+    ],
+    "utm_crs": "EPSG:32646",
+    "road_density": 3.586971111589631,
+    "intersection_density": 13.25390625,
+    "grid_entropy": 2.7754869373386866,
+    "osm_completeness": 0.6310338032614344
+  },
+  {
+    "tile_id": "dhaka_00256_00256",
+    "city": "dhaka",
+    "region": "south_asia",
+    "i": 256,
+    "j": 256,
+    "bbox_utm": [
+      249431.98687332735,
+      2593063.8807830387,
+      281415.1987861963,
+      2625046.2723234375
+    ],
+    "utm_crs": "EPSG:32646",
+    "road_density": 2.236177478273467,
+    "intersection_density": 3.9892578125,
+    "grid_entropy": 2.836010769602931,
+    "osm_completeness": 0.3933969733748744
+  }
+]

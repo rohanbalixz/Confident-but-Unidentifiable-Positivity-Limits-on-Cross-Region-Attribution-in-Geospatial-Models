@@ -1,0 +1,367 @@
+{
+  "description": "Spatial-dependence sensitivity of the calibration of L_local, K and tau, and of the identified set.",
+  "n_folds": 5,
+  "folds": [
+    {
+      "fold": 0,
+      "n_source_tiles": 394,
+      "tau": 1.8800093356143452,
+      "K": {
+        "K90": 0.06941353547791443,
+        "K95": 0.09421869428623228,
+        "K99": 0.16359938238023675,
+        "K95_close": 0.22611765617786098
+      },
+      "regions": {
+        "andes": {
+          "share_in_support": 0.058333333333333334,
+          "set_K95": [
+            -0.2831249614610277,
+            0.3730815552741521
+          ],
+          "observed_gap": -0.27992017102123107,
+          "outside_at_K95": false,
+          "K_observed_gap_enters_set": 0.095,
+          "K_sign_unidentified_from": 0.0
+        },
+        "ssa": {
+          "share_in_support": 0.3804347826086957,
+          "set_K95": [
+            -0.06670908285276417,
+            0.1865608422580589
+          ],
+          "observed_gap": -0.25944138054210325,
+          "outside_at_K95": true,
+          "K_observed_gap_enters_set": null,
+          "K_sign_unidentified_from": 0.0
+        },
+        "south_asia": {
+          "share_in_support": 0.42738589211618255,
+          "set_K95": [
+            -0.12456839306510337,
+            0.22324245832677447
+          ],
+          "observed_gap": -0.24785301251600877,
+          "outside_at_K95": true,
+          "K_observed_gap_enters_set": null,
+          "K_sign_unidentified_from": 0.0
+        },
+        "east_asia": {
+          "share_in_support": 0.4149377593360996,
+          "set_K95": [
+            -0.13855128470256406,
+            0.1905939048854054
+          ],
+          "observed_gap": -0.16802612994046784,
+          "outside_at_K95": true,
+          "K_observed_gap_enters_set": 0.26,
+          "K_sign_unidentified_from": 0.0
+        }
+      }
+    },
+    {
+      "fold": 1,
+      "n_source_tiles": 438,
+      "tau": 2.026124417651944,
+      "K": {
+        "K90": 0.07052168145451579,
+        "K95": 0.09966040097891314,
+        "K99": 0.16929900780875926,
+        "K95_close": 0.24889369779227985
+      },
+      "regions": {
+        "andes": {
+          "share_in_support": 0.09166666666666666,
+          "set_K95": [
+            -0.22933083863627568,
+            0.3095661471008613
+          ],
+          "observed_gap": -0.2889814454020497,
+          "outside_at_K95": true,
+          "K_observed_gap_enters_set": 0.18,
+          "K_sign_unidentified_from": 0.0
+        },
+        "ssa": {
+          "share_in_support": 0.483695652173913,
+          "set_K95": [
+            -0.037089793095132606,
+            0.16856672810238993
+          ],
+          "observed_gap": -0.26850265492292186,
+          "outside_at_K95": true,
+          "K_observed_gap_enters_set": null,
+          "K_sign_unidentified_from": 0.005
+        },
+        "south_asia": {
+          "share_in_support": 0.4896265560165975,
+          "set_K95": [
+            -0.10579326008969514,
+            0.2042672677032794
+          ],
+          "observed_gap": -0.2569142868968274,
+          "outside_at_K95": true,
+          "K_observed_gap_enters_set": null,
+          "K_sign_unidentified_from": 0.0
+        },
+        "east_asia": {
+          "share_in_support": 0.5518672199170125,
+          "set_K95": [
+            -0.07575392180674956,
+            0.1372115908660677
+          ],
+          "observed_gap": -0.17708740432128645,
+          "outside_at_K95": true,
+          "K_observed_gap_enters_set": null,
+          "K_sign_unidentified_from": 0.0
+        }
+      }
+    },
+    {
+      "fold": 2,
+      "n_source_tiles": 378,
+      "tau": 2.3549649543423548,
+      "K": {
+        "K90": 0.05503507947419322,
+        "K95": 0.07400301406711722,
+        "K99": 0.14350803793417585,
+        "K95_close": 0.21646917080810046
+      },
+      "regions": {
+        "andes": {
+          "share_in_support": 0.15833333333333333,
+          "set_K95": [
+            -0.19213511476675788,
+            0.2575342688659523
+          ],
+          "observed_gap": -0.3127709137064653,
+          "outside_at_K95": true,
+          "K_observed_gap_enters_set": 0.34,
+          "K_sign_unidentified_from": 0.0
+        },
+        "ssa": {
+          "share_in_support": 0.6304347826086957,
+          "set_K95": [
+            -0.03712858212485659,
+            0.10553979862668383
+          ],
+          "observed_gap": -0.2922921232273375,
+          "outside_at_K95": true,
+          "K_observed_gap_enters_set": null,
+          "K_sign_unidentified_from": 0.0
+        },
+        "south_asia": {
+          "share_in_support": 0.5601659751037344,
+          "set_K95": [
+            -0.0831057739044414,
+            0.14765491554398902
+          ],
+          "observed_gap": -0.280703755201243,
+          "outside_at_K95": true,
+          "K_observed_gap_enters_set": null,
+          "K_sign_unidentified_from": 0.0
+        },
+        "east_asia": {
+          "share_in_support": 0.6680497925311203,
+          "set_K95": [
+            -0.0629400336285022,
+            0.10549871219510287
+          ],
+          "observed_gap": -0.20087687262570209,
+          "outside_at_K95": true,
+          "K_observed_gap_enters_set": null,
+          "K_sign_unidentified_from": 0.0
+        }
+      }
+    },
+    {
+      "fold": 3,
+      "n_source_tiles": 390,
+      "tau": 2.5253299452068108,
+      "K": {
+        "K90": 0.06559999076859165,
+        "K95": 0.0887085511017427,
+        "K99": 0.14719939332145354,
+        "K95_close": 0.20991356373785353
+      },
+      "regions": {
+        "andes": {
+          "share_in_support": 0.18333333333333332,
+          "set_K95": [
+            -0.1275005106228127,
+            0.26985105797901154
+          ],
+          "observed_gap": -0.2925208405531377,
+          "outside_at_K95": true,
+          "K_observed_gap_enters_set": 0.69,
+          "K_sign_unidentified_from": 0.005
+        },
+        "ssa": {
+          "share_in_support": 0.657608695652174,
+          "set_K95": [
+            0.009147327580544373,
+            0.15864933151616234
+          ],
+          "observed_gap": -0.2720420500740099,
+          "outside_at_K95": true,
+          "K_observed_gap_enters_set": null,
+          "K_sign_unidentified_from": 0.13
+        },
+        "south_asia": {
+          "share_in_support": 0.5892116182572614,
+          "set_K95": [
+            -0.06435422501182597,
+            0.18304086457655222
+          ],
+          "observed_gap": -0.2604536820479154,
+          "outside_at_K95": true,
+          "K_observed_gap_enters_set": null,
+          "K_sign_unidentified_from": 0.0
+        },
+        "east_asia": {
+          "share_in_support": 0.6804979253112033,
+          "set_K95": [
+            -0.03907618789671641,
+            0.12819950116950118
+          ],
+          "observed_gap": -0.18062679947237448,
+          "outside_at_K95": true,
+          "K_observed_gap_enters_set": null,
+          "K_sign_unidentified_from": 0.0
+        }
+      }
+    },
+    {
+      "fold": 4,
+      "n_source_tiles": 400,
+      "tau": 2.338176662784738,
+      "K": {
+        "K90": 0.05858539471498416,
+        "K95": 0.0813217626021273,
+        "K99": 0.1345448675126727,
+        "K95_close": 0.21429155377180079
+      },
+      "regions": {
+        "andes": {
+          "share_in_support": 0.15833333333333333,
+          "set_K95": [
+            -0.1874298175050304,
+            0.27236993811256704
+          ],
+          "observed_gap": -0.2998783678082358,
+          "outside_at_K95": true,
+          "K_observed_gap_enters_set": 0.29,
+          "K_sign_unidentified_from": 0.0
+        },
+        "ssa": {
+          "share_in_support": 0.5271739130434783,
+          "set_K95": [
+            -0.027695238527084665,
+            0.14762016099201436
+          ],
+          "observed_gap": -0.279399577329108,
+          "outside_at_K95": true,
+          "K_observed_gap_enters_set": null,
+          "K_sign_unidentified_from": 0.0
+        },
+        "south_asia": {
+          "share_in_support": 0.5560165975103735,
+          "set_K95": [
+            -0.06365999095490193,
+            0.17859305401275838
+          ],
+          "observed_gap": -0.2678112093030135,
+          "outside_at_K95": true,
+          "K_observed_gap_enters_set": null,
+          "K_sign_unidentified_from": 0.0
+        },
+        "east_asia": {
+          "share_in_support": 0.6680497925311203,
+          "set_K95": [
+            -0.061607147325291045,
+            0.10978240956186591
+          ],
+          "observed_gap": -0.18798432672747256,
+          "outside_at_K95": true,
+          "K_observed_gap_enters_set": null,
+          "K_sign_unidentified_from": 0.0
+        }
+      }
+    }
+  ],
+  "summary": {
+    "K95_range": [
+      0.07400301406711722,
+      0.09966040097891314
+    ],
+    "K95_close_range": [
+      0.20991356373785353,
+      0.24889369779227985
+    ],
+    "tau_range": [
+      1.8800093356143452,
+      2.5253299452068108
+    ],
+    "regions": {
+      "andes": {
+        "folds_outside_at_K95": 4,
+        "share_in_support_range": [
+          0.058333333333333334,
+          0.18333333333333332
+        ],
+        "K_enter_values": [
+          0.095,
+          0.18,
+          0.34,
+          0.69,
+          0.29
+        ],
+        "folds_sign_unidentified_at_all_K": 4
+      },
+      "ssa": {
+        "folds_outside_at_K95": 5,
+        "share_in_support_range": [
+          0.3804347826086957,
+          0.657608695652174
+        ],
+        "K_enter_values": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "folds_sign_unidentified_at_all_K": 3
+      },
+      "south_asia": {
+        "folds_outside_at_K95": 5,
+        "share_in_support_range": [
+          0.42738589211618255,
+          0.5892116182572614
+        ],
+        "K_enter_values": [
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "folds_sign_unidentified_at_all_K": 5
+      },
+      "east_asia": {
+        "folds_outside_at_K95": 5,
+        "share_in_support_range": [
+          0.4149377593360996,
+          0.6804979253112033
+        ],
+        "K_enter_values": [
+          0.26,
+          null,
+          null,
+          null,
+          null
+        ],
+        "folds_sign_unidentified_at_all_K": 5
+      }
+    }
+  }
+}

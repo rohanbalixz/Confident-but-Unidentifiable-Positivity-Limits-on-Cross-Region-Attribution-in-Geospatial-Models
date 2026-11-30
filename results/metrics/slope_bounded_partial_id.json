@@ -1,0 +1,62 @@
+{
+  "description": "Slope-bounded partial-id bound under (A1) ||grad mu*|| <= L_local and (A2) L_local is K-Lipschitz. Bound = E[L_local(z)*d(z)] + (K/2)*E[d(z)^2].",
+  "k": 15,
+  "n_K_pairs": 19960,
+  "K_estimates": {
+    "K_90": 0.0670730410151704,
+    "K_95": 0.09196614524279431
+  },
+  "K_distribution_percentiles": {
+    "50": 0.021736993561789812,
+    "75": 0.03985731450443589,
+    "90": 0.0670730410151704,
+    "95": 0.09196614524279431,
+    "99": 0.1625563596462804
+  },
+  "per_region": {
+    "andes": {
+      "first_order": 0.27820262806490786,
+      "correction_K_90": 0.6280310678355704,
+      "correction_K_95": 0.8611149207993986,
+      "bound_K_90": 0.9062336959004782,
+      "bound_K_95": 1.1393175488643064,
+      "observed_gap": -0.2945621503942624,
+      "covered_K_90": true,
+      "covered_K_95": true,
+      "excess_K_95": -0.844755398470044
+    },
+    "east_asia": {
+      "first_order": 0.47696841452344496,
+      "correction_K_90": 0.4692880299278385,
+      "correction_K_95": 0.6434569011309164,
+      "bound_K_90": 0.9462564444512835,
+      "bound_K_95": 1.1204253156543613,
+      "observed_gap": -0.1826681093134992,
+      "covered_K_90": true,
+      "covered_K_95": true,
+      "excess_K_95": -0.9377572063408621
+    },
+    "south_asia": {
+      "first_order": 0.5493054444310624,
+      "correction_K_90": 0.39105149782996323,
+      "correction_K_95": 0.536184110672849,
+      "bound_K_90": 0.9403569422610256,
+      "bound_K_95": 1.0854895551039114,
+      "observed_gap": -0.26249499188904013,
+      "covered_K_90": true,
+      "covered_K_95": true,
+      "excess_K_95": -0.8229945632148713
+    },
+    "ssa": {
+      "first_order": 0.3784657833453436,
+      "correction_K_90": 0.22119818529815777,
+      "correction_K_95": 0.30329241269934126,
+      "bound_K_90": 0.5996639686435014,
+      "bound_K_95": 0.6817581960446848,
+      "observed_gap": -0.2740833599151346,
+      "covered_K_90": true,
+      "covered_K_95": true,
+      "excess_K_95": -0.4076748361295502
+    }
+  }
+}

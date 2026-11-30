@@ -1,0 +1,112 @@
+{
+  "description": "XAI-vs-positivity: support-blind attribution from extrapolation vs restricted truth",
+  "mu_hat_in_support_test_r2": 0.5813445448909755,
+  "support_threshold_pctile": 99,
+  "support_threshold_value": 3.412111006537237,
+  "permutation_importance": {
+    "slope_mean": [
+      0.027059367070419893,
+      0.016233099217268208
+    ],
+    "slope_var": [
+      0.22290630759597246,
+      0.047155579692991265
+    ],
+    "tri": [
+      0.032623123727027886,
+      0.014257019241336337
+    ],
+    "elev_mean": [
+      0.20833454856406547,
+      0.03929359406880904
+    ],
+    "road_density": [
+      0.011361701220849705,
+      0.006730097636585677
+    ],
+    "intersection_density": [
+      0.06715395068032891,
+      0.01901620154321802
+    ],
+    "grid_entropy": [
+      0.10212708675150543,
+      0.027437791457480015
+    ],
+    "osm_completeness": [
+      0.0,
+      0.0
+    ],
+    "builtup_frac": [
+      0.03769456412468418,
+      0.014036469341022512
+    ],
+    "fragmentation": [
+      0.6809380236705369,
+      0.0820051558338305
+    ],
+    "compactness": [
+      -0.011678222410712844,
+      0.01056633141099859
+    ],
+    "contiguity": [
+      0.0482572159867619,
+      0.0203983362142823
+    ]
+  },
+  "importance_order": [
+    "fragmentation",
+    "slope_var",
+    "elev_mean",
+    "grid_entropy",
+    "intersection_density",
+    "contiguity",
+    "builtup_frac",
+    "tri",
+    "slope_mean",
+    "road_density",
+    "osm_completeness",
+    "compactness"
+  ],
+  "per_region": {
+    "andes": {
+      "n_tiles": 120,
+      "frac_in_support": 0.43333333333333335,
+      "frac_extrapolated": 0.5666666666666667,
+      "actual_gap": -0.2945621503942624,
+      "gcomp_gap_support_blind": 0.13043059242285893,
+      "gcomp_gap_restricted": 0.09900873742719218,
+      "mean_pred_target_all": 0.7111101505158328,
+      "mean_pred_target_insupport": 0.6796882955201661
+    },
+    "ssa": {
+      "n_tiles": 184,
+      "frac_in_support": 0.8532608695652174,
+      "frac_extrapolated": 0.1467391304347826,
+      "actual_gap": -0.2740833599151346,
+      "gcomp_gap_support_blind": 0.05766574982675754,
+      "gcomp_gap_restricted": 0.04887531413666002,
+      "mean_pred_target_all": 0.6383453079197314,
+      "mean_pred_target_insupport": 0.6295548722296339
+    },
+    "south_asia": {
+      "n_tiles": 241,
+      "frac_in_support": 0.7427385892116183,
+      "frac_extrapolated": 0.2572614107883817,
+      "actual_gap": -0.26249499188904013,
+      "gcomp_gap_support_blind": 0.09381306782728749,
+      "gcomp_gap_restricted": 0.08427793623636415,
+      "mean_pred_target_all": 0.6744926259202614,
+      "mean_pred_target_insupport": 0.664957494329338
+    },
+    "east_asia": {
+      "n_tiles": 241,
+      "frac_in_support": 0.8215767634854771,
+      "frac_extrapolated": 0.17842323651452285,
+      "actual_gap": -0.1826681093134992,
+      "gcomp_gap_support_blind": 0.025440870818925876,
+      "gcomp_gap_restricted": 0.028620243649402632,
+      "mean_pred_target_all": 0.6061204289118998,
+      "mean_pred_target_insupport": 0.6092998017423765
+    }
+  }
+}

@@ -1,0 +1,362 @@
+[
+  {
+    "tile_id": "hyderabad_00000_00128",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 0,
+    "j": 128,
+    "bbox_utm": [
+      209078.54931280087,
+      1946132.398606735,
+      241010.6244890595,
+      1978079.4669098428
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 2.124434496166152,
+    "intersection_density": 9.193359375,
+    "grid_entropy": 2.776249481322846,
+    "osm_completeness": 0.1753231567690633
+  },
+  {
+    "tile_id": "hyderabad_00000_00192",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 0,
+    "j": 192,
+    "bbox_utm": [
+      225044.58690093015,
+      1946132.398606735,
+      256976.66207718878,
+      1978079.4669098428
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 2.3770794642285407,
+    "intersection_density": 10.376953125,
+    "grid_entropy": 2.785082066620617,
+    "osm_completeness": 0.19617318223346475
+  },
+  {
+    "tile_id": "hyderabad_00064_00000",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 64,
+    "j": 0,
+    "bbox_utm": [
+      177146.47413654224,
+      1930158.8644551812,
+      209078.54931280087,
+      1962105.932758289
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 2.2172788710424918,
+    "intersection_density": 10.0927734375,
+    "grid_entropy": 2.754179391496297,
+    "osm_completeness": 0.1829853223575744
+  },
+  {
+    "tile_id": "hyderabad_00064_00064",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      193112.51172467155,
+      1930158.8644551812,
+      225044.58690093015,
+      1962105.932758289
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 5.253488559467517,
+    "intersection_density": 36.25,
+    "grid_entropy": 2.747625328643293,
+    "osm_completeness": 0.4335545294327437
+  },
+  {
+    "tile_id": "hyderabad_00064_00128",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      209078.54931280087,
+      1930158.8644551812,
+      241010.6244890595,
+      1962105.932758289
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 8.771625025632746,
+    "intersection_density": 72.52734375,
+    "grid_entropy": 2.7437918729419697,
+    "osm_completeness": 0.7238956966024392
+  },
+  {
+    "tile_id": "hyderabad_00064_00192",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      225044.58690093015,
+      1930158.8644551812,
+      256976.66207718878,
+      1962105.932758289
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 7.766219062091642,
+    "intersection_density": 62.8603515625,
+    "grid_entropy": 2.7561602737160307,
+    "osm_completeness": 0.6409225817897329
+  },
+  {
+    "tile_id": "hyderabad_00064_00256",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 64,
+    "j": 256,
+    "bbox_utm": [
+      241010.6244890595,
+      1930158.8644551812,
+      272942.6996653181,
+      1962105.932758289
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 3.797663345367692,
+    "intersection_density": 24.42578125,
+    "grid_entropy": 2.7951817065645925,
+    "osm_completeness": 0.31340967549603915
+  },
+  {
+    "tile_id": "hyderabad_00128_00000",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 128,
+    "j": 0,
+    "bbox_utm": [
+      177146.47413654224,
+      1914185.3303036273,
+      209078.54931280087,
+      1946132.398606735
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 2.227299919966102,
+    "intersection_density": 8.6025390625,
+    "grid_entropy": 2.780739723503529,
+    "osm_completeness": 0.18381232923144844
+  },
+  {
+    "tile_id": "hyderabad_00128_00064",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      193112.51172467155,
+      1914185.3303036273,
+      225044.58690093015,
+      1946132.398606735
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 7.092455897280167,
+    "intersection_density": 50.099609375,
+    "grid_entropy": 2.7530378802374953,
+    "osm_completeness": 0.5853189445946873
+  },
+  {
+    "tile_id": "hyderabad_00128_00128",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      209078.54931280087,
+      1914185.3303036273,
+      241010.6244890595,
+      1946132.398606735
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 14.970398778755952,
+    "intersection_density": 138.0751953125,
+    "grid_entropy": 2.7443711766603798,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "hyderabad_00128_00192",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      225044.58690093015,
+      1914185.3303036273,
+      256976.66207718878,
+      1946132.398606735
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 14.854922525986554,
+    "intersection_density": 137.9521484375,
+    "grid_entropy": 2.7418410632460066,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "hyderabad_00128_00256",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 128,
+    "j": 256,
+    "bbox_utm": [
+      241010.6244890595,
+      1914185.3303036273,
+      272942.6996653181,
+      1946132.398606735
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 6.6249011686142305,
+    "intersection_density": 49.294921875,
+    "grid_entropy": 2.755408375131848,
+    "osm_completeness": 0.5467330662633255
+  },
+  {
+    "tile_id": "hyderabad_00192_00064",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      193112.51172467155,
+      1898211.7961520734,
+      225044.58690093015,
+      1930158.8644551812
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 4.102041741404932,
+    "intersection_density": 23.736328125,
+    "grid_entropy": 2.780281678990542,
+    "osm_completeness": 0.33852910438022327
+  },
+  {
+    "tile_id": "hyderabad_00192_00128",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      209078.54931280087,
+      1898211.7961520734,
+      241010.6244890595,
+      1930158.8644551812
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 10.46523935732432,
+    "intersection_density": 89.5810546875,
+    "grid_entropy": 2.7444726088682088,
+    "osm_completeness": 0.8636645675736774
+  },
+  {
+    "tile_id": "hyderabad_00192_00192",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      225044.58690093015,
+      1898211.7961520734,
+      256976.66207718878,
+      1930158.8644551812
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 11.813064004113597,
+    "intersection_density": 102.890625,
+    "grid_entropy": 2.7297328751243564,
+    "osm_completeness": 0.9748964611776882
+  },
+  {
+    "tile_id": "hyderabad_00192_00256",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 192,
+    "j": 256,
+    "bbox_utm": [
+      241010.6244890595,
+      1898211.7961520734,
+      272942.6996653181,
+      1930158.8644551812
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 5.721438315979084,
+    "intersection_density": 40.29296875,
+    "grid_entropy": 2.731775265915232,
+    "osm_completeness": 0.47217300821802977
+  },
+  {
+    "tile_id": "hyderabad_00256_00064",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      193112.51172467155,
+      1882238.2620005195,
+      225044.58690093015,
+      1914185.3303036273
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 2.6267733570560963,
+    "intersection_density": 12.412109375,
+    "grid_entropy": 2.776297288244279,
+    "osm_completeness": 0.21677966437988316
+  },
+  {
+    "tile_id": "hyderabad_00256_00128",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      209078.54931280087,
+      1882238.2620005195,
+      241010.6244890595,
+      1914185.3303036273
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 3.8120974652301696,
+    "intersection_density": 20.6884765625,
+    "grid_entropy": 2.743300785167354,
+    "osm_completeness": 0.3146008797737138
+  },
+  {
+    "tile_id": "hyderabad_00256_00192",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      225044.58690093015,
+      1882238.2620005195,
+      256976.66207718878,
+      1914185.3303036273
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 4.020920300185594,
+    "intersection_density": 22.8125,
+    "grid_entropy": 2.7357357539290326,
+    "osm_completeness": 0.3318343970678082
+  },
+  {
+    "tile_id": "hyderabad_00256_00256",
+    "city": "hyderabad",
+    "region": "south_asia",
+    "i": 256,
+    "j": 256,
+    "bbox_utm": [
+      241010.6244890595,
+      1882238.2620005195,
+      272942.6996653181,
+      1914185.3303036273
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 2.6805512842007517,
+    "intersection_density": 14.123046875,
+    "grid_entropy": 2.744676776283825,
+    "osm_completeness": 0.22121779413559595
+  }
+]

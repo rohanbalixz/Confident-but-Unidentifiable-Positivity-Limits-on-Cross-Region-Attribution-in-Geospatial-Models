@@ -1,0 +1,164 @@
+[
+  {
+    "tile_id": "cali_00064_00128",
+    "city": "cali",
+    "region": "andes",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      307407.4522406407,
+      385396.37511204754,
+      339347.0287467131,
+      417367.7774230837
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 2.06368740809526,
+    "intersection_density": 4.779296875,
+    "grid_entropy": 2.887727985891035,
+    "osm_completeness": 0.45562822754463195
+  },
+  {
+    "tile_id": "cali_00064_00192",
+    "city": "cali",
+    "region": "andes",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      323377.2404936769,
+      385396.37511204754,
+      355316.8169997494,
+      417367.7774230837
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 2.1122858765376966,
+    "intersection_density": 6.9033203125,
+    "grid_entropy": 2.864369182224859,
+    "osm_completeness": 0.4663579698258277
+  },
+  {
+    "tile_id": "cali_00064_00256",
+    "city": "cali",
+    "region": "andes",
+    "i": 64,
+    "j": 256,
+    "bbox_utm": [
+      339347.0287467131,
+      385396.37511204754,
+      371286.6052527856,
+      417367.7774230837
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 2.2046088058222524,
+    "intersection_density": 8.419921875,
+    "grid_entropy": 2.793786986561846,
+    "osm_completeness": 0.48674135369813404
+  },
+  {
+    "tile_id": "cali_00128_00128",
+    "city": "cali",
+    "region": "andes",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      307407.4522406407,
+      369410.67395652947,
+      339347.0287467131,
+      401382.07626756566
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 4.35054010232238,
+    "intersection_density": 23.849609375,
+    "grid_entropy": 2.877138149754355,
+    "osm_completeness": 0.9605276787110618
+  },
+  {
+    "tile_id": "cali_00128_00192",
+    "city": "cali",
+    "region": "andes",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      323377.2404936769,
+      369410.67395652947,
+      355316.8169997494,
+      401382.07626756566
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 4.7062090481699554,
+    "intersection_density": 26.8544921875,
+    "grid_entropy": 2.8634028393074438,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "cali_00128_00256",
+    "city": "cali",
+    "region": "andes",
+    "i": 128,
+    "j": 256,
+    "bbox_utm": [
+      339347.0287467131,
+      369410.67395652947,
+      371286.6052527856,
+      401382.07626756566
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 2.2654338678698727,
+    "intersection_density": 9.052734375,
+    "grid_entropy": 2.8053519232089084,
+    "osm_completeness": 0.5001705266931995
+  },
+  {
+    "tile_id": "cali_00192_00128",
+    "city": "cali",
+    "region": "andes",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      307407.4522406407,
+      353424.9728010114,
+      339347.0287467131,
+      385396.37511204754
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 3.854849560354085,
+    "intersection_density": 23.28515625,
+    "grid_entropy": 2.869962443280265,
+    "osm_completeness": 0.851087362235948
+  },
+  {
+    "tile_id": "cali_00192_00192",
+    "city": "cali",
+    "region": "andes",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      323377.2404936769,
+      353424.9728010114,
+      355316.8169997494,
+      385396.37511204754
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 4.485101481450356,
+    "intersection_density": 26.3193359375,
+    "grid_entropy": 2.861994998844806,
+    "osm_completeness": 0.9902366173940906
+  },
+  {
+    "tile_id": "cali_00256_00192",
+    "city": "cali",
+    "region": "andes",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      323377.2404936769,
+      337439.27164549334,
+      355316.8169997494,
+      369410.67395652947
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 1.7341797778698012,
+    "intersection_density": 5.591796875,
+    "grid_entropy": 2.867082454761836,
+    "osm_completeness": 0.3828783639106684
+  }
+]

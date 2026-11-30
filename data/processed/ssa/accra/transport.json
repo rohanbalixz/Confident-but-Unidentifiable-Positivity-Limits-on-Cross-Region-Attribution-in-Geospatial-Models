@@ -1,0 +1,398 @@
+[
+  {
+    "tile_id": "accra_00000_00000",
+    "city": "accra",
+    "region": "ssa",
+    "i": 0,
+    "j": 0,
+    "bbox_utm": [
+      756103.0657479351,
+      643396.8432583127,
+      788058.4917447659,
+      675384.5526364796
+    ],
+    "utm_crs": "EPSG:32630",
+    "road_density": 0.892147285760108,
+    "intersection_density": 1.7607421875,
+    "grid_entropy": 2.8784309970893065,
+    "osm_completeness": 0.12775816468302695
+  },
+  {
+    "tile_id": "accra_00000_00064",
+    "city": "accra",
+    "region": "ssa",
+    "i": 0,
+    "j": 64,
+    "bbox_utm": [
+      772080.7787463504,
+      643396.8432583127,
+      804036.2047431812,
+      675384.5526364796
+    ],
+    "utm_crs": "EPSG:32630",
+    "road_density": 1.4917549830807162,
+    "intersection_density": 3.833984375,
+    "grid_entropy": 2.8859989327242923,
+    "osm_completeness": 0.21362378369259402
+  },
+  {
+    "tile_id": "accra_00000_00128",
+    "city": "accra",
+    "region": "ssa",
+    "i": 0,
+    "j": 128,
+    "bbox_utm": [
+      788058.4917447659,
+      643396.8432583127,
+      820013.9177415966,
+      675384.5526364796
+    ],
+    "utm_crs": "EPSG:32630",
+    "road_density": 1.7989915142709985,
+    "intersection_density": 5.4931640625,
+    "grid_entropy": 2.8883660138250504,
+    "osm_completeness": 0.2576209756080606
+  },
+  {
+    "tile_id": "accra_00000_00192",
+    "city": "accra",
+    "region": "ssa",
+    "i": 0,
+    "j": 192,
+    "bbox_utm": [
+      804036.2047431812,
+      643396.8432583127,
+      835991.630740012,
+      675384.5526364796
+    ],
+    "utm_crs": "EPSG:32630",
+    "road_density": 2.0807765942056893,
+    "intersection_density": 6.5048828125,
+    "grid_entropy": 2.882334127730267,
+    "osm_completeness": 0.2979734434372306
+  },
+  {
+    "tile_id": "accra_00000_00256",
+    "city": "accra",
+    "region": "ssa",
+    "i": 0,
+    "j": 256,
+    "bbox_utm": [
+      820013.9177415966,
+      643396.8432583127,
+      851969.3437384274,
+      675384.5526364796
+    ],
+    "utm_crs": "EPSG:32630",
+    "road_density": 1.4697476674732775,
+    "intersection_density": 4.4287109375,
+    "grid_entropy": 2.884015927702508,
+    "osm_completeness": 0.21047227015163086
+  },
+  {
+    "tile_id": "accra_00064_00000",
+    "city": "accra",
+    "region": "ssa",
+    "i": 64,
+    "j": 0,
+    "bbox_utm": [
+      756103.0657479351,
+      627402.9885692291,
+      788058.4917447659,
+      659390.6979473961
+    ],
+    "utm_crs": "EPSG:32630",
+    "road_density": 1.0630881263748155,
+    "intersection_density": 1.802734375,
+    "grid_entropy": 2.8862948423745234,
+    "osm_completeness": 0.1522374052914899
+  },
+  {
+    "tile_id": "accra_00064_00064",
+    "city": "accra",
+    "region": "ssa",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      772080.7787463504,
+      627402.9885692291,
+      804036.2047431812,
+      659390.6979473961
+    ],
+    "utm_crs": "EPSG:32630",
+    "road_density": 3.132523168143488,
+    "intersection_density": 12.716796875,
+    "grid_entropy": 2.884784368577157,
+    "osm_completeness": 0.44858670443423326
+  },
+  {
+    "tile_id": "accra_00064_00128",
+    "city": "accra",
+    "region": "ssa",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      788058.4917447659,
+      627402.9885692291,
+      820013.9177415966,
+      659390.6979473961
+    ],
+    "utm_crs": "EPSG:32630",
+    "road_density": 5.9437090184694,
+    "intersection_density": 29.4501953125,
+    "grid_entropy": 2.881026194830409,
+    "osm_completeness": 0.8511569420542874
+  },
+  {
+    "tile_id": "accra_00064_00192",
+    "city": "accra",
+    "region": "ssa",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      804036.2047431812,
+      627402.9885692291,
+      835991.630740012,
+      659390.6979473961
+    ],
+    "utm_crs": "EPSG:32630",
+    "road_density": 6.984356484911311,
+    "intersection_density": 36.31640625,
+    "grid_entropy": 2.881532430008037,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "accra_00064_00256",
+    "city": "accra",
+    "region": "ssa",
+    "i": 64,
+    "j": 256,
+    "bbox_utm": [
+      820013.9177415966,
+      627402.9885692291,
+      851969.3437384274,
+      659390.6979473961
+    ],
+    "utm_crs": "EPSG:32630",
+    "road_density": 4.699593683755407,
+    "intersection_density": 23.921875,
+    "grid_entropy": 2.875639354624623,
+    "osm_completeness": 0.6729958980719052
+  },
+  {
+    "tile_id": "accra_00128_00000",
+    "city": "accra",
+    "region": "ssa",
+    "i": 128,
+    "j": 0,
+    "bbox_utm": [
+      756103.0657479351,
+      611409.1338801456,
+      788058.4917447659,
+      643396.8432583127
+    ],
+    "utm_crs": "EPSG:32630",
+    "road_density": 2.5166991677369546,
+    "intersection_density": 9.5986328125,
+    "grid_entropy": 2.8619207806318365,
+    "osm_completeness": 0.3603988622298308
+  },
+  {
+    "tile_id": "accra_00128_00064",
+    "city": "accra",
+    "region": "ssa",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      772080.7787463504,
+      611409.1338801456,
+      804036.2047431812,
+      643396.8432583127
+    ],
+    "utm_crs": "EPSG:32630",
+    "road_density": 6.971732615074221,
+    "intersection_density": 33.9677734375,
+    "grid_entropy": 2.872684270679937,
+    "osm_completeness": 0.998373001610167
+  },
+  {
+    "tile_id": "accra_00128_00128",
+    "city": "accra",
+    "region": "ssa",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      788058.4917447659,
+      611409.1338801456,
+      820013.9177415966,
+      643396.8432583127
+    ],
+    "utm_crs": "EPSG:32630",
+    "road_density": 10.436024372743015,
+    "intersection_density": 55.046875,
+    "grid_entropy": 2.8739103381465743,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "accra_00128_00192",
+    "city": "accra",
+    "region": "ssa",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      804036.2047431812,
+      611409.1338801456,
+      835991.630740012,
+      643396.8432583127
+    ],
+    "utm_crs": "EPSG:32630",
+    "road_density": 9.42150025075419,
+    "intersection_density": 52.4296875,
+    "grid_entropy": 2.879528438005808,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "accra_00128_00256",
+    "city": "accra",
+    "region": "ssa",
+    "i": 128,
+    "j": 256,
+    "bbox_utm": [
+      820013.9177415966,
+      611409.1338801456,
+      851969.3437384274,
+      643396.8432583127
+    ],
+    "utm_crs": "EPSG:32630",
+    "road_density": 4.980574750859437,
+    "intersection_density": 27.783203125,
+    "grid_entropy": 2.8800475128009144,
+    "osm_completeness": 0.7132332288544615
+  },
+  {
+    "tile_id": "accra_00192_00000",
+    "city": "accra",
+    "region": "ssa",
+    "i": 192,
+    "j": 0,
+    "bbox_utm": [
+      756103.0657479351,
+      595415.2791910621,
+      788058.4917447659,
+      627402.9885692291
+    ],
+    "utm_crs": "EPSG:32630",
+    "road_density": 3.776518261237215,
+    "intersection_density": 16.8271484375,
+    "grid_entropy": 2.8633029740202693,
+    "osm_completeness": 0.5408087315274737
+  },
+  {
+    "tile_id": "accra_00192_00064",
+    "city": "accra",
+    "region": "ssa",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      772080.7787463504,
+      595415.2791910621,
+      804036.2047431812,
+      627402.9885692291
+    ],
+    "utm_crs": "EPSG:32630",
+    "road_density": 6.224841741026488,
+    "intersection_density": 31.5830078125,
+    "grid_entropy": 2.859762288414942,
+    "osm_completeness": 0.8914159903521645
+  },
+  {
+    "tile_id": "accra_00192_00128",
+    "city": "accra",
+    "region": "ssa",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      788058.4917447659,
+      595415.2791910621,
+      820013.9177415966,
+      627402.9885692291
+    ],
+    "utm_crs": "EPSG:32630",
+    "road_density": 5.864124548558331,
+    "intersection_density": 30.43359375,
+    "grid_entropy": 2.86872394139857,
+    "osm_completeness": 0.8397602074843368
+  },
+  {
+    "tile_id": "accra_00192_00192",
+    "city": "accra",
+    "region": "ssa",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      804036.2047431812,
+      595415.2791910621,
+      835991.630740012,
+      627402.9885692291
+    ],
+    "utm_crs": "EPSG:32630",
+    "road_density": 3.8826339455050856,
+    "intersection_density": 20.857421875,
+    "grid_entropy": 2.8585250622985976,
+    "osm_completeness": 0.556004815495376
+  },
+  {
+    "tile_id": "accra_00192_00256",
+    "city": "accra",
+    "region": "ssa",
+    "i": 192,
+    "j": 256,
+    "bbox_utm": [
+      820013.9177415966,
+      595415.2791910621,
+      851969.3437384274,
+      627402.9885692291
+    ],
+    "utm_crs": "EPSG:32630",
+    "road_density": 1.2164419976420016,
+    "intersection_density": 6.87109375,
+    "grid_entropy": 2.8224319109017286,
+    "osm_completeness": 0.1741981391891897
+  },
+  {
+    "tile_id": "accra_00256_00000",
+    "city": "accra",
+    "region": "ssa",
+    "i": 256,
+    "j": 0,
+    "bbox_utm": [
+      756103.0657479351,
+      579421.4245019787,
+      788058.4917447659,
+      611409.1338801456
+    ],
+    "utm_crs": "EPSG:32630",
+    "road_density": 2.034423351730347,
+    "intersection_density": 8.99609375,
+    "grid_entropy": 2.8764323138193713,
+    "osm_completeness": 0.2913355202150448
+  },
+  {
+    "tile_id": "accra_00256_00064",
+    "city": "accra",
+    "region": "ssa",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      772080.7787463504,
+      579421.4245019787,
+      804036.2047431812,
+      611409.1338801456
+    ],
+    "utm_crs": "EPSG:32630",
+    "road_density": 1.7661552429182443,
+    "intersection_density": 9.189453125,
+    "grid_entropy": 2.855220241318603,
+    "osm_completeness": 0.2529187231548824
+  }
+]

@@ -1,0 +1,254 @@
+[
+  {
+    "tile_id": "caracas_00064_00128",
+    "city": "caracas",
+    "region": "andes",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      707307.7749919343,
+      1168158.6277566345,
+      739235.810075971,
+      1200121.7832016954
+    ],
+    "utm_crs": "EPSG:32619",
+    "road_density": 0.48243072587275254,
+    "intersection_density": 1.904296875,
+    "grid_entropy": 2.8720351257003065,
+    "osm_completeness": 0.1329282913188096
+  },
+  {
+    "tile_id": "caracas_00128_00064",
+    "city": "caracas",
+    "region": "andes",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      691343.7574499161,
+      1152177.050034104,
+      723271.7925339526,
+      1184140.2054791648
+    ],
+    "utm_crs": "EPSG:32619",
+    "road_density": 1.5085896442966684,
+    "intersection_density": 3.65234375,
+    "grid_entropy": 2.8858697227934074,
+    "osm_completeness": 0.41567469268219964
+  },
+  {
+    "tile_id": "caracas_00128_00128",
+    "city": "caracas",
+    "region": "andes",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      707307.7749919343,
+      1152177.050034104,
+      739235.810075971,
+      1184140.2054791648
+    ],
+    "utm_crs": "EPSG:32619",
+    "road_density": 3.2854509763592206,
+    "intersection_density": 13.234375,
+    "grid_entropy": 2.885077531470377,
+    "osm_completeness": 0.9052685931416795
+  },
+  {
+    "tile_id": "caracas_00128_00192",
+    "city": "caracas",
+    "region": "andes",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      723271.7925339526,
+      1152177.050034104,
+      755199.8276179893,
+      1184140.2054791648
+    ],
+    "utm_crs": "EPSG:32619",
+    "road_density": 3.0169035200153536,
+    "intersection_density": 12.283203125,
+    "grid_entropy": 2.883415112208567,
+    "osm_completeness": 0.831273400473917
+  },
+  {
+    "tile_id": "caracas_00128_00256",
+    "city": "caracas",
+    "region": "andes",
+    "i": 128,
+    "j": 256,
+    "bbox_utm": [
+      739235.810075971,
+      1152177.050034104,
+      771163.8451600075,
+      1184140.2054791648
+    ],
+    "utm_crs": "EPSG:32619",
+    "road_density": 1.3039538800061556,
+    "intersection_density": 4.255859375,
+    "grid_entropy": 2.8782896167669185,
+    "osm_completeness": 0.3592896387645696
+  },
+  {
+    "tile_id": "caracas_00192_00064",
+    "city": "caracas",
+    "region": "andes",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      691343.7574499161,
+      1136195.4723115736,
+      723271.7925339526,
+      1168158.6277566345
+    ],
+    "utm_crs": "EPSG:32619",
+    "road_density": 2.118893451948644,
+    "intersection_density": 4.7578125,
+    "grid_entropy": 2.8868788613779106,
+    "osm_completeness": 0.5838369551288474
+  },
+  {
+    "tile_id": "caracas_00192_00128",
+    "city": "caracas",
+    "region": "andes",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      707307.7749919343,
+      1136195.4723115736,
+      739235.810075971,
+      1168158.6277566345
+    ],
+    "utm_crs": "EPSG:32619",
+    "road_density": 4.135034840725588,
+    "intersection_density": 14.4501953125,
+    "grid_entropy": 2.8860444538403978,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "caracas_00192_00192",
+    "city": "caracas",
+    "region": "andes",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      723271.7925339526,
+      1136195.4723115736,
+      755199.8276179893,
+      1168158.6277566345
+    ],
+    "utm_crs": "EPSG:32619",
+    "road_density": 3.776600225973364,
+    "intersection_density": 13.53125,
+    "grid_entropy": 2.8843368176450443,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "caracas_00192_00256",
+    "city": "caracas",
+    "region": "andes",
+    "i": 192,
+    "j": 256,
+    "bbox_utm": [
+      739235.810075971,
+      1136195.4723115736,
+      771163.8451600075,
+      1168158.6277566345
+    ],
+    "utm_crs": "EPSG:32619",
+    "road_density": 1.8234887829116937,
+    "intersection_density": 5.9658203125,
+    "grid_entropy": 2.880977277050132,
+    "osm_completeness": 0.5024415634243861
+  },
+  {
+    "tile_id": "caracas_00256_00000",
+    "city": "caracas",
+    "region": "andes",
+    "i": 256,
+    "j": 0,
+    "bbox_utm": [
+      675379.7399078978,
+      1120213.894589043,
+      707307.7749919343,
+      1152177.050034104
+    ],
+    "utm_crs": "EPSG:32619",
+    "road_density": 1.3657923914700685,
+    "intersection_density": 3.1064453125,
+    "grid_entropy": 2.8836625124395554,
+    "osm_completeness": 0.37632853621813833
+  },
+  {
+    "tile_id": "caracas_00256_00064",
+    "city": "caracas",
+    "region": "andes",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      691343.7574499161,
+      1120213.894589043,
+      723271.7925339526,
+      1152177.050034104
+    ],
+    "utm_crs": "EPSG:32619",
+    "road_density": 1.3916573058028252,
+    "intersection_density": 2.8369140625,
+    "grid_entropy": 2.8835722979417615,
+    "osm_completeness": 0.3834553187445639
+  },
+  {
+    "tile_id": "caracas_00256_00128",
+    "city": "caracas",
+    "region": "andes",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      707307.7749919343,
+      1120213.894589043,
+      739235.810075971,
+      1152177.050034104
+    ],
+    "utm_crs": "EPSG:32619",
+    "road_density": 2.207009712643578,
+    "intersection_density": 5.67578125,
+    "grid_entropy": 2.8865253710461274,
+    "osm_completeness": 0.6081163870626041
+  },
+  {
+    "tile_id": "caracas_00256_00192",
+    "city": "caracas",
+    "region": "andes",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      723271.7925339526,
+      1120213.894589043,
+      755199.8276179893,
+      1152177.050034104
+    ],
+    "utm_crs": "EPSG:32619",
+    "road_density": 2.3870092572922594,
+    "intersection_density": 7.359375,
+    "grid_entropy": 2.8866334964030633,
+    "osm_completeness": 0.6577132112802723
+  },
+  {
+    "tile_id": "caracas_00256_00256",
+    "city": "caracas",
+    "region": "andes",
+    "i": 256,
+    "j": 256,
+    "bbox_utm": [
+      739235.810075971,
+      1120213.894589043,
+      771163.8451600075,
+      1152177.050034104
+    ],
+    "utm_crs": "EPSG:32619",
+    "road_density": 1.428990503113728,
+    "intersection_density": 5.0390625,
+    "grid_entropy": 2.8852889723401893,
+    "osm_completeness": 0.39374205601451806
+  }
+]

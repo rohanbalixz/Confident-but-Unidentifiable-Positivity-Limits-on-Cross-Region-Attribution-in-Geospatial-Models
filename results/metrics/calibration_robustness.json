@@ -1,0 +1,56 @@
+{
+  "description": "Positivity calibration (held-out CONUS box baseline) + multi-seed/CV robustness of mu_hat and the wrong-sign result",
+  "box_trim_pct": 2.5,
+  "d_covariates": 12,
+  "iid_box_upper_bound_0.95^12": 0.5403600876626367,
+  "reproduced_joint_box_overlap_full_conus": {
+    "andes": 0.058333333333333334,
+    "ssa": 0.44565217391304346,
+    "south_asia": 0.5020746887966805,
+    "east_asia": 0.42323651452282157
+  },
+  "heldout_conus_box_overlap_mean": 0.7786000000000001,
+  "heldout_conus_box_overlap_std": 0.027576076588231326,
+  "heldout_conus_n_splits": 20,
+  "mu_hat_heldout_r2_mean": 0.571026975326726,
+  "mu_hat_heldout_r2_std": 0.05304879403209352,
+  "mu_hat_seeds": 10,
+  "mu_hat_cv5_r2_mean": 0.5958847194025069,
+  "mu_hat_cv5_r2_std": 0.06889897783042398,
+  "top1_importance_per_seed": [
+    "fragmentation",
+    "fragmentation",
+    "fragmentation",
+    "fragmentation",
+    "fragmentation",
+    "fragmentation",
+    "fragmentation",
+    "fragmentation",
+    "fragmentation",
+    "fragmentation"
+  ],
+  "actual_gap": {
+    "andes": -0.2945621503942624,
+    "ssa": -0.2740833599151346,
+    "south_asia": -0.26249499188904013,
+    "east_asia": -0.1826681093134992
+  },
+  "predicted_gap_mean": {
+    "andes": 0.15089852698675443,
+    "ssa": 0.08334027564696081,
+    "south_asia": 0.10140770069469456,
+    "east_asia": 0.0448017193238794
+  },
+  "predicted_gap_std": {
+    "andes": 0.01707950273461549,
+    "ssa": 0.013304841197130091,
+    "south_asia": 0.014166133028442402,
+    "east_asia": 0.012041402080219888
+  },
+  "sign_reversal_seed_count_out_of_10": {
+    "andes": 10,
+    "ssa": 10,
+    "south_asia": 10,
+    "east_asia": 10
+  }
+}

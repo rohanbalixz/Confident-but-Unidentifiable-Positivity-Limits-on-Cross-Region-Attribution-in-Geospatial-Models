@@ -1,0 +1,344 @@
+[
+  {
+    "tile_id": "busan_00000_00000",
+    "city": "busan",
+    "region": "east_asia",
+    "i": 0,
+    "j": 0,
+    "bbox_utm": [
+      461525.57696431474,
+      3916619.10223846,
+      493511.19439937896,
+      3948611.6682488555
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 1.9163299446703115,
+    "intersection_density": 4.732421875,
+    "grid_entropy": 2.888082418982072,
+    "osm_completeness": 0.42818999941349234
+  },
+  {
+    "tile_id": "busan_00000_00064",
+    "city": "busan",
+    "region": "east_asia",
+    "i": 0,
+    "j": 64,
+    "bbox_utm": [
+      477518.3856818469,
+      3916619.10223846,
+      509504.0031169111,
+      3948611.6682488555
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 1.549210488789258,
+    "intersection_density": 3.505859375,
+    "grid_entropy": 2.887242551059854,
+    "osm_completeness": 0.3461598249982852
+  },
+  {
+    "tile_id": "busan_00000_00128",
+    "city": "busan",
+    "region": "east_asia",
+    "i": 0,
+    "j": 128,
+    "bbox_utm": [
+      493511.19439937896,
+      3916619.10223846,
+      525496.8118344432,
+      3948611.6682488555
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 1.9586497036089394,
+    "intersection_density": 5.595703125,
+    "grid_entropy": 2.8840021979363053,
+    "osm_completeness": 0.4376460419940031
+  },
+  {
+    "tile_id": "busan_00000_00192",
+    "city": "busan",
+    "region": "east_asia",
+    "i": 0,
+    "j": 192,
+    "bbox_utm": [
+      509504.0031169111,
+      3916619.10223846,
+      541489.6205519753,
+      3948611.6682488555
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 3.2349973194781176,
+    "intersection_density": 12.2685546875,
+    "grid_entropy": 2.885118286132575,
+    "osm_completeness": 0.7228366410400665
+  },
+  {
+    "tile_id": "busan_00064_00000",
+    "city": "busan",
+    "region": "east_asia",
+    "i": 64,
+    "j": 0,
+    "bbox_utm": [
+      461525.57696431474,
+      3900622.819233262,
+      493511.19439937896,
+      3932615.3852436575
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 2.9773270478152685,
+    "intersection_density": 9.005859375,
+    "grid_entropy": 2.8881909516587188,
+    "osm_completeness": 0.6652620914281668
+  },
+  {
+    "tile_id": "busan_00064_00064",
+    "city": "busan",
+    "region": "east_asia",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      477518.3856818469,
+      3900622.819233262,
+      509504.0031169111,
+      3932615.3852436575
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 2.6365372411142305,
+    "intersection_density": 7.642578125,
+    "grid_entropy": 2.8845256558112387,
+    "osm_completeness": 0.5891150857743224
+  },
+  {
+    "tile_id": "busan_00064_00128",
+    "city": "busan",
+    "region": "east_asia",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      493511.19439937896,
+      3900622.819233262,
+      525496.8118344432,
+      3932615.3852436575
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 2.6779390391127924,
+    "intersection_density": 8.2421875,
+    "grid_entropy": 2.8800152438278483,
+    "osm_completeness": 0.5983660166539584
+  },
+  {
+    "tile_id": "busan_00064_00192",
+    "city": "busan",
+    "region": "east_asia",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      509504.0031169111,
+      3900622.819233262,
+      541489.6205519753,
+      3932615.3852436575
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 2.295093408716009,
+    "intersection_density": 7.783203125,
+    "grid_entropy": 2.8840467317067975,
+    "osm_completeness": 0.5128219428315042
+  },
+  {
+    "tile_id": "busan_00128_00000",
+    "city": "busan",
+    "region": "east_asia",
+    "i": 128,
+    "j": 0,
+    "bbox_utm": [
+      461525.57696431474,
+      3884626.5362280644,
+      493511.19439937896,
+      3916619.10223846
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 4.359515750039806,
+    "intersection_density": 16.1103515625,
+    "grid_entropy": 2.880859677090455,
+    "osm_completeness": 0.9741021120315508
+  },
+  {
+    "tile_id": "busan_00128_00064",
+    "city": "busan",
+    "region": "east_asia",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      477518.3856818469,
+      3884626.5362280644,
+      509504.0031169111,
+      3916619.10223846
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 5.172118898931182,
+    "intersection_density": 20.9658203125,
+    "grid_entropy": 2.879623125216501,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "busan_00128_00128",
+    "city": "busan",
+    "region": "east_asia",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      493511.19439937896,
+      3884626.5362280644,
+      525496.8118344432,
+      3916619.10223846
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 4.561330327628949,
+    "intersection_density": 20.2373046875,
+    "grid_entropy": 2.8791209604462757,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "busan_00128_00192",
+    "city": "busan",
+    "region": "east_asia",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      509504.0031169111,
+      3884626.5362280644,
+      541489.6205519753,
+      3916619.10223846
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 1.700775709461947,
+    "intersection_density": 6.763671875,
+    "grid_entropy": 2.881647739936791,
+    "osm_completeness": 0.38002597207355293
+  },
+  {
+    "tile_id": "busan_00192_00000",
+    "city": "busan",
+    "region": "east_asia",
+    "i": 192,
+    "j": 0,
+    "bbox_utm": [
+      461525.57696431474,
+      3868630.2532228664,
+      493511.19439937896,
+      3900622.819233262
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 3.171124756687713,
+    "intersection_density": 12.1318359375,
+    "grid_entropy": 2.870537161563755,
+    "osm_completeness": 0.7085647810715752
+  },
+  {
+    "tile_id": "busan_00192_00064",
+    "city": "busan",
+    "region": "east_asia",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      477518.3856818469,
+      3868630.2532228664,
+      509504.0031169111,
+      3900622.819233262
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 4.453942002083455,
+    "intersection_density": 19.69921875,
+    "grid_entropy": 2.8711864414805954,
+    "osm_completeness": 0.9952009718180079
+  },
+  {
+    "tile_id": "busan_00192_00128",
+    "city": "busan",
+    "region": "east_asia",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      493511.19439937896,
+      3868630.2532228664,
+      525496.8118344432,
+      3900622.819233262
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 3.354592982348766,
+    "intersection_density": 17.001953125,
+    "grid_entropy": 2.877732665201152,
+    "osm_completeness": 0.7495594227598134
+  },
+  {
+    "tile_id": "busan_00192_00192",
+    "city": "busan",
+    "region": "east_asia",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      509504.0031169111,
+      3868630.2532228664,
+      541489.6205519753,
+      3900622.819233262
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 0.7888841885695984,
+    "intersection_density": 3.9228515625,
+    "grid_entropy": 2.8788971716501828,
+    "osm_completeness": 0.1762704388043386
+  },
+  {
+    "tile_id": "busan_00256_00000",
+    "city": "busan",
+    "region": "east_asia",
+    "i": 256,
+    "j": 0,
+    "bbox_utm": [
+      461525.57696431474,
+      3852633.970217669,
+      493511.19439937896,
+      3884626.5362280644
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 1.2022418805448694,
+    "intersection_density": 4.125,
+    "grid_entropy": 2.878916321158859,
+    "osm_completeness": 0.268632211043359
+  },
+  {
+    "tile_id": "busan_00256_00064",
+    "city": "busan",
+    "region": "east_asia",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      477518.3856818469,
+      3852633.970217669,
+      509504.0031169111,
+      3884626.5362280644
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 0.9128172337004923,
+    "intersection_density": 3.865234375,
+    "grid_entropy": 2.8525088907709226,
+    "osm_completeness": 0.20396237706867518
+  },
+  {
+    "tile_id": "busan_00256_00128",
+    "city": "busan",
+    "region": "east_asia",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      493511.19439937896,
+      3852633.970217669,
+      525496.8118344432,
+      3884626.5362280644
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 0.47288036588672044,
+    "intersection_density": 2.4130859375,
+    "grid_entropy": 2.870604080360328,
+    "osm_completeness": 0.10566168114986187
+  }
+]

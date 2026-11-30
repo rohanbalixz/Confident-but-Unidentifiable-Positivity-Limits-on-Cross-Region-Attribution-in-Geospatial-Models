@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "Confident but Unidentifiable: Positivity Limits on Cross-Region Attribution in Geospatial Models"
+authors:
+  - family-names: Bali
+    given-names: Rohan
+    orcid: "https://orcid.org/0009-0001-9880-3906"
+    affiliation: "University of Massachusetts Dartmouth"
+year: 2026
+repository-code: "https://github.com/rohanbalixz/Confident-but-Unidentifiable-Positivity-Limits-on-Cross-Region-Attribution-in-Geospatial-Models"
+license: MIT
+keywords:
+  - geospatial machine learning
+  - partial identification
+  - transportability
+  - positivity
+  - cross-region transfer
+  - explainable AI
+preferred-citation:
+  type: article
+  title: "Confident but Unidentifiable: Positivity Limits on Cross-Region Attribution in Geospatial Models"
+  authors:
+    - family-names: Bali
+      given-names: Rohan
+      orcid: "https://orcid.org/0009-0001-9880-3906"
+  year: 2026
+  notes: "Preprint."

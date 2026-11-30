@@ -1,0 +1,326 @@
+[
+  {
+    "tile_id": "chennai_00000_00064",
+    "city": "chennai",
+    "region": "south_asia",
+    "i": 0,
+    "j": 64,
+    "bbox_utm": [
+      382384.1851221371,
+      1469350.8095184385,
+      414378.46861496713,
+      1501288.9137418608
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 1.7554881828143005,
+    "intersection_density": 4.2763671875,
+    "grid_entropy": 2.7615018210285025,
+    "osm_completeness": 0.18484371479477638
+  },
+  {
+    "tile_id": "chennai_00000_00128",
+    "city": "chennai",
+    "region": "south_asia",
+    "i": 0,
+    "j": 128,
+    "bbox_utm": [
+      398381.32686855213,
+      1469350.8095184385,
+      430375.6103613822,
+      1501288.9137418608
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 1.4428135589057836,
+    "intersection_density": 4.193359375,
+    "grid_entropy": 2.7508058531969795,
+    "osm_completeness": 0.15192071390470221
+  },
+  {
+    "tile_id": "chennai_00064_00000",
+    "city": "chennai",
+    "region": "south_asia",
+    "i": 64,
+    "j": 0,
+    "bbox_utm": [
+      366387.043375722,
+      1453381.7574067274,
+      398381.32686855213,
+      1485319.8616301497
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 1.6165725865269107,
+    "intersection_density": 4.1123046875,
+    "grid_entropy": 2.7700950813719216,
+    "osm_completeness": 0.1702166297980961
+  },
+  {
+    "tile_id": "chennai_00064_00064",
+    "city": "chennai",
+    "region": "south_asia",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      382384.1851221371,
+      1453381.7574067274,
+      414378.46861496713,
+      1485319.8616301497
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 3.301376356507011,
+    "intersection_density": 14.0712890625,
+    "grid_entropy": 2.7310040946221465,
+    "osm_completeness": 0.34761764598956135
+  },
+  {
+    "tile_id": "chennai_00064_00128",
+    "city": "chennai",
+    "region": "south_asia",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      398381.32686855213,
+      1453381.7574067274,
+      430375.6103613822,
+      1485319.8616301497
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 3.922815710636459,
+    "intersection_density": 20.845703125,
+    "grid_entropy": 2.697233024623798,
+    "osm_completeness": 0.41305195643464904
+  },
+  {
+    "tile_id": "chennai_00064_00192",
+    "city": "chennai",
+    "region": "south_asia",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      414378.46861496713,
+      1453381.7574067274,
+      446372.75210779725,
+      1485319.8616301497
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 1.7084390307467714,
+    "intersection_density": 9.7900390625,
+    "grid_entropy": 2.6698156891224802,
+    "osm_completeness": 0.17988968540782585
+  },
+  {
+    "tile_id": "chennai_00128_00000",
+    "city": "chennai",
+    "region": "south_asia",
+    "i": 128,
+    "j": 0,
+    "bbox_utm": [
+      366387.043375722,
+      1437412.7052950163,
+      398381.32686855213,
+      1469350.8095184385
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 3.191177950209342,
+    "intersection_density": 14.9462890625,
+    "grid_entropy": 2.697017379740093,
+    "osm_completeness": 0.3360143307499965
+  },
+  {
+    "tile_id": "chennai_00128_00064",
+    "city": "chennai",
+    "region": "south_asia",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      382384.1851221371,
+      1437412.7052950163,
+      414378.46861496713,
+      1469350.8095184385
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 7.610953041059347,
+    "intersection_density": 51.9853515625,
+    "grid_entropy": 2.6201311591066445,
+    "osm_completeness": 0.8013935080910928
+  },
+  {
+    "tile_id": "chennai_00128_00128",
+    "city": "chennai",
+    "region": "south_asia",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      398381.32686855213,
+      1437412.7052950163,
+      430375.6103613822,
+      1469350.8095184385
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 9.246954210325628,
+    "intersection_density": 69.9736328125,
+    "grid_entropy": 2.6037978676429985,
+    "osm_completeness": 0.9736558659333308
+  },
+  {
+    "tile_id": "chennai_00128_00192",
+    "city": "chennai",
+    "region": "south_asia",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      414378.46861496713,
+      1437412.7052950163,
+      446372.75210779725,
+      1469350.8095184385
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 3.8006663699409016,
+    "intersection_density": 29.326171875,
+    "grid_entropy": 2.6020885052031755,
+    "osm_completeness": 0.4001902703720844
+  },
+  {
+    "tile_id": "chennai_00192_00000",
+    "city": "chennai",
+    "region": "south_asia",
+    "i": 192,
+    "j": 0,
+    "bbox_utm": [
+      366387.043375722,
+      1421443.6531833052,
+      398381.32686855213,
+      1453381.7574067274
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 4.148541311036472,
+    "intersection_density": 21.5537109375,
+    "grid_entropy": 2.6964816925675814,
+    "osm_completeness": 0.43681968037075103
+  },
+  {
+    "tile_id": "chennai_00192_00064",
+    "city": "chennai",
+    "region": "south_asia",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      382384.1851221371,
+      1421443.6531833052,
+      414378.46861496713,
+      1453381.7574067274
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 10.080934709146108,
+    "intersection_density": 75.44921875,
+    "grid_entropy": 2.599516323649645,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "chennai_00192_00128",
+    "city": "chennai",
+    "region": "south_asia",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      398381.32686855213,
+      1421443.6531833052,
+      430375.6103613822,
+      1453381.7574067274
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 10.994960349866856,
+    "intersection_density": 89.611328125,
+    "grid_entropy": 2.5716666825997074,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "chennai_00192_00192",
+    "city": "chennai",
+    "region": "south_asia",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      414378.46861496713,
+      1421443.6531833052,
+      446372.75210779725,
+      1453381.7574067274
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 3.645153345502811,
+    "intersection_density": 30.0986328125,
+    "grid_entropy": 2.556781430312153,
+    "osm_completeness": 0.3838155630869438
+  },
+  {
+    "tile_id": "chennai_00256_00000",
+    "city": "chennai",
+    "region": "south_asia",
+    "i": 256,
+    "j": 0,
+    "bbox_utm": [
+      366387.043375722,
+      1405474.601071594,
+      398381.32686855213,
+      1437412.7052950163
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 3.9231190333496926,
+    "intersection_density": 19.826171875,
+    "grid_entropy": 2.7437460647353884,
+    "osm_completeness": 0.4130838947283069
+  },
+  {
+    "tile_id": "chennai_00256_00064",
+    "city": "chennai",
+    "region": "south_asia",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      382384.1851221371,
+      1405474.601071594,
+      414378.46861496713,
+      1437412.7052950163
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 7.071679745842262,
+    "intersection_density": 48.8857421875,
+    "grid_entropy": 2.656108479459766,
+    "osm_completeness": 0.7446108534692071
+  },
+  {
+    "tile_id": "chennai_00256_00128",
+    "city": "chennai",
+    "region": "south_asia",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      398381.32686855213,
+      1405474.601071594,
+      430375.6103613822,
+      1437412.7052950163
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 6.104863162299722,
+    "intersection_density": 46.23046875,
+    "grid_entropy": 2.598952041541506,
+    "osm_completeness": 0.6428101289888523
+  },
+  {
+    "tile_id": "chennai_00256_00192",
+    "city": "chennai",
+    "region": "south_asia",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      414378.46861496713,
+      1405474.601071594,
+      446372.75210779725,
+      1437412.7052950163
+    ],
+    "utm_crs": "EPSG:32644",
+    "road_density": 1.5530628086396412,
+    "intersection_density": 11.505859375,
+    "grid_entropy": 2.5384946453056196,
+    "osm_completeness": 0.16352938269190703
+  }
+]

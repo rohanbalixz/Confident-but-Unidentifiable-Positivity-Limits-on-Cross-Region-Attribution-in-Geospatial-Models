@@ -1,0 +1,524 @@
+[
+  {
+    "tile_id": "pearl_river_delta_00000_00000",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 0,
+    "j": 0,
+    "bbox_utm": [
+      731797.9589149278,
+      2548476.28825562,
+      763766.1144873747,
+      2580462.530226437
+    ],
+    "utm_crs": "EPSG:32649",
+    "builtup_frac": 0.14287737011909485,
+    "fragmentation": 0.51318359375,
+    "compactness": 0.8830639622672894,
+    "contiguity": 0.13938461538461538
+  },
+  {
+    "tile_id": "pearl_river_delta_00000_00064",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 0,
+    "j": 64,
+    "bbox_utm": [
+      747782.0367011513,
+      2548476.28825562,
+      779750.1922735982,
+      2580462.530226437
+    ],
+    "utm_crs": "EPSG:32649",
+    "builtup_frac": 0.114505335688591,
+    "fragmentation": 0.393310546875,
+    "compactness": 0.8787828317297365,
+    "contiguity": 0.11287313432835822
+  },
+  {
+    "tile_id": "pearl_river_delta_00000_00128",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 0,
+    "j": 128,
+    "bbox_utm": [
+      763766.1144873747,
+      2548476.28825562,
+      795734.2700598215,
+      2580462.530226437
+    ],
+    "utm_crs": "EPSG:32649",
+    "builtup_frac": 0.1282905638217926,
+    "fragmentation": 0.437744140625,
+    "compactness": 0.819201479959493,
+    "contiguity": 0.20477568740955138
+  },
+  {
+    "tile_id": "pearl_river_delta_00000_00192",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 0,
+    "j": 192,
+    "bbox_utm": [
+      779750.1922735982,
+      2548476.28825562,
+      811718.347846045,
+      2580462.530226437
+    ],
+    "utm_crs": "EPSG:32649",
+    "builtup_frac": 0.11394846439361572,
+    "fragmentation": 0.373046875,
+    "compactness": 0.8364848714470623,
+    "contiguity": 0.23563696919233973
+  },
+  {
+    "tile_id": "pearl_river_delta_00000_00256",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 0,
+    "j": 256,
+    "bbox_utm": [
+      795734.2700598215,
+      2548476.28825562,
+      827702.4256322684,
+      2580462.530226437
+    ],
+    "utm_crs": "EPSG:32649",
+    "builtup_frac": 0.07437561452388763,
+    "fragmentation": 0.2138671875,
+    "compactness": 0.8542546599980876,
+    "contiguity": 0.12366912366912367
+  },
+  {
+    "tile_id": "pearl_river_delta_00064_00000",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 64,
+    "j": 0,
+    "bbox_utm": [
+      731797.9589149278,
+      2532483.1672702115,
+      763766.1144873747,
+      2564469.4092410286
+    ],
+    "utm_crs": "EPSG:32649",
+    "builtup_frac": 0.16443592309951782,
+    "fragmentation": 0.589111328125,
+    "compactness": 0.8914809845664502,
+    "contiguity": 0.12424075096631695
+  },
+  {
+    "tile_id": "pearl_river_delta_00064_00064",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      747782.0367011513,
+      2532483.1672702115,
+      779750.1922735982,
+      2564469.4092410286
+    ],
+    "utm_crs": "EPSG:32649",
+    "builtup_frac": 0.1495632529258728,
+    "fragmentation": 0.54443359375,
+    "compactness": 0.8709502378625298,
+    "contiguity": 0.15098537825810554
+  },
+  {
+    "tile_id": "pearl_river_delta_00064_00128",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      763766.1144873747,
+      2532483.1672702115,
+      795734.2700598215,
+      2564469.4092410286
+    ],
+    "utm_crs": "EPSG:32649",
+    "builtup_frac": 0.1729542315006256,
+    "fragmentation": 0.652099609375,
+    "compactness": 0.7959997891420055,
+    "contiguity": 0.1608341323106424
+  },
+  {
+    "tile_id": "pearl_river_delta_00064_00192",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      779750.1922735982,
+      2532483.1672702115,
+      811718.347846045,
+      2564469.4092410286
+    ],
+    "utm_crs": "EPSG:32649",
+    "builtup_frac": 0.17497722804546356,
+    "fragmentation": 0.6513671875,
+    "compactness": 0.7790872890791509,
+    "contiguity": 0.15051258154706432
+  },
+  {
+    "tile_id": "pearl_river_delta_00064_00256",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 64,
+    "j": 256,
+    "bbox_utm": [
+      795734.2700598215,
+      2532483.1672702115,
+      827702.4256322684,
+      2564469.4092410286
+    ],
+    "utm_crs": "EPSG:32649",
+    "builtup_frac": 0.1286626160144806,
+    "fragmentation": 0.451416015625,
+    "compactness": 0.8203422653167498,
+    "contiguity": 0.2307142857142857
+  },
+  {
+    "tile_id": "pearl_river_delta_00128_00000",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 128,
+    "j": 0,
+    "bbox_utm": [
+      731797.9589149278,
+      2516490.046284803,
+      763766.1144873747,
+      2548476.28825562
+    ],
+    "utm_crs": "EPSG:32649",
+    "builtup_frac": 0.12176549434661865,
+    "fragmentation": 0.366455078125,
+    "compactness": 0.8945994303284606,
+    "contiguity": 0.1302367941712204
+  },
+  {
+    "tile_id": "pearl_river_delta_00128_00064",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      747782.0367011513,
+      2516490.046284803,
+      779750.1922735982,
+      2548476.28825562
+    ],
+    "utm_crs": "EPSG:32649",
+    "builtup_frac": 0.1096954420208931,
+    "fragmentation": 0.340576171875,
+    "compactness": 0.8910712913427394,
+    "contiguity": 0.2738979692917286
+  },
+  {
+    "tile_id": "pearl_river_delta_00128_00128",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      763766.1144873747,
+      2516490.046284803,
+      795734.2700598215,
+      2548476.28825562
+    ],
+    "utm_crs": "EPSG:32649",
+    "builtup_frac": 0.1498398780822754,
+    "fragmentation": 0.56298828125,
+    "compactness": 0.8059903239584992,
+    "contiguity": 0.15420179494152841
+  },
+  {
+    "tile_id": "pearl_river_delta_00128_00192",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      779750.1922735982,
+      2516490.046284803,
+      811718.347846045,
+      2548476.28825562
+    ],
+    "utm_crs": "EPSG:32649",
+    "builtup_frac": 0.15233375132083893,
+    "fragmentation": 0.589111328125,
+    "compactness": 0.7696939321075105,
+    "contiguity": 0.16722754336008283
+  },
+  {
+    "tile_id": "pearl_river_delta_00128_00256",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 128,
+    "j": 256,
+    "bbox_utm": [
+      795734.2700598215,
+      2516490.046284803,
+      827702.4256322684,
+      2548476.28825562
+    ],
+    "utm_crs": "EPSG:32649",
+    "builtup_frac": 0.13407045602798462,
+    "fragmentation": 0.51513671875,
+    "compactness": 0.8200618333365778,
+    "contiguity": 0.20758354755784061
+  },
+  {
+    "tile_id": "pearl_river_delta_00192_00000",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 192,
+    "j": 0,
+    "bbox_utm": [
+      731797.9589149278,
+      2500496.925299395,
+      763766.1144873747,
+      2532483.1672702115
+    ],
+    "utm_crs": "EPSG:32649",
+    "builtup_frac": 0.11235850304365158,
+    "fragmentation": 0.305908203125,
+    "compactness": 0.88609446550323,
+    "contiguity": 0.17426545086119555
+  },
+  {
+    "tile_id": "pearl_river_delta_00192_00064",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      747782.0367011513,
+      2500496.925299395,
+      779750.1922735982,
+      2532483.1672702115
+    ],
+    "utm_crs": "EPSG:32649",
+    "builtup_frac": 0.07029633224010468,
+    "fragmentation": 0.193359375,
+    "compactness": 0.8892878862324458,
+    "contiguity": 0.13102119460500963
+  },
+  {
+    "tile_id": "pearl_river_delta_00192_00128",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      763766.1144873747,
+      2500496.925299395,
+      795734.2700598215,
+      2532483.1672702115
+    ],
+    "utm_crs": "EPSG:32649",
+    "builtup_frac": 0.10755684971809387,
+    "fragmentation": 0.41748046875,
+    "compactness": 0.7923848873847283,
+    "contiguity": 0.3407917383820998
+  },
+  {
+    "tile_id": "pearl_river_delta_00192_00192",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      779750.1922735982,
+      2500496.925299395,
+      811718.347846045,
+      2532483.1672702115
+    ],
+    "utm_crs": "EPSG:32649",
+    "builtup_frac": 0.12488079071044922,
+    "fragmentation": 0.49462890625,
+    "compactness": 0.806351562488575,
+    "contiguity": 0.29676258992805754
+  },
+  {
+    "tile_id": "pearl_river_delta_00192_00256",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 192,
+    "j": 256,
+    "bbox_utm": [
+      795734.2700598215,
+      2500496.925299395,
+      827702.4256322684,
+      2532483.1672702115
+    ],
+    "utm_crs": "EPSG:32649",
+    "builtup_frac": 0.142217755317688,
+    "fragmentation": 0.563720703125,
+    "compactness": 0.8348567810707269,
+    "contiguity": 0.17571135230272808
+  },
+  {
+    "tile_id": "pearl_river_delta_00256_00000",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 256,
+    "j": 0,
+    "bbox_utm": [
+      731797.9589149278,
+      2484503.804313986,
+      763766.1144873747,
+      2516490.046284803
+    ],
+    "utm_crs": "EPSG:32649",
+    "builtup_frac": 0.11977279186248779,
+    "fragmentation": 0.375244140625,
+    "compactness": 0.8645757927307316,
+    "contiguity": 0.2226999140154772
+  },
+  {
+    "tile_id": "pearl_river_delta_00256_00064",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      747782.0367011513,
+      2484503.804313986,
+      779750.1922735982,
+      2516490.046284803
+    ],
+    "utm_crs": "EPSG:32649",
+    "builtup_frac": 0.04254218563437462,
+    "fragmentation": 0.09716796875,
+    "compactness": 0.9536069493589201,
+    "contiguity": 0.1638655462184874
+  },
+  {
+    "tile_id": "pearl_river_delta_00256_00128",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      763766.1144873747,
+      2484503.804313986,
+      795734.2700598215,
+      2516490.046284803
+    ],
+    "utm_crs": "EPSG:32649",
+    "builtup_frac": 0.037069953978061676,
+    "fragmentation": 0.14501953125,
+    "compactness": 0.7984163224358719,
+    "contiguity": 0.5742574257425742
+  },
+  {
+    "tile_id": "pearl_river_delta_00256_00192",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      779750.1922735982,
+      2484503.804313986,
+      811718.347846045,
+      2516490.046284803
+    ],
+    "utm_crs": "EPSG:32649",
+    "builtup_frac": 0.09396590292453766,
+    "fragmentation": 0.368408203125,
+    "compactness": 0.8112824937630363,
+    "contiguity": 0.24903392013739803
+  },
+  {
+    "tile_id": "pearl_river_delta_00256_00256",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 256,
+    "j": 256,
+    "bbox_utm": [
+      795734.2700598215,
+      2484503.804313986,
+      827702.4256322684,
+      2516490.046284803
+    ],
+    "utm_crs": "EPSG:32649",
+    "builtup_frac": 0.14201991260051727,
+    "fragmentation": 0.53759765625,
+    "compactness": 0.8339156031711025,
+    "contiguity": 0.18907828282828282
+  },
+  {
+    "tile_id": "pearl_river_delta_00320_00000",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 320,
+    "j": 0,
+    "bbox_utm": [
+      731797.9589149278,
+      2468510.683328578,
+      763766.1144873747,
+      2500496.925299395
+    ],
+    "utm_crs": "EPSG:32649",
+    "builtup_frac": 0.08803507685661316,
+    "fragmentation": 0.283203125,
+    "compactness": 0.8718811953718487,
+    "contiguity": 0.32213930348258707
+  },
+  {
+    "tile_id": "pearl_river_delta_00320_00064",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 320,
+    "j": 64,
+    "bbox_utm": [
+      747782.0367011513,
+      2468510.683328578,
+      779750.1922735982,
+      2500496.925299395
+    ],
+    "utm_crs": "EPSG:32649",
+    "builtup_frac": 0.04060347378253937,
+    "fragmentation": 0.106689453125,
+    "compactness": 0.9387497731375595,
+    "contiguity": 0.1564748201438849
+  },
+  {
+    "tile_id": "pearl_river_delta_00320_00192",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 320,
+    "j": 192,
+    "bbox_utm": [
+      779750.1922735982,
+      2468510.683328578,
+      811718.347846045,
+      2500496.925299395
+    ],
+    "utm_crs": "EPSG:32649",
+    "builtup_frac": 0.0469193309545517,
+    "fragmentation": 0.16796875,
+    "compactness": 0.8379484943221366,
+    "contiguity": 0.20613107822410148
+  },
+  {
+    "tile_id": "pearl_river_delta_00320_00256",
+    "city": "pearl_river_delta",
+    "region": "east_asia",
+    "i": 320,
+    "j": 256,
+    "bbox_utm": [
+      795734.2700598215,
+      2468510.683328578,
+      827702.4256322684,
+      2500496.925299395
+    ],
+    "utm_crs": "EPSG:32649",
+    "builtup_frac": 0.08992378413677216,
+    "fragmentation": 0.31396484375,
+    "compactness": 0.8025470666893192,
+    "contiguity": 0.14234663490172722
+  }
+]

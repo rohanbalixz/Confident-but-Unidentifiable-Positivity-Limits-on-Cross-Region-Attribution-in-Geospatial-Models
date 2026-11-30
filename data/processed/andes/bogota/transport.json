@@ -1,0 +1,308 @@
+[
+  {
+    "tile_id": "bogota_00000_00128",
+    "city": "bogota",
+    "region": "andes",
+    "i": 0,
+    "j": 128,
+    "bbox_utm": [
+      579102.2687255157,
+      540199.6651536301,
+      611036.9071214118,
+      572185.7654516404
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 0.0,
+    "intersection_density": 0.0,
+    "grid_entropy": 0.0,
+    "osm_completeness": 0.0
+  },
+  {
+    "tile_id": "bogota_00000_00192",
+    "city": "bogota",
+    "region": "andes",
+    "i": 0,
+    "j": 192,
+    "bbox_utm": [
+      595069.5879234637,
+      540199.6651536301,
+      627004.2263193598,
+      572185.7654516404
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 0.0,
+    "intersection_density": 0.0,
+    "grid_entropy": 0.0,
+    "osm_completeness": 0.0
+  },
+  {
+    "tile_id": "bogota_00000_00256",
+    "city": "bogota",
+    "region": "andes",
+    "i": 0,
+    "j": 256,
+    "bbox_utm": [
+      611036.9071214118,
+      540199.6651536301,
+      642971.5455173079,
+      572185.7654516404
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 0.0,
+    "intersection_density": 0.0,
+    "grid_entropy": 0.0,
+    "osm_completeness": 0.0
+  },
+  {
+    "tile_id": "bogota_00064_00000",
+    "city": "bogota",
+    "region": "andes",
+    "i": 64,
+    "j": 0,
+    "bbox_utm": [
+      547167.6303296195,
+      524206.6150046249,
+      579102.2687255157,
+      556192.7153026352
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 0.0,
+    "intersection_density": 0.0,
+    "grid_entropy": 0.0,
+    "osm_completeness": 0.0
+  },
+  {
+    "tile_id": "bogota_00064_00064",
+    "city": "bogota",
+    "region": "andes",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      563134.9495275676,
+      524206.6150046249,
+      595069.5879234637,
+      556192.7153026352
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 0.039798541897535754,
+    "intersection_density": 0.0478515625,
+    "grid_entropy": 2.471819411134222,
+    "osm_completeness": 0.008343628654236188
+  },
+  {
+    "tile_id": "bogota_00064_00128",
+    "city": "bogota",
+    "region": "andes",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      579102.2687255157,
+      524206.6150046249,
+      611036.9071214118,
+      556192.7153026352
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 0.5107271724234311,
+    "intersection_density": 2.9873046875,
+    "grid_entropy": 2.7658071389576855,
+    "osm_completeness": 0.10707221086893685
+  },
+  {
+    "tile_id": "bogota_00064_00192",
+    "city": "bogota",
+    "region": "andes",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      595069.5879234637,
+      524206.6150046249,
+      627004.2263193598,
+      556192.7153026352
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 0.47092863052589556,
+    "intersection_density": 2.939453125,
+    "grid_entropy": 2.75269883413931,
+    "osm_completeness": 0.0987285822147007
+  },
+  {
+    "tile_id": "bogota_00128_00000",
+    "city": "bogota",
+    "region": "andes",
+    "i": 128,
+    "j": 0,
+    "bbox_utm": [
+      547167.6303296195,
+      508213.56485561974,
+      579102.2687255157,
+      540199.6651536301
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 0.0,
+    "intersection_density": 0.0,
+    "grid_entropy": 0.0,
+    "osm_completeness": 0.0
+  },
+  {
+    "tile_id": "bogota_00128_00064",
+    "city": "bogota",
+    "region": "andes",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      563134.9495275676,
+      508213.56485561974,
+      595069.5879234637,
+      540199.6651536301
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 1.3402160464469701,
+    "intersection_density": 10.6591796875,
+    "grid_entropy": 2.704377704020506,
+    "osm_completeness": 0.2809717259690477
+  },
+  {
+    "tile_id": "bogota_00128_00128",
+    "city": "bogota",
+    "region": "andes",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      579102.2687255157,
+      508213.56485561974,
+      611036.9071214118,
+      540199.6651536301
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 5.15766005375739,
+    "intersection_density": 35.5693359375,
+    "grid_entropy": 2.842780326297021,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "bogota_00128_00192",
+    "city": "bogota",
+    "region": "andes",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      595069.5879234637,
+      508213.56485561974,
+      627004.2263193598,
+      540199.6651536301
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 3.8209041021169514,
+    "intersection_density": 24.91015625,
+    "grid_entropy": 2.8042160097341107,
+    "osm_completeness": 0.8010395213369752
+  },
+  {
+    "tile_id": "bogota_00192_00064",
+    "city": "bogota",
+    "region": "andes",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      563134.9495275676,
+      492220.51470661454,
+      595069.5879234637,
+      524206.6150046249
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 2.0897577017419566,
+    "intersection_density": 17.3330078125,
+    "grid_entropy": 2.813278049015098,
+    "osm_completeness": 0.43811057916532775
+  },
+  {
+    "tile_id": "bogota_00192_00128",
+    "city": "bogota",
+    "region": "andes",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      579102.2687255157,
+      492220.51470661454,
+      611036.9071214118,
+      524206.6150046249
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 6.59763834373382,
+    "intersection_density": 48.43359375,
+    "grid_entropy": 2.867752656166858,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "bogota_00192_00192",
+    "city": "bogota",
+    "region": "andes",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      595069.5879234637,
+      492220.51470661454,
+      627004.2263193598,
+      524206.6150046249
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 4.511446747399915,
+    "intersection_density": 31.1005859375,
+    "grid_entropy": 2.836112584019426,
+    "osm_completeness": 0.9458094331842164
+  },
+  {
+    "tile_id": "bogota_00256_00064",
+    "city": "bogota",
+    "region": "andes",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      563134.9495275676,
+      476227.4645576094,
+      595069.5879234637,
+      508213.56485561974
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 0.7893401971925132,
+    "intersection_density": 6.7216796875,
+    "grid_entropy": 2.8666369418653805,
+    "osm_completeness": 0.1654824818505144
+  },
+  {
+    "tile_id": "bogota_00256_00128",
+    "city": "bogota",
+    "region": "andes",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      579102.2687255157,
+      476227.4645576094,
+      611036.9071214118,
+      508213.56485561974
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 1.9507054624000033,
+    "intersection_density": 15.8515625,
+    "grid_entropy": 2.8842999673143104,
+    "osm_completeness": 0.4089587511512198
+  },
+  {
+    "tile_id": "bogota_00256_00192",
+    "city": "bogota",
+    "region": "andes",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      595069.5879234637,
+      476227.4645576094,
+      627004.2263193598,
+      508213.56485561974
+    ],
+    "utm_crs": "EPSG:32618",
+    "road_density": 1.161471275808873,
+    "intersection_density": 9.1298828125,
+    "grid_entropy": 2.8760339781580044,
+    "osm_completeness": 0.24349849406194493
+  }
+]

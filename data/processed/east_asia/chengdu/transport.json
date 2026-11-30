@@ -1,0 +1,452 @@
+[
+  {
+    "tile_id": "chengdu_00000_00000",
+    "city": "chengdu",
+    "region": "east_asia",
+    "i": 0,
+    "j": 0,
+    "bbox_utm": [
+      362169.52943787933,
+      3405501.496840497,
+      394106.81602569204,
+      3437439.174869556
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 5.22956164733908,
+    "intersection_density": 11.2900390625,
+    "grid_entropy": 2.8869536475711013,
+    "osm_completeness": 0.7193591193355708
+  },
+  {
+    "tile_id": "chengdu_00000_00064",
+    "city": "chengdu",
+    "region": "east_asia",
+    "i": 0,
+    "j": 64,
+    "bbox_utm": [
+      378138.1727317857,
+      3405501.496840497,
+      410075.45931959833,
+      3437439.174869556
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 5.3351897262723265,
+    "intersection_density": 11.1123046875,
+    "grid_entropy": 2.8750763852181462,
+    "osm_completeness": 0.733888926413606
+  },
+  {
+    "tile_id": "chengdu_00000_00128",
+    "city": "chengdu",
+    "region": "east_asia",
+    "i": 0,
+    "j": 128,
+    "bbox_utm": [
+      394106.81602569204,
+      3405501.496840497,
+      426044.1026135047,
+      3437439.174869556
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 5.5053342804283565,
+    "intersection_density": 11.5634765625,
+    "grid_entropy": 2.8572482900313756,
+    "osm_completeness": 0.7572933807237875
+  },
+  {
+    "tile_id": "chengdu_00000_00192",
+    "city": "chengdu",
+    "region": "east_asia",
+    "i": 0,
+    "j": 192,
+    "bbox_utm": [
+      410075.45931959833,
+      3405501.496840497,
+      442012.74590741104,
+      3437439.174869556
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 5.2718083923191745,
+    "intersection_density": 10.3232421875,
+    "grid_entropy": 2.867904420120141,
+    "osm_completeness": 0.7251704250076512
+  },
+  {
+    "tile_id": "chengdu_00000_00256",
+    "city": "chengdu",
+    "region": "east_asia",
+    "i": 0,
+    "j": 256,
+    "bbox_utm": [
+      426044.1026135047,
+      3405501.496840497,
+      457981.3892013174,
+      3437439.174869556
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 3.8669563275715544,
+    "intersection_density": 6.5673828125,
+    "grid_entropy": 2.8830961062082032,
+    "osm_completeness": 0.5319241813941317
+  },
+  {
+    "tile_id": "chengdu_00064_00000",
+    "city": "chengdu",
+    "region": "east_asia",
+    "i": 64,
+    "j": 0,
+    "bbox_utm": [
+      362169.52943787933,
+      3389532.6578259673,
+      394106.81602569204,
+      3421470.3358550263
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 5.741469582270686,
+    "intersection_density": 12.7109375,
+    "grid_entropy": 2.8717394526036286,
+    "osm_completeness": 0.78977527772251
+  },
+  {
+    "tile_id": "chengdu_00064_00064",
+    "city": "chengdu",
+    "region": "east_asia",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      378138.1727317857,
+      3389532.6578259673,
+      410075.45931959833,
+      3421470.3358550263
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 6.7640010620327615,
+    "intersection_density": 16.2666015625,
+    "grid_entropy": 2.87439389911871,
+    "osm_completeness": 0.9304309185540544
+  },
+  {
+    "tile_id": "chengdu_00064_00128",
+    "city": "chengdu",
+    "region": "east_asia",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      394106.81602569204,
+      3389532.6578259673,
+      426044.1026135047,
+      3421470.3358550263
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 7.323703351604745,
+    "intersection_density": 18.3486328125,
+    "grid_entropy": 2.8722526100396992,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "chengdu_00064_00192",
+    "city": "chengdu",
+    "region": "east_asia",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      410075.45931959833,
+      3389532.6578259673,
+      442012.74590741104,
+      3421470.3358550263
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 5.833236436463406,
+    "intersection_density": 12.3994140625,
+    "grid_entropy": 2.871725968842853,
+    "osm_completeness": 0.8023983860952472
+  },
+  {
+    "tile_id": "chengdu_00064_00256",
+    "city": "chengdu",
+    "region": "east_asia",
+    "i": 64,
+    "j": 256,
+    "bbox_utm": [
+      426044.1026135047,
+      3389532.6578259673,
+      457981.3892013174,
+      3421470.3358550263
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 3.434405556701965,
+    "intersection_density": 4.962890625,
+    "grid_entropy": 2.887528128902897,
+    "osm_completeness": 0.4724241003961392
+  },
+  {
+    "tile_id": "chengdu_00128_00000",
+    "city": "chengdu",
+    "region": "east_asia",
+    "i": 128,
+    "j": 0,
+    "bbox_utm": [
+      362169.52943787933,
+      3373563.8188114376,
+      394106.81602569204,
+      3405501.496840497
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 5.609725884130363,
+    "intersection_density": 12.197265625,
+    "grid_entropy": 2.84831338645005,
+    "osm_completeness": 0.7716531028514181
+  },
+  {
+    "tile_id": "chengdu_00128_00064",
+    "city": "chengdu",
+    "region": "east_asia",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      378138.1727317857,
+      3373563.8188114376,
+      410075.45931959833,
+      3405501.496840497
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 7.3529941800263865,
+    "intersection_density": 18.9287109375,
+    "grid_entropy": 2.881333127364278,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "chengdu_00128_00128",
+    "city": "chengdu",
+    "region": "east_asia",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      394106.81602569204,
+      3373563.8188114376,
+      426044.1026135047,
+      3405501.496840497
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 8.661078179700556,
+    "intersection_density": 23.8134765625,
+    "grid_entropy": 2.870400266151299,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "chengdu_00128_00192",
+    "city": "chengdu",
+    "region": "east_asia",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      410075.45931959833,
+      3373563.8188114376,
+      442012.74590741104,
+      3405501.496840497
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 6.372402212027827,
+    "intersection_density": 14.7392578125,
+    "grid_entropy": 2.87400940995076,
+    "osm_completeness": 0.8765640320214695
+  },
+  {
+    "tile_id": "chengdu_00128_00256",
+    "city": "chengdu",
+    "region": "east_asia",
+    "i": 128,
+    "j": 256,
+    "bbox_utm": [
+      426044.1026135047,
+      3373563.8188114376,
+      457981.3892013174,
+      3405501.496840497
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 3.2198340274191475,
+    "intersection_density": 4.56640625,
+    "grid_entropy": 2.8884167807768164,
+    "osm_completeness": 0.44290843603487995
+  },
+  {
+    "tile_id": "chengdu_00192_00000",
+    "city": "chengdu",
+    "region": "east_asia",
+    "i": 192,
+    "j": 0,
+    "bbox_utm": [
+      362169.52943787933,
+      3357594.9797969083,
+      394106.81602569204,
+      3389532.6578259673
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 5.179819655072869,
+    "intersection_density": 10.921875,
+    "grid_entropy": 2.8732254197722753,
+    "osm_completeness": 0.7125167952243664
+  },
+  {
+    "tile_id": "chengdu_00192_00064",
+    "city": "chengdu",
+    "region": "east_asia",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      378138.1727317857,
+      3357594.9797969083,
+      410075.45931959833,
+      3389532.6578259673
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 6.215566096449706,
+    "intersection_density": 14.6904296875,
+    "grid_entropy": 2.8756143005748647,
+    "osm_completeness": 0.8549902372006941
+  },
+  {
+    "tile_id": "chengdu_00192_00128",
+    "city": "chengdu",
+    "region": "east_asia",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      394106.81602569204,
+      3357594.9797969083,
+      426044.1026135047,
+      3389532.6578259673
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 7.188822368994398,
+    "intersection_density": 18.1806640625,
+    "grid_entropy": 2.8692435607328037,
+    "osm_completeness": 0.9888677631424347
+  },
+  {
+    "tile_id": "chengdu_00192_00192",
+    "city": "chengdu",
+    "region": "east_asia",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      410075.45931959833,
+      3357594.9797969083,
+      442012.74590741104,
+      3389532.6578259673
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 5.499557276307748,
+    "intersection_density": 11.615234375,
+    "grid_entropy": 2.881137215715204,
+    "osm_completeness": 0.756498717446663
+  },
+  {
+    "tile_id": "chengdu_00192_00256",
+    "city": "chengdu",
+    "region": "east_asia",
+    "i": 192,
+    "j": 256,
+    "bbox_utm": [
+      426044.1026135047,
+      3357594.9797969083,
+      457981.3892013174,
+      3389532.6578259673
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 3.3169851303258473,
+    "intersection_density": 4.6875,
+    "grid_entropy": 2.88801820920935,
+    "osm_completeness": 0.456272181706566
+  },
+  {
+    "tile_id": "chengdu_00256_00000",
+    "city": "chengdu",
+    "region": "east_asia",
+    "i": 256,
+    "j": 0,
+    "bbox_utm": [
+      362169.52943787933,
+      3341626.1407823786,
+      394106.81602569204,
+      3373563.8188114376
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 3.616932059281408,
+    "intersection_density": 6.7431640625,
+    "grid_entropy": 2.884849025458936,
+    "osm_completeness": 0.4975317696436677
+  },
+  {
+    "tile_id": "chengdu_00256_00064",
+    "city": "chengdu",
+    "region": "east_asia",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      378138.1727317857,
+      3341626.1407823786,
+      410075.45931959833,
+      3373563.8188114376
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 4.270302370171991,
+    "intersection_density": 8.5068359375,
+    "grid_entropy": 2.878117772272198,
+    "osm_completeness": 0.5874069682047954
+  },
+  {
+    "tile_id": "chengdu_00256_00128",
+    "city": "chengdu",
+    "region": "east_asia",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      394106.81602569204,
+      3341626.1407823786,
+      426044.1026135047,
+      3373563.8188114376
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 4.540323962025618,
+    "intersection_density": 9.099609375,
+    "grid_entropy": 2.878666293681648,
+    "osm_completeness": 0.6245501376741236
+  },
+  {
+    "tile_id": "chengdu_00256_00192",
+    "city": "chengdu",
+    "region": "east_asia",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      410075.45931959833,
+      3341626.1407823786,
+      442012.74590741104,
+      3373563.8188114376
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 3.7577833176276894,
+    "intersection_density": 6.4296875,
+    "grid_entropy": 2.8836251444106735,
+    "osm_completeness": 0.5169067467438695
+  },
+  {
+    "tile_id": "chengdu_00256_00256",
+    "city": "chengdu",
+    "region": "east_asia",
+    "i": 256,
+    "j": 256,
+    "bbox_utm": [
+      426044.1026135047,
+      3341626.1407823786,
+      457981.3892013174,
+      3373563.8188114376
+    ],
+    "utm_crs": "EPSG:32648",
+    "road_density": 2.9497432160421417,
+    "intersection_density": 3.876953125,
+    "grid_entropy": 2.888019315777203,
+    "osm_completeness": 0.405755744984445
+  }
+]

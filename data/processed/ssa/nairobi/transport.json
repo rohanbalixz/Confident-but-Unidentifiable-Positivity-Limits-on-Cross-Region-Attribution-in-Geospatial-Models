@@ -1,0 +1,398 @@
+[
+  {
+    "tile_id": "nairobi_00000_00000",
+    "city": "nairobi",
+    "region": "ssa",
+    "i": 0,
+    "j": 0,
+    "bbox_utm": [
+      205156.2479687137,
+      9882316.05841869,
+      237150.8415072192,
+      9914303.394110251
+    ],
+    "utm_crs": "EPSG:32737",
+    "road_density": 2.0213829572281448,
+    "intersection_density": 4.4580078125,
+    "grid_entropy": 2.8756533165103852,
+    "osm_completeness": 0.337962213107127
+  },
+  {
+    "tile_id": "nairobi_00000_00064",
+    "city": "nairobi",
+    "region": "ssa",
+    "i": 0,
+    "j": 64,
+    "bbox_utm": [
+      221153.54473796644,
+      9882316.05841869,
+      253148.13827647193,
+      9914303.394110251
+    ],
+    "utm_crs": "EPSG:32737",
+    "road_density": 2.39699297462041,
+    "intersection_density": 4.609375,
+    "grid_entropy": 2.86276763849217,
+    "osm_completeness": 0.40076178915439303
+  },
+  {
+    "tile_id": "nairobi_00000_00128",
+    "city": "nairobi",
+    "region": "ssa",
+    "i": 0,
+    "j": 128,
+    "bbox_utm": [
+      237150.8415072192,
+      9882316.05841869,
+      269145.4350457247,
+      9914303.394110251
+    ],
+    "utm_crs": "EPSG:32737",
+    "road_density": 2.520995119560301,
+    "intersection_density": 3.55859375,
+    "grid_entropy": 2.770617647603319,
+    "osm_completeness": 0.4214941492369097
+  },
+  {
+    "tile_id": "nairobi_00000_00192",
+    "city": "nairobi",
+    "region": "ssa",
+    "i": 0,
+    "j": 192,
+    "bbox_utm": [
+      253148.13827647193,
+      9882316.05841869,
+      285142.7318149774,
+      9914303.394110251
+    ],
+    "utm_crs": "EPSG:32737",
+    "road_density": 3.4892855082455707,
+    "intersection_density": 5.6943359375,
+    "grid_entropy": 2.788499065527066,
+    "osm_completeness": 0.5833860666097438
+  },
+  {
+    "tile_id": "nairobi_00000_00256",
+    "city": "nairobi",
+    "region": "ssa",
+    "i": 0,
+    "j": 256,
+    "bbox_utm": [
+      269145.4350457247,
+      9882316.05841869,
+      301140.02858423017,
+      9914303.394110251
+    ],
+    "utm_crs": "EPSG:32737",
+    "road_density": 3.6385391897913695,
+    "intersection_density": 7.515625,
+    "grid_entropy": 2.8659512203715773,
+    "osm_completeness": 0.6083403209974301
+  },
+  {
+    "tile_id": "nairobi_00064_00000",
+    "city": "nairobi",
+    "region": "ssa",
+    "i": 64,
+    "j": 0,
+    "bbox_utm": [
+      205156.2479687137,
+      9866322.390572907,
+      237150.8415072192,
+      9898309.72626447
+    ],
+    "utm_crs": "EPSG:32737",
+    "road_density": 1.3825324806377546,
+    "intersection_density": 3.5205078125,
+    "grid_entropy": 2.8396992608394513,
+    "osm_completeness": 0.23115052750298118
+  },
+  {
+    "tile_id": "nairobi_00064_00064",
+    "city": "nairobi",
+    "region": "ssa",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      221153.54473796644,
+      9866322.390572907,
+      253148.13827647193,
+      9898309.72626447
+    ],
+    "utm_crs": "EPSG:32737",
+    "road_density": 3.258821992347221,
+    "intersection_density": 9.2763671875,
+    "grid_entropy": 2.8783393114580362,
+    "osm_completeness": 0.5448540508949874
+  },
+  {
+    "tile_id": "nairobi_00064_00128",
+    "city": "nairobi",
+    "region": "ssa",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      237150.8415072192,
+      9866322.390572907,
+      269145.4350457247,
+      9898309.72626447
+    ],
+    "utm_crs": "EPSG:32737",
+    "road_density": 4.171632409008909,
+    "intersection_density": 12.26953125,
+    "grid_entropy": 2.8436210707435943,
+    "osm_completeness": 0.6974700742264853
+  },
+  {
+    "tile_id": "nairobi_00064_00192",
+    "city": "nairobi",
+    "region": "ssa",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      253148.13827647193,
+      9866322.390572907,
+      285142.7318149774,
+      9898309.72626447
+    ],
+    "utm_crs": "EPSG:32737",
+    "road_density": 4.683648039172428,
+    "intersection_density": 16.6484375,
+    "grid_entropy": 2.83316483226542,
+    "osm_completeness": 0.7830757903015776
+  },
+  {
+    "tile_id": "nairobi_00064_00256",
+    "city": "nairobi",
+    "region": "ssa",
+    "i": 64,
+    "j": 256,
+    "bbox_utm": [
+      269145.4350457247,
+      9866322.390572907,
+      301140.02858423017,
+      9898309.72626447
+    ],
+    "utm_crs": "EPSG:32737",
+    "road_density": 4.295556796701406,
+    "intersection_density": 15.1123046875,
+    "grid_entropy": 2.860080046490919,
+    "osm_completeness": 0.7181894337979803
+  },
+  {
+    "tile_id": "nairobi_00128_00064",
+    "city": "nairobi",
+    "region": "ssa",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      221153.54473796644,
+      9850328.722727127,
+      253148.13827647193,
+      9882316.05841869
+    ],
+    "utm_crs": "EPSG:32737",
+    "road_density": 4.541701699805173,
+    "intersection_density": 17.546875,
+    "grid_entropy": 2.8749964886768917,
+    "osm_completeness": 0.7593432764681791
+  },
+  {
+    "tile_id": "nairobi_00128_00128",
+    "city": "nairobi",
+    "region": "ssa",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      237150.8415072192,
+      9850328.722727127,
+      269145.4350457247,
+      9882316.05841869
+    ],
+    "utm_crs": "EPSG:32737",
+    "road_density": 7.1116930347637455,
+    "intersection_density": 33.392578125,
+    "grid_entropy": 2.8838060420200518,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "nairobi_00128_00192",
+    "city": "nairobi",
+    "region": "ssa",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      253148.13827647193,
+      9850328.722727127,
+      285142.7318149774,
+      9882316.05841869
+    ],
+    "utm_crs": "EPSG:32737",
+    "road_density": 7.234918897277404,
+    "intersection_density": 37.1171875,
+    "grid_entropy": 2.883812654546145,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "nairobi_00128_00256",
+    "city": "nairobi",
+    "region": "ssa",
+    "i": 128,
+    "j": 256,
+    "bbox_utm": [
+      269145.4350457247,
+      9850328.722727127,
+      301140.02858423017,
+      9882316.05841869
+    ],
+    "utm_crs": "EPSG:32737",
+    "road_density": 5.096884278109677,
+    "intersection_density": 22.228515625,
+    "grid_entropy": 2.882438621454117,
+    "osm_completeness": 0.852166228285089
+  },
+  {
+    "tile_id": "nairobi_00192_00064",
+    "city": "nairobi",
+    "region": "ssa",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      221153.54473796644,
+      9834335.054881345,
+      253148.13827647193,
+      9866322.390572907
+    ],
+    "utm_crs": "EPSG:32737",
+    "road_density": 3.8395096274617004,
+    "intersection_density": 14.7763671875,
+    "grid_entropy": 2.8662680434421777,
+    "osm_completeness": 0.6419412839625626
+  },
+  {
+    "tile_id": "nairobi_00192_00128",
+    "city": "nairobi",
+    "region": "ssa",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      237150.8415072192,
+      9834335.054881345,
+      269145.4350457247,
+      9866322.390572907
+    ],
+    "utm_crs": "EPSG:32737",
+    "road_density": 5.9976727552963744,
+    "intersection_density": 28.0068359375,
+    "grid_entropy": 2.885603026695766,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "nairobi_00192_00192",
+    "city": "nairobi",
+    "region": "ssa",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      253148.13827647193,
+      9834335.054881345,
+      285142.7318149774,
+      9866322.390572907
+    ],
+    "utm_crs": "EPSG:32737",
+    "road_density": 5.8318612998493755,
+    "intersection_density": 29.1533203125,
+    "grid_entropy": 2.880961830729209,
+    "osm_completeness": 0.9750496532005977
+  },
+  {
+    "tile_id": "nairobi_00192_00256",
+    "city": "nairobi",
+    "region": "ssa",
+    "i": 192,
+    "j": 256,
+    "bbox_utm": [
+      269145.4350457247,
+      9834335.054881345,
+      301140.02858423017,
+      9866322.390572907
+    ],
+    "utm_crs": "EPSG:32737",
+    "road_density": 4.205226422294447,
+    "intersection_density": 16.9951171875,
+    "grid_entropy": 2.875984470101627,
+    "osm_completeness": 0.7030867769084448
+  },
+  {
+    "tile_id": "nairobi_00256_00064",
+    "city": "nairobi",
+    "region": "ssa",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      221153.54473796644,
+      9818341.387035564,
+      253148.13827647193,
+      9850328.722727127
+    ],
+    "utm_crs": "EPSG:32737",
+    "road_density": 1.5729950155704524,
+    "intersection_density": 4.3154296875,
+    "grid_entropy": 2.8462316851545792,
+    "osm_completeness": 0.26299463679937857
+  },
+  {
+    "tile_id": "nairobi_00256_00128",
+    "city": "nairobi",
+    "region": "ssa",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      237150.8415072192,
+      9818341.387035564,
+      269145.4350457247,
+      9850328.722727127
+    ],
+    "utm_crs": "EPSG:32737",
+    "road_density": 2.1662643176555805,
+    "intersection_density": 5.373046875,
+    "grid_entropy": 2.874856110026409,
+    "osm_completeness": 0.36218544356078175
+  },
+  {
+    "tile_id": "nairobi_00256_00192",
+    "city": "nairobi",
+    "region": "ssa",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      253148.13827647193,
+      9818341.387035564,
+      285142.7318149774,
+      9850328.722727127
+    ],
+    "utm_crs": "EPSG:32737",
+    "road_density": 2.4052393151788882,
+    "intersection_density": 7.2060546875,
+    "grid_entropy": 2.8793163877453085,
+    "osm_completeness": 0.40214052419082574
+  },
+  {
+    "tile_id": "nairobi_00256_00256",
+    "city": "nairobi",
+    "region": "ssa",
+    "i": 256,
+    "j": 256,
+    "bbox_utm": [
+      269145.4350457247,
+      9818341.387035564,
+      301140.02858423017,
+      9850328.722727127
+    ],
+    "utm_crs": "EPSG:32737",
+    "road_density": 2.460607713236674,
+    "intersection_density": 7.025390625,
+    "grid_entropy": 2.8774469967311322,
+    "osm_completeness": 0.4113977637835971
+  }
+]

@@ -1,0 +1,416 @@
+[
+  {
+    "tile_id": "lagos_00000_00000",
+    "city": "lagos",
+    "region": "ssa",
+    "i": 0,
+    "j": 0,
+    "bbox_utm": [
+      494466.7801890909,
+      744647.6615614337,
+      526455.427223425,
+      776618.9266346708
+    ],
+    "utm_crs": "EPSG:32631",
+    "road_density": 2.7909040055280805,
+    "intersection_density": 10.4658203125,
+    "grid_entropy": 2.8860910371748947,
+    "osm_completeness": 0.33048679364440336
+  },
+  {
+    "tile_id": "lagos_00000_00064",
+    "city": "lagos",
+    "region": "ssa",
+    "i": 0,
+    "j": 64,
+    "bbox_utm": [
+      510461.10370625794,
+      744647.6615614337,
+      542449.7507405921,
+      776618.9266346708
+    ],
+    "utm_crs": "EPSG:32631",
+    "road_density": 3.3715466566387944,
+    "intersection_density": 13.8125,
+    "grid_entropy": 2.8872677707111642,
+    "osm_completeness": 0.3992439875997206
+  },
+  {
+    "tile_id": "lagos_00000_00128",
+    "city": "lagos",
+    "region": "ssa",
+    "i": 0,
+    "j": 128,
+    "bbox_utm": [
+      526455.427223425,
+      744647.6615614337,
+      558444.0742577591,
+      776618.9266346708
+    ],
+    "utm_crs": "EPSG:32631",
+    "road_density": 3.214637211082118,
+    "intersection_density": 12.8984375,
+    "grid_entropy": 2.8864043802990254,
+    "osm_completeness": 0.38066344901729987
+  },
+  {
+    "tile_id": "lagos_00000_00192",
+    "city": "lagos",
+    "region": "ssa",
+    "i": 0,
+    "j": 192,
+    "bbox_utm": [
+      542449.7507405921,
+      744647.6615614337,
+      574438.3977749263,
+      776618.9266346708
+    ],
+    "utm_crs": "EPSG:32631",
+    "road_density": 3.7154480567708976,
+    "intersection_density": 14.3427734375,
+    "grid_entropy": 2.886363943768617,
+    "osm_completeness": 0.4399673055047284
+  },
+  {
+    "tile_id": "lagos_00000_00256",
+    "city": "lagos",
+    "region": "ssa",
+    "i": 0,
+    "j": 256,
+    "bbox_utm": [
+      558444.0742577591,
+      744647.6615614337,
+      590432.7212920933,
+      776618.9266346708
+    ],
+    "utm_crs": "EPSG:32631",
+    "road_density": 2.4677417236499477,
+    "intersection_density": 8.8837890625,
+    "grid_entropy": 2.885060745422896,
+    "osm_completeness": 0.29221931251528993
+  },
+  {
+    "tile_id": "lagos_00064_00000",
+    "city": "lagos",
+    "region": "ssa",
+    "i": 64,
+    "j": 0,
+    "bbox_utm": [
+      494466.7801890909,
+      728662.0290248151,
+      526455.427223425,
+      760633.2940980522
+    ],
+    "utm_crs": "EPSG:32631",
+    "road_density": 5.765883241508406,
+    "intersection_density": 26.8994140625,
+    "grid_entropy": 2.8853346714303263,
+    "osm_completeness": 0.6827709807430493
+  },
+  {
+    "tile_id": "lagos_00064_00064",
+    "city": "lagos",
+    "region": "ssa",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      510461.10370625794,
+      728662.0290248151,
+      542449.7507405921,
+      760633.2940980522
+    ],
+    "utm_crs": "EPSG:32631",
+    "road_density": 8.55629241971287,
+    "intersection_density": 44.4375,
+    "grid_entropy": 2.88641406474338,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "lagos_00064_00128",
+    "city": "lagos",
+    "region": "ssa",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      526455.427223425,
+      728662.0290248151,
+      558444.0742577591,
+      760633.2940980522
+    ],
+    "utm_crs": "EPSG:32631",
+    "road_density": 7.99896845919213,
+    "intersection_density": 41.79296875,
+    "grid_entropy": 2.8841124271162215,
+    "osm_completeness": 0.9472032837048157
+  },
+  {
+    "tile_id": "lagos_00064_00192",
+    "city": "lagos",
+    "region": "ssa",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      542449.7507405921,
+      728662.0290248151,
+      574438.3977749263,
+      760633.2940980522
+    ],
+    "utm_crs": "EPSG:32631",
+    "road_density": 6.717995192335919,
+    "intersection_density": 32.37890625,
+    "grid_entropy": 2.8781082271918432,
+    "osm_completeness": 0.7955159641592612
+  },
+  {
+    "tile_id": "lagos_00064_00256",
+    "city": "lagos",
+    "region": "ssa",
+    "i": 64,
+    "j": 256,
+    "bbox_utm": [
+      558444.0742577591,
+      728662.0290248151,
+      590432.7212920933,
+      760633.2940980522
+    ],
+    "utm_crs": "EPSG:32631",
+    "road_density": 3.651467419045321,
+    "intersection_density": 15.9716796875,
+    "grid_entropy": 2.8790806934433033,
+    "osm_completeness": 0.43239099482712445
+  },
+  {
+    "tile_id": "lagos_00128_00000",
+    "city": "lagos",
+    "region": "ssa",
+    "i": 128,
+    "j": 0,
+    "bbox_utm": [
+      494466.7801890909,
+      712676.3964881964,
+      526455.427223425,
+      744647.6615614337
+    ],
+    "utm_crs": "EPSG:32631",
+    "road_density": 6.962917199137758,
+    "intersection_density": 33.4716796875,
+    "grid_entropy": 2.879217430247904,
+    "osm_completeness": 0.8245185699674737
+  },
+  {
+    "tile_id": "lagos_00128_00064",
+    "city": "lagos",
+    "region": "ssa",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      510461.10370625794,
+      712676.3964881964,
+      542449.7507405921,
+      744647.6615614337
+    ],
+    "utm_crs": "EPSG:32631",
+    "road_density": 10.9382345076484,
+    "intersection_density": 56.6025390625,
+    "grid_entropy": 2.8802142061790126,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "lagos_00128_00128",
+    "city": "lagos",
+    "region": "ssa",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      526455.427223425,
+      712676.3964881964,
+      558444.0742577591,
+      744647.6615614337
+    ],
+    "utm_crs": "EPSG:32631",
+    "road_density": 9.756310827760267,
+    "intersection_density": 51.3916015625,
+    "grid_entropy": 2.878564702719434,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "lagos_00128_00192",
+    "city": "lagos",
+    "region": "ssa",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      542449.7507405921,
+      712676.3964881964,
+      574438.3977749263,
+      744647.6615614337
+    ],
+    "utm_crs": "EPSG:32631",
+    "road_density": 6.412541083771068,
+    "intersection_density": 33.10546875,
+    "grid_entropy": 2.8634234568536607,
+    "osm_completeness": 0.7593454084020036
+  },
+  {
+    "tile_id": "lagos_00128_00256",
+    "city": "lagos",
+    "region": "ssa",
+    "i": 128,
+    "j": 256,
+    "bbox_utm": [
+      558444.0742577591,
+      712676.3964881964,
+      590432.7212920933,
+      744647.6615614337
+    ],
+    "utm_crs": "EPSG:32631",
+    "road_density": 4.126754780313666,
+    "intersection_density": 19.703125,
+    "grid_entropy": 2.852358533724352,
+    "osm_completeness": 0.4886724705690905
+  },
+  {
+    "tile_id": "lagos_00192_00000",
+    "city": "lagos",
+    "region": "ssa",
+    "i": 192,
+    "j": 0,
+    "bbox_utm": [
+      494466.7801890909,
+      696690.7639515778,
+      526455.427223425,
+      728662.0290248151
+    ],
+    "utm_crs": "EPSG:32631",
+    "road_density": 3.4849917319026273,
+    "intersection_density": 16.2939453125,
+    "grid_entropy": 2.8645445480947678,
+    "osm_completeness": 0.41267766324905486
+  },
+  {
+    "tile_id": "lagos_00192_00064",
+    "city": "lagos",
+    "region": "ssa",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      510461.10370625794,
+      696690.7639515778,
+      542449.7507405921,
+      728662.0290248151
+    ],
+    "utm_crs": "EPSG:32631",
+    "road_density": 5.413632961260577,
+    "intersection_density": 26.0966796875,
+    "grid_entropy": 2.8636194037700795,
+    "osm_completeness": 0.6410590245278371
+  },
+  {
+    "tile_id": "lagos_00192_00128",
+    "city": "lagos",
+    "region": "ssa",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      526455.427223425,
+      696690.7639515778,
+      558444.0742577591,
+      728662.0290248151
+    ],
+    "utm_crs": "EPSG:32631",
+    "road_density": 5.157457771011834,
+    "intersection_density": 25.0869140625,
+    "grid_entropy": 2.857161743786672,
+    "osm_completeness": 0.610723865357598
+  },
+  {
+    "tile_id": "lagos_00192_00192",
+    "city": "lagos",
+    "region": "ssa",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      542449.7507405921,
+      696690.7639515778,
+      574438.3977749263,
+      728662.0290248151
+    ],
+    "utm_crs": "EPSG:32631",
+    "road_density": 3.212410882796625,
+    "intersection_density": 15.9091796875,
+    "grid_entropy": 2.8217475407393233,
+    "osm_completeness": 0.38039981684105334
+  },
+  {
+    "tile_id": "lagos_00192_00256",
+    "city": "lagos",
+    "region": "ssa",
+    "i": 192,
+    "j": 256,
+    "bbox_utm": [
+      558444.0742577591,
+      696690.7639515778,
+      590432.7212920933,
+      728662.0290248151
+    ],
+    "utm_crs": "EPSG:32631",
+    "road_density": 2.1730108767408645,
+    "intersection_density": 10.01953125,
+    "grid_entropy": 2.7859624539802934,
+    "osm_completeness": 0.25731855907119144
+  },
+  {
+    "tile_id": "lagos_00256_00064",
+    "city": "lagos",
+    "region": "ssa",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      510461.10370625794,
+      680705.1314149593,
+      542449.7507405921,
+      712676.3964881964
+    ],
+    "utm_crs": "EPSG:32631",
+    "road_density": 0.32778485072438146,
+    "intersection_density": 1.3095703125,
+    "grid_entropy": 2.7430982112714513,
+    "osm_completeness": 0.03881486575910118
+  },
+  {
+    "tile_id": "lagos_00256_00128",
+    "city": "lagos",
+    "region": "ssa",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      526455.427223425,
+      680705.1314149593,
+      558444.0742577591,
+      712676.3964881964
+    ],
+    "utm_crs": "EPSG:32631",
+    "road_density": 0.8643870946417033,
+    "intersection_density": 3.779296875,
+    "grid_entropy": 2.7196174389721244,
+    "osm_completeness": 0.10235698498045806
+  },
+  {
+    "tile_id": "lagos_00256_00192",
+    "city": "lagos",
+    "region": "ssa",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      542449.7507405921,
+      680705.1314149593,
+      574438.3977749263,
+      712676.3964881964
+    ],
+    "utm_crs": "EPSG:32631",
+    "road_density": 0.8336769179780013,
+    "intersection_density": 3.6220703125,
+    "grid_entropy": 2.662673035618363,
+    "osm_completeness": 0.09872041854974714
+  }
+]

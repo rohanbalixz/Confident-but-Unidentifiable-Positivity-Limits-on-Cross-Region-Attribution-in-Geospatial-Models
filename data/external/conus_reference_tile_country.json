@@ -1,0 +1,4006 @@
+{
+ "source": "Natural Earth 1:50m admin-0 countries v5.1.2",
+ "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_admin_0_countries.geojson",
+ "tiles": {
+  "conus_00192_06528": {
+   "majority_land": "CAN",
+   "share": {
+    "USA": 0.0,
+    "MEX": 0.0,
+    "CAN": 1.0
+   }
+  },
+  "conus_00256_04992": {
+   "majority_land": "CAN",
+   "share": {
+    "USA": 0.0,
+    "MEX": 0.0,
+    "CAN": 1.0
+   }
+  },
+  "conus_00256_06656": {
+   "majority_land": "CAN",
+   "share": {
+    "USA": 0.0,
+    "MEX": 0.0,
+    "CAN": 1.0
+   }
+  },
+  "conus_00384_03840": {
+   "majority_land": "CAN",
+   "share": {
+    "USA": 0.0014,
+    "MEX": 0.0,
+    "CAN": 0.3896
+   }
+  },
+  "conus_00448_04160": {
+   "majority_land": "CAN",
+   "share": {
+    "USA": 0.0921,
+    "MEX": 0.0,
+    "CAN": 0.9079
+   }
+  },
+  "conus_00512_03904": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.4337,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_00768_03968": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.9251,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_00960_03776": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.6636,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_00960_03840": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.5115,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_01088_11392": {
+   "majority_land": "CAN",
+   "share": {
+    "USA": 0.0,
+    "MEX": 0.0,
+    "CAN": 1.0
+   }
+  },
+  "conus_01088_11456": {
+   "majority_land": "CAN",
+   "share": {
+    "USA": 0.0,
+    "MEX": 0.0,
+    "CAN": 1.0
+   }
+  },
+  "conus_01152_03904": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.9987,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_01216_11456": {
+   "majority_land": "CAN",
+   "share": {
+    "USA": 0.0,
+    "MEX": 0.0,
+    "CAN": 1.0
+   }
+  },
+  "conus_01344_03584": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_01664_21824": {
+   "majority_land": "CAN",
+   "share": {
+    "USA": 0.0,
+    "MEX": 0.0,
+    "CAN": 0.924
+   }
+  },
+  "conus_01792_18944": {
+   "majority_land": "CAN",
+   "share": {
+    "USA": 0.0,
+    "MEX": 0.0,
+    "CAN": 0.875
+   }
+  },
+  "conus_01792_21760": {
+   "majority_land": "CAN",
+   "share": {
+    "USA": 0.0,
+    "MEX": 0.0,
+    "CAN": 0.5845
+   }
+  },
+  "conus_01984_03328": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_02048_03392": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_02048_03520": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_02176_03392": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_02176_18816": {
+   "majority_land": "CAN",
+   "share": {
+    "USA": 0.0,
+    "MEX": 0.0,
+    "CAN": 1.0
+   }
+  },
+  "conus_02240_18752": {
+   "majority_land": "CAN",
+   "share": {
+    "USA": 0.0,
+    "MEX": 0.0,
+    "CAN": 0.9078
+   }
+  },
+  "conus_02368_18496": {
+   "majority_land": "CAN",
+   "share": {
+    "USA": 0.0,
+    "MEX": 0.0,
+    "CAN": 0.7945
+   }
+  },
+  "conus_02432_15296": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.5817,
+    "MEX": 0.0,
+    "CAN": 0.4183
+   }
+  },
+  "conus_02432_19968": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_02496_18048": {
+   "majority_land": "CAN",
+   "share": {
+    "USA": 0.0,
+    "MEX": 0.0,
+    "CAN": 1.0
+   }
+  },
+  "conus_02560_17984": {
+   "majority_land": "CAN",
+   "share": {
+    "USA": 0.0,
+    "MEX": 0.0,
+    "CAN": 1.0
+   }
+  },
+  "conus_02624_18944": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_02688_12288": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_02688_19968": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.6302,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03008_05056": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03008_19840": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.6031,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03072_19840": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.4904,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03136_05248": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03136_17600": {
+   "majority_land": "CAN",
+   "share": {
+    "USA": 0.0,
+    "MEX": 0.0,
+    "CAN": 1.0
+   }
+  },
+  "conus_03136_19712": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03200_12736": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03328_12544": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03328_12800": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03328_17216": {
+   "majority_land": "CAN",
+   "share": {
+    "USA": 0.0,
+    "MEX": 0.0,
+    "CAN": 1.0
+   }
+  },
+  "conus_03328_19520": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03392_13568": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03456_03392": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03456_12544": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03456_13824": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03456_16832": {
+   "majority_land": "CAN",
+   "share": {
+    "USA": 0.0,
+    "MEX": 0.0,
+    "CAN": 1.0
+   }
+  },
+  "conus_03520_16640": {
+   "majority_land": "CAN",
+   "share": {
+    "USA": 0.0,
+    "MEX": 0.0,
+    "CAN": 1.0
+   }
+  },
+  "conus_03584_17536": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03584_17664": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03584_17984": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03648_12416": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03648_12864": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03648_14336": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03648_17152": {
+   "majority_land": "CAN",
+   "share": {
+    "USA": 0.1658,
+    "MEX": 0.0,
+    "CAN": 0.8342
+   }
+  },
+  "conus_03648_17920": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03648_19328": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03712_12416": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03712_13248": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03712_15296": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03712_16704": {
+   "majority_land": "CAN",
+   "share": {
+    "USA": 0.0,
+    "MEX": 0.0,
+    "CAN": 1.0
+   }
+  },
+  "conus_03712_19840": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.7501,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03776_14208": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03776_14272": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03776_15296": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03776_19584": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03776_20032": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.2326,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03840_14016": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03840_15360": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03840_16128": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.5294,
+    "MEX": 0.0,
+    "CAN": 0.4706
+   }
+  },
+  "conus_03904_11520": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03904_15936": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03904_16576": {
+   "majority_land": "CAN",
+   "share": {
+    "USA": 0.0,
+    "MEX": 0.0,
+    "CAN": 1.0
+   }
+  },
+  "conus_03904_18880": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03904_19264": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03968_11456": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03968_17984": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03968_19264": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_03968_19584": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.4487,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04032_14144": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04032_15744": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04032_16128": {
+   "majority_land": "CAN",
+   "share": {
+    "USA": 0.3679,
+    "MEX": 0.0,
+    "CAN": 0.6321
+   }
+  },
+  "conus_04032_19200": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04096_18432": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04096_19520": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.3257,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04160_14016": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04160_14144": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04160_15040": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04160_15552": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04160_16896": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04160_16960": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04160_19136": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.8622,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04160_19456": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.5811,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04224_03008": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04224_15424": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04224_15936": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.768,
+    "MEX": 0.0,
+    "CAN": 0.232
+   }
+  },
+  "conus_04224_16896": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04224_19072": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.8335,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04288_03008": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04288_18688": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04288_19072": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.7783,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04352_14144": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04352_15296": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04352_16064": {
+   "majority_land": "CAN",
+   "share": {
+    "USA": 0.0,
+    "MEX": 0.0,
+    "CAN": 1.0
+   }
+  },
+  "conus_04352_16704": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04352_18432": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04352_19136": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.8128,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04352_19200": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.7209,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04416_15168": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04416_16960": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04416_18304": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04480_14144": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04480_14336": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04480_16576": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04480_18560": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04480_18688": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04544_06464": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04544_16064": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.9984,
+    "MEX": 0.0,
+    "CAN": 0.0016
+   }
+  },
+  "conus_04544_18304": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04608_13184": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04608_14080": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04608_14400": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04608_15104": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04608_15680": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04608_16512": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04608_18368": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04672_03776": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04672_13632": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04672_14656": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04672_16256": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04672_16704": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04672_17152": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04672_18240": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04736_03776": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04736_15232": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04736_18112": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04736_18752": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.992,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04736_18816": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.9922,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04800_14144": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04800_14400": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04800_14656": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04800_14720": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04800_15168": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04800_15296": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04800_16832": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04864_03648": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04864_06464": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04864_16448": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04864_17088": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04864_18624": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.9481,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04864_18688": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.8902,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04928_02944": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04928_16960": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04928_17088": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04928_17536": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04928_18240": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04928_18688": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.8747,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04992_16000": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04992_16256": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04992_16576": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04992_16640": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_04992_18944": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.9663,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05056_02880": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05056_14976": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05056_15616": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05056_16832": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05056_18816": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.862,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05120_15040": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05120_15232": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05120_17152": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05120_17536": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05120_17920": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05120_18176": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05120_18432": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.6236,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05184_11520": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05184_14080": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05184_15808": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05184_17152": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05184_18112": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05184_18368": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.6301,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05184_18688": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.9348,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05248_02688": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.6363,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05248_02752": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.9867,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05248_08768": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05248_15872": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05248_16000": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05312_02560": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.2392,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05312_03008": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05312_03328": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05312_14336": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05312_15296": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05312_16256": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05312_17152": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05312_18432": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.2918,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05312_18624": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05312_18688": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05376_02624": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.6403,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05376_03008": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05376_08640": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05376_15808": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05376_17984": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05376_18560": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.8832,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05440_18624": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.9843,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05504_08576": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05568_03072": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05568_13824": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05568_15040": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05568_17728": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05568_18368": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.8945,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05632_02752": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.952,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05632_07488": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05632_14720": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05632_15488": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05632_15552": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05696_03200": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05696_15488": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05696_15808": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05696_17664": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05760_02688": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.2816,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05760_15744": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05824_16256": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05824_17856": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05888_12096": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05888_12224": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05952_03328": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05952_08768": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05952_11456": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05952_12224": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_05952_18176": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06016_11840": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06016_13888": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06016_15360": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06080_03392": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06080_08576": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06080_12736": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06080_14848": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06144_03584": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06144_12736": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06144_12992": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06144_13888": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06144_14912": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06144_18688": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.1569,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06208_03456": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06208_12992": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06208_13440": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06208_14208": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06272_14912": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06272_15296": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06272_15360": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06272_18560": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.9525,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06272_18624": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.9515,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06336_14912": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06400_12864": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06464_02880": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.5868,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06464_04928": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06528_17408": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06528_17472": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06592_17536": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06656_15936": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06784_07424": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06784_15168": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06784_16640": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06784_17216": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06784_17920": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06784_18240": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06848_17408": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06848_17600": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06912_12224": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06912_14720": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06912_16448": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06912_17088": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06912_17920": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06912_18112": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06912_18368": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06976_14912": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06976_16320": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06976_17408": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06976_17600": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_06976_17728": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07040_03264": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.3979,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07040_12736": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07040_16000": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07040_16832": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07040_17152": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07040_17408": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07040_17472": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07104_03712": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07104_08128": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07104_08192": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07104_12288": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07104_17088": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07104_17280": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07168_03648": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07168_04096": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07168_16064": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07168_18048": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07168_18368": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07232_03776": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07232_12224": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07232_17024": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07232_17984": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07232_18432": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.9513,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07296_03584": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.6008,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07296_03712": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07296_03840": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07296_11904": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07296_13632": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07296_14336": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07296_15808": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07296_17792": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07360_04160": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07360_11648": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07360_14976": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07360_15680": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07360_17024": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07360_17216": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07424_15616": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07424_15744": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07424_17216": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07488_17280": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07552_11264": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07552_12288": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07552_15680": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07552_16448": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07616_15552": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07616_17344": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07616_17664": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07616_18240": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.8142,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07680_14848": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07680_16384": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07680_16512": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07680_17920": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07744_12992": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07744_15488": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07744_17088": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07744_17408": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07808_03968": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07808_14912": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07808_15168": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07872_03840": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.125,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07872_15104": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07872_16128": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07872_17280": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07936_05696": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07936_05824": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07936_14400": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07936_15616": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_07936_16256": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08000_05696": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08000_09152": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08000_12736": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08000_15360": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08000_15680": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08000_16256": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08064_04608": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.7571,
+    "MEX": 0.2429,
+    "CAN": 0.0
+   }
+  },
+  "conus_08064_05952": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08064_15360": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08064_15936": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08128_05888": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08128_11328": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08128_14976": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08128_15488": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08192_04928": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08192_05824": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08192_15104": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08192_15232": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08192_15744": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08192_15936": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08192_16896": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08320_14400": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08320_15232": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08320_17728": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.1955,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08384_08640": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08384_11904": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08384_15168": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08448_15808": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08512_11264": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08512_14848": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08512_15168": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08576_17216": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08576_17280": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08640_06144": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08640_11648": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08640_17280": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08640_17344": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.9393,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08704_11584": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08704_17344": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.7011,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08768_07744": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08768_11328": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08768_15296": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08832_11328": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08832_12288": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08832_12992": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08832_14464": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08896_11904": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08896_12160": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08896_12288": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08896_14016": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08960_07936": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08960_11328": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08960_11392": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08960_11520": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08960_12160": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_08960_12224": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09024_11584": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09024_11904": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09088_07744": {
+   "majority_land": "MEX",
+   "share": {
+    "USA": 0.0,
+    "MEX": 1.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09088_16448": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09152_09280": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09152_09344": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09280_10112": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09280_11264": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09280_16512": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09344_10048": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09344_11264": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09344_14208": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09408_13120": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09408_17216": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09472_11264": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09472_14784": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09472_16256": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09472_17344": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.4577,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09536_15296": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09536_15360": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09536_16192": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09536_17088": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09536_17216": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09600_15104": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.8393,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09664_14336": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09664_17408": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.5902,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09728_11008": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09728_11072": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09728_13120": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09728_14080": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.9948,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09728_14976": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.5345,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09728_15168": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.1314,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09792_13248": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09792_13312": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09792_17024": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09856_11200": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09856_13696": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09856_14080": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.4241,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09856_16960": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09920_10496": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09920_11136": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09920_12544": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09920_17088": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09920_17600": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.2797,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09984_11840": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_09984_14016": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.9788,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_10048_10880": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_10048_13696": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_10048_17472": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_10048_17536": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_10112_10688": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_10112_11904": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_10112_17408": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_10176_10624": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_10176_17728": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.5577,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_10240_09792": {
+   "majority_land": "MEX",
+   "share": {
+    "USA": 0.3856,
+    "MEX": 0.6144,
+    "CAN": 0.0
+   }
+  },
+  "conus_10240_11008": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_10304_11968": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_10368_11904": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_10368_17408": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_10368_17536": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_10432_05824": {
+   "majority_land": "MEX",
+   "share": {
+    "USA": 0.0,
+    "MEX": 0.6642,
+    "CAN": 0.0
+   }
+  },
+  "conus_10496_17152": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_10560_17472": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_10624_08064": {
+   "majority_land": "MEX",
+   "share": {
+    "USA": 0.0,
+    "MEX": 1.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_10624_16960": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.4561,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_10624_17024": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.4203,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_10624_17856": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.9719,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_10688_17024": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.4073,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_10688_17408": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_10752_17728": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_10816_18112": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.1407,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_10944_11136": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.9491,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_10944_18048": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.9391,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_11008_17984": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_11072_18112": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.5356,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_11136_17536": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_11136_18048": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_11136_18176": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.0478,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_11200_18048": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_11264_09600": {
+   "majority_land": "MEX",
+   "share": {
+    "USA": 0.0,
+    "MEX": 1.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_11392_17984": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 1.0,
+    "MEX": 0.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_11584_06592": {
+   "majority_land": "MEX",
+   "share": {
+    "USA": 0.0,
+    "MEX": 0.9628,
+    "CAN": 0.0
+   }
+  },
+  "conus_11712_06848": {
+   "majority_land": "MEX",
+   "share": {
+    "USA": 0.0,
+    "MEX": 1.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_11712_10752": {
+   "majority_land": "MEX",
+   "share": {
+    "USA": 0.2378,
+    "MEX": 0.7622,
+    "CAN": 0.0
+   }
+  },
+  "conus_11712_10816": {
+   "majority_land": "MEX",
+   "share": {
+    "USA": 0.48,
+    "MEX": 0.52,
+    "CAN": 0.0
+   }
+  },
+  "conus_11712_10944": {
+   "majority_land": "USA",
+   "share": {
+    "USA": 0.7625,
+    "MEX": 0.2375,
+    "CAN": 0.0
+   }
+  },
+  "conus_11776_08640": {
+   "majority_land": "MEX",
+   "share": {
+    "USA": 0.0,
+    "MEX": 1.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_11776_09984": {
+   "majority_land": "MEX",
+   "share": {
+    "USA": 0.0,
+    "MEX": 1.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_11776_10048": {
+   "majority_land": "MEX",
+   "share": {
+    "USA": 0.0,
+    "MEX": 1.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_11840_08832": {
+   "majority_land": "MEX",
+   "share": {
+    "USA": 0.0,
+    "MEX": 1.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_11968_06976": {
+   "majority_land": "MEX",
+   "share": {
+    "USA": 0.0,
+    "MEX": 1.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_11968_09728": {
+   "majority_land": "MEX",
+   "share": {
+    "USA": 0.0,
+    "MEX": 1.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_11968_09792": {
+   "majority_land": "MEX",
+   "share": {
+    "USA": 0.0,
+    "MEX": 1.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_12096_07104": {
+   "majority_land": "MEX",
+   "share": {
+    "USA": 0.0,
+    "MEX": 1.0,
+    "CAN": 0.0
+   }
+  },
+  "conus_12480_08192": {
+   "majority_land": "MEX",
+   "share": {
+    "USA": 0.0,
+    "MEX": 1.0,
+    "CAN": 0.0
+   }
+  }
+ }
+}

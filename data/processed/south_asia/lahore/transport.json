@@ -1,0 +1,326 @@
+[
+  {
+    "tile_id": "lahore_00000_00000",
+    "city": "lahore",
+    "region": "south_asia",
+    "i": 0,
+    "j": 0,
+    "bbox_utm": [
+      389313.62699826376,
+      3514056.259214174,
+      421257.3859689156,
+      3545989.0295507405
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 1.5176085606042624,
+    "intersection_density": 2.5751953125,
+    "grid_entropy": 2.738766842646319,
+    "osm_completeness": 0.17024095172561007
+  },
+  {
+    "tile_id": "lahore_00000_00064",
+    "city": "lahore",
+    "region": "south_asia",
+    "i": 0,
+    "j": 64,
+    "bbox_utm": [
+      405285.50648358965,
+      3514056.259214174,
+      437229.2654542415,
+      3545989.0295507405
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 1.9550925799004573,
+    "intersection_density": 5.3955078125,
+    "grid_entropy": 2.6162386365648405,
+    "osm_completeness": 0.219316647358267
+  },
+  {
+    "tile_id": "lahore_00000_00128",
+    "city": "lahore",
+    "region": "south_asia",
+    "i": 0,
+    "j": 128,
+    "bbox_utm": [
+      421257.3859689156,
+      3514056.259214174,
+      453201.1449395674,
+      3545989.0295507405
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 1.589084572803924,
+    "intersection_density": 4.158203125,
+    "grid_entropy": 2.598345365825991,
+    "osm_completeness": 0.17825892464583182
+  },
+  {
+    "tile_id": "lahore_00064_00000",
+    "city": "lahore",
+    "region": "south_asia",
+    "i": 64,
+    "j": 0,
+    "bbox_utm": [
+      389313.62699826376,
+      3498089.8740458908,
+      421257.3859689156,
+      3530022.6443824572
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 2.430678982328146,
+    "intersection_density": 9.4658203125,
+    "grid_entropy": 2.6434917220808325,
+    "osm_completeness": 0.272666558447864
+  },
+  {
+    "tile_id": "lahore_00064_00064",
+    "city": "lahore",
+    "region": "south_asia",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      405285.50648358965,
+      3498089.8740458908,
+      437229.2654542415,
+      3530022.6443824572
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 3.228655235349604,
+    "intersection_density": 14.2841796875,
+    "grid_entropy": 2.545347893768281,
+    "osm_completeness": 0.36218123324300283
+  },
+  {
+    "tile_id": "lahore_00064_00128",
+    "city": "lahore",
+    "region": "south_asia",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      421257.3859689156,
+      3498089.8740458908,
+      453201.1449395674,
+      3530022.6443824572
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 2.7419930774861987,
+    "intersection_density": 12.1005859375,
+    "grid_entropy": 2.5393475374882746,
+    "osm_completeness": 0.3075888758497913
+  },
+  {
+    "tile_id": "lahore_00128_00000",
+    "city": "lahore",
+    "region": "south_asia",
+    "i": 128,
+    "j": 0,
+    "bbox_utm": [
+      389313.62699826376,
+      3482123.4888776075,
+      421257.3859689156,
+      3514056.259214174
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 2.296962550382971,
+    "intersection_density": 9.0224609375,
+    "grid_entropy": 2.653444147016732,
+    "osm_completeness": 0.2576666347345743
+  },
+  {
+    "tile_id": "lahore_00128_00064",
+    "city": "lahore",
+    "region": "south_asia",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      405285.50648358965,
+      3482123.4888776075,
+      437229.2654542415,
+      3514056.259214174
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 5.811065840914038,
+    "intersection_density": 37.53125,
+    "grid_entropy": 2.7595858588398046,
+    "osm_completeness": 0.65186860760952
+  },
+  {
+    "tile_id": "lahore_00128_00128",
+    "city": "lahore",
+    "region": "south_asia",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      421257.3859689156,
+      3482123.4888776075,
+      453201.1449395674,
+      3514056.259214174
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 9.475221607701494,
+    "intersection_density": 68.505859375,
+    "grid_entropy": 2.767829243466975,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "lahore_00128_00192",
+    "city": "lahore",
+    "region": "south_asia",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      437229.2654542415,
+      3482123.4888776075,
+      469173.0244248933,
+      3514056.259214174
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 5.408117837891689,
+    "intersection_density": 36.4765625,
+    "grid_entropy": 2.7608356669784486,
+    "osm_completeness": 0.606667062684691
+  },
+  {
+    "tile_id": "lahore_00192_00000",
+    "city": "lahore",
+    "region": "south_asia",
+    "i": 192,
+    "j": 0,
+    "bbox_utm": [
+      389313.62699826376,
+      3466157.1037093243,
+      421257.3859689156,
+      3498089.8740458908
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 1.7730753230140894,
+    "intersection_density": 5.0400390625,
+    "grid_entropy": 2.7606095165959834,
+    "osm_completeness": 0.19889847639692096
+  },
+  {
+    "tile_id": "lahore_00192_00064",
+    "city": "lahore",
+    "region": "south_asia",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      405285.50648358965,
+      3466157.1037093243,
+      437229.2654542415,
+      3498089.8740458908
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 8.265178234075163,
+    "intersection_density": 56.453125,
+    "grid_entropy": 2.7872174818394906,
+    "osm_completeness": 0.9271638585054519
+  },
+  {
+    "tile_id": "lahore_00192_00128",
+    "city": "lahore",
+    "region": "south_asia",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      421257.3859689156,
+      3466157.1037093243,
+      453201.1449395674,
+      3498089.8740458908
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 14.34928742560232,
+    "intersection_density": 104.2705078125,
+    "grid_entropy": 2.779428076601915,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "lahore_00192_00192",
+    "city": "lahore",
+    "region": "south_asia",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      437229.2654542415,
+      3466157.1037093243,
+      469173.0244248933,
+      3498089.8740458908
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 8.26059073849579,
+    "intersection_density": 55.478515625,
+    "grid_entropy": 2.75580607443841,
+    "osm_completeness": 0.9266492464811505
+  },
+  {
+    "tile_id": "lahore_00256_00000",
+    "city": "lahore",
+    "region": "south_asia",
+    "i": 256,
+    "j": 0,
+    "bbox_utm": [
+      389313.62699826376,
+      3450190.718541041,
+      421257.3859689156,
+      3482123.4888776075
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 1.9749726321356402,
+    "intersection_density": 6.30859375,
+    "grid_entropy": 2.7619442644521746,
+    "osm_completeness": 0.2215467342862986
+  },
+  {
+    "tile_id": "lahore_00256_00064",
+    "city": "lahore",
+    "region": "south_asia",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      405285.50648358965,
+      3450190.718541041,
+      437229.2654542415,
+      3482123.4888776075
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 6.218193861583156,
+    "intersection_density": 36.1162109375,
+    "grid_entropy": 2.7550956705948413,
+    "osm_completeness": 0.6975390548592888
+  },
+  {
+    "tile_id": "lahore_00256_00128",
+    "city": "lahore",
+    "region": "south_asia",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      421257.3859689156,
+      3450190.718541041,
+      453201.1449395674,
+      3482123.4888776075
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 8.67415378727845,
+    "intersection_density": 53.3251953125,
+    "grid_entropy": 2.7609537014876113,
+    "osm_completeness": 0.9730415566268393
+  },
+  {
+    "tile_id": "lahore_00256_00192",
+    "city": "lahore",
+    "region": "south_asia",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      437229.2654542415,
+      3450190.718541041,
+      469173.0244248933,
+      3482123.4888776075
+    ],
+    "utm_crs": "EPSG:32643",
+    "road_density": 4.3010795229428345,
+    "intersection_density": 23.658203125,
+    "grid_entropy": 2.7428190321569184,
+    "osm_completeness": 0.48248269708084335
+  }
+]

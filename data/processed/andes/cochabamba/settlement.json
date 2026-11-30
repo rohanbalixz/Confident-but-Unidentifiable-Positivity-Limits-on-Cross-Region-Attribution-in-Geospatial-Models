@@ -1,0 +1,164 @@
+[
+  {
+    "tile_id": "cochabamba_00128_00064",
+    "city": "cochabamba",
+    "region": "andes",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      763923.2084408118,
+      8065644.909070129,
+      795913.692524152,
+      8097621.148195918
+    ],
+    "utm_crs": "EPSG:32719",
+    "builtup_frac": 0.024842476472258568,
+    "fragmentation": 0.0458984375,
+    "compactness": 0.8289805319233079,
+    "contiguity": 0.49074074074074076
+  },
+  {
+    "tile_id": "cochabamba_00128_00128",
+    "city": "cochabamba",
+    "region": "andes",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      779918.450482482,
+      8065644.909070129,
+      811908.9345658221,
+      8097621.148195918
+    ],
+    "utm_crs": "EPSG:32719",
+    "builtup_frac": 0.07214806973934174,
+    "fragmentation": 0.18115234375,
+    "compactness": 0.8187199246268148,
+    "contiguity": 0.8181818181818182
+  },
+  {
+    "tile_id": "cochabamba_00128_00192",
+    "city": "cochabamba",
+    "region": "andes",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      795913.692524152,
+      8065644.909070129,
+      827904.1766074921,
+      8097621.148195918
+    ],
+    "utm_crs": "EPSG:32719",
+    "builtup_frac": 0.05633474886417389,
+    "fragmentation": 0.1494140625,
+    "compactness": 0.8608124742077983,
+    "contiguity": 0.8931710615280595
+  },
+  {
+    "tile_id": "cochabamba_00192_00064",
+    "city": "cochabamba",
+    "region": "andes",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      763923.2084408118,
+      8049656.789507234,
+      795913.692524152,
+      8081633.028633023
+    ],
+    "utm_crs": "EPSG:32719",
+    "builtup_frac": 0.02487625926733017,
+    "fragmentation": 0.046142578125,
+    "compactness": 0.8289805319233079,
+    "contiguity": 0.48923076923076925
+  },
+  {
+    "tile_id": "cochabamba_00192_00128",
+    "city": "cochabamba",
+    "region": "andes",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      779918.450482482,
+      8049656.789507234,
+      811908.9345658221,
+      8081633.028633023
+    ],
+    "utm_crs": "EPSG:32719",
+    "builtup_frac": 0.07630299031734467,
+    "fragmentation": 0.188232421875,
+    "compactness": 0.8575768126890192,
+    "contiguity": 0.7997718197375927
+  },
+  {
+    "tile_id": "cochabamba_00192_00192",
+    "city": "cochabamba",
+    "region": "andes",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      795913.692524152,
+      8049656.789507234,
+      827904.1766074921,
+      8081633.028633023
+    ],
+    "utm_crs": "EPSG:32719",
+    "builtup_frac": 0.06552436947822571,
+    "fragmentation": 0.160400390625,
+    "compactness": 0.9072224078932102,
+    "contiguity": 0.8609660574412533
+  },
+  {
+    "tile_id": "cochabamba_00192_00256",
+    "city": "cochabamba",
+    "region": "andes",
+    "i": 192,
+    "j": 256,
+    "bbox_utm": [
+      811908.9345658221,
+      8049656.789507234,
+      843899.4186491622,
+      8081633.028633023
+    ],
+    "utm_crs": "EPSG:32719",
+    "builtup_frac": 0.022095032036304474,
+    "fragmentation": 0.02294921875,
+    "compactness": 0.9741850076898204,
+    "contiguity": 0.4930555555555556
+  },
+  {
+    "tile_id": "cochabamba_00256_00192",
+    "city": "cochabamba",
+    "region": "andes",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      795913.692524152,
+      8033668.669944339,
+      827904.1766074921,
+      8065644.909070129
+    ],
+    "utm_crs": "EPSG:32719",
+    "builtup_frac": 0.011535445228219032,
+    "fragmentation": 0.01171875,
+    "compactness": 1.0,
+    "contiguity": 0.32727272727272727
+  },
+  {
+    "tile_id": "cochabamba_00256_00256",
+    "city": "cochabamba",
+    "region": "andes",
+    "i": 256,
+    "j": 256,
+    "bbox_utm": [
+      811908.9345658221,
+      8033668.669944339,
+      843899.4186491622,
+      8065644.909070129
+    ],
+    "utm_crs": "EPSG:32719",
+    "builtup_frac": 0.01529698446393013,
+    "fragmentation": 0.009765625,
+    "compactness": 1.0,
+    "contiguity": 0.5192307692307693
+  }
+]

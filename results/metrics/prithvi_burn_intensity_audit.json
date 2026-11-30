@@ -1,0 +1,59 @@
+{
+  "task": "Prithvi-EO-2.0 Burn Intensity (Western CONUS)",
+  "published_mIoU": 29.4,
+  "Western_CONUS_bbox_deg": [
+    -126.0,
+    -104.0,
+    32.5,
+    48.0
+  ],
+  "n_tiles_in_Western_CONUS": 66,
+  "K_95_within_Western_CONUS": 0.019152561965576406,
+  "within_region_holdout": {
+    "n_train": 52,
+    "n_test": 14,
+    "L_95": 0.11719761737651604,
+    "mean_test_distance_to_train_support": 1.6128892925213847,
+    "bound": 0.1890267821756009,
+    "observed_gap_within": 0.07000162130280685,
+    "interpretation": "Within Prithvi's published task region (Western CONUS), positivity is high (test tiles near training support) so the bound is loose; not an informative audit of within-task generalization. The interesting audit is cross-region."
+  },
+  "cross_region_application": {
+    "andes": {
+      "n_tiles": 120,
+      "frac_inside_Mahalanobis_99": 0.025,
+      "mean_distance_to_Western_CONUS_support": 3.7938919967260833,
+      "first_order_bound": 0.44463510260013,
+      "slope_correction_K95": 0.179220676460107,
+      "predicted_slope_bounded_bound": 0.623855779060237,
+      "interpretation": "Most andes tiles fall outside Prithvi's Burn Intensity training support (inside_frac=0.025). Predicted slope-bounded bound on any Prithvi-Burn-Intensity \u2192 andes transfer is 0.624. Cannot be verified without running Prithvi on TerraCausal tiles."
+    },
+    "east_asia": {
+      "n_tiles": 241,
+      "frac_inside_Mahalanobis_99": 0.18672199170124482,
+      "mean_distance_to_Western_CONUS_support": 2.476655414930457,
+      "first_order_bound": 0.2902581136924963,
+      "slope_correction_K95": 0.09787994474722296,
+      "predicted_slope_bounded_bound": 0.38813805843971927,
+      "interpretation": "Most east_asia tiles fall outside Prithvi's Burn Intensity training support (inside_frac=0.187). Predicted slope-bounded bound on any Prithvi-Burn-Intensity \u2192 east_asia transfer is 0.388. Cannot be verified without running Prithvi on TerraCausal tiles."
+    },
+    "south_asia": {
+      "n_tiles": 241,
+      "frac_inside_Mahalanobis_99": 0.3112033195020747,
+      "mean_distance_to_Western_CONUS_support": 2.5446905328349665,
+      "first_order_bound": 0.29823166740883517,
+      "slope_correction_K95": 0.09150521916857528,
+      "predicted_slope_bounded_bound": 0.38973688657741046,
+      "interpretation": "Most south_asia tiles fall outside Prithvi's Burn Intensity training support (inside_frac=0.311). Predicted slope-bounded bound on any Prithvi-Burn-Intensity \u2192 south_asia transfer is 0.390. Cannot be verified without running Prithvi on TerraCausal tiles."
+    },
+    "ssa": {
+      "n_tiles": 184,
+      "frac_inside_Mahalanobis_99": 0.32065217391304346,
+      "mean_distance_to_Western_CONUS_support": 2.2417519673195194,
+      "first_order_bound": 0.2627279893189651,
+      "slope_correction_K95": 0.05911822490957403,
+      "predicted_slope_bounded_bound": 0.32184621422853915,
+      "interpretation": "Most ssa tiles fall outside Prithvi's Burn Intensity training support (inside_frac=0.321). Predicted slope-bounded bound on any Prithvi-Burn-Intensity \u2192 ssa transfer is 0.322. Cannot be verified without running Prithvi on TerraCausal tiles."
+    }
+  }
+}

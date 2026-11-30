@@ -1,0 +1,362 @@
+[
+  {
+    "tile_id": "seoul_00000_00000",
+    "city": "seoul",
+    "region": "east_asia",
+    "i": 0,
+    "j": 0,
+    "bbox_utm": [
+      275966.0999809442,
+      4182726.938542156,
+      307950.2771675584,
+      4214672.379838234
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 0.7004724324279014,
+    "intersection_density": 1.8330078125,
+    "grid_entropy": 2.885600751196847,
+    "osm_completeness": 0.07601955678865331
+  },
+  {
+    "tile_id": "seoul_00000_00064",
+    "city": "seoul",
+    "region": "east_asia",
+    "i": 0,
+    "j": 64,
+    "bbox_utm": [
+      291958.1885742513,
+      4182726.938542156,
+      323942.3657608655,
+      4214672.379838234
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 1.7584079001351625,
+    "intersection_density": 4.47265625,
+    "grid_entropy": 2.8878898397798443,
+    "osm_completeness": 0.19083319062053228
+  },
+  {
+    "tile_id": "seoul_00000_00128",
+    "city": "seoul",
+    "region": "east_asia",
+    "i": 0,
+    "j": 128,
+    "bbox_utm": [
+      307950.2771675584,
+      4182726.938542156,
+      339934.4543541726,
+      4214672.379838234
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 2.573768862879616,
+    "intersection_density": 7.3095703125,
+    "grid_entropy": 2.885977916659442,
+    "osm_completeness": 0.27932115408793523
+  },
+  {
+    "tile_id": "seoul_00000_00192",
+    "city": "seoul",
+    "region": "east_asia",
+    "i": 0,
+    "j": 192,
+    "bbox_utm": [
+      323942.3657608655,
+      4182726.938542156,
+      355926.5429474797,
+      4214672.379838234
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 2.500021683306377,
+    "intersection_density": 7.0146484375,
+    "grid_entropy": 2.885130460899022,
+    "osm_completeness": 0.2713176586667962
+  },
+  {
+    "tile_id": "seoul_00064_00000",
+    "city": "seoul",
+    "region": "east_asia",
+    "i": 64,
+    "j": 0,
+    "bbox_utm": [
+      275966.0999809442,
+      4166754.217894117,
+      307950.2771675584,
+      4198699.659190195
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 3.0538432788197944,
+    "intersection_density": 10.5869140625,
+    "grid_entropy": 2.887598307641822,
+    "osm_completeness": 0.3314217688099862
+  },
+  {
+    "tile_id": "seoul_00064_00064",
+    "city": "seoul",
+    "region": "east_asia",
+    "i": 64,
+    "j": 64,
+    "bbox_utm": [
+      291958.1885742513,
+      4166754.217894117,
+      323942.3657608655,
+      4198699.659190195
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 3.940726125012211,
+    "intersection_density": 13.630859375,
+    "grid_entropy": 2.8873806118827603,
+    "osm_completeness": 0.4276717249393395
+  },
+  {
+    "tile_id": "seoul_00064_00128",
+    "city": "seoul",
+    "region": "east_asia",
+    "i": 64,
+    "j": 128,
+    "bbox_utm": [
+      307950.2771675584,
+      4166754.217894117,
+      339934.4543541726,
+      4198699.659190195
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 4.2908706732761335,
+    "intersection_density": 18.2099609375,
+    "grid_entropy": 2.882556350390817,
+    "osm_completeness": 0.46567155496652096
+  },
+  {
+    "tile_id": "seoul_00064_00192",
+    "city": "seoul",
+    "region": "east_asia",
+    "i": 64,
+    "j": 192,
+    "bbox_utm": [
+      323942.3657608655,
+      4166754.217894117,
+      355926.5429474797,
+      4198699.659190195
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 4.081742469590394,
+    "intersection_density": 17.6904296875,
+    "grid_entropy": 2.8826216803000033,
+    "osm_completeness": 0.4429756819810649
+  },
+  {
+    "tile_id": "seoul_00128_00000",
+    "city": "seoul",
+    "region": "east_asia",
+    "i": 128,
+    "j": 0,
+    "bbox_utm": [
+      275966.0999809442,
+      4150781.4972460777,
+      307950.2771675584,
+      4182726.938542156
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 5.231912059463248,
+    "intersection_density": 20.45703125,
+    "grid_entropy": 2.8664410096593778,
+    "osm_completeness": 0.5677991274246814
+  },
+  {
+    "tile_id": "seoul_00128_00064",
+    "city": "seoul",
+    "region": "east_asia",
+    "i": 128,
+    "j": 64,
+    "bbox_utm": [
+      291958.1885742513,
+      4150781.4972460777,
+      323942.3657608655,
+      4182726.938542156
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 8.000382839215252,
+    "intersection_density": 42.4091796875,
+    "grid_entropy": 2.8784876364630048,
+    "osm_completeness": 0.8682505255326961
+  },
+  {
+    "tile_id": "seoul_00128_00128",
+    "city": "seoul",
+    "region": "east_asia",
+    "i": 128,
+    "j": 128,
+    "bbox_utm": [
+      307950.2771675584,
+      4150781.4972460777,
+      339934.4543541726,
+      4182726.938542156
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 9.632089210302635,
+    "intersection_density": 63.5107421875,
+    "grid_entropy": 2.885205064868272,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "seoul_00128_00192",
+    "city": "seoul",
+    "region": "east_asia",
+    "i": 128,
+    "j": 192,
+    "bbox_utm": [
+      323942.3657608655,
+      4150781.4972460777,
+      355926.5429474797,
+      4182726.938542156
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 6.967884493601244,
+    "intersection_density": 42.576171875,
+    "grid_entropy": 2.8831371661954237,
+    "osm_completeness": 0.7561974839211355
+  },
+  {
+    "tile_id": "seoul_00192_00000",
+    "city": "seoul",
+    "region": "east_asia",
+    "i": 192,
+    "j": 0,
+    "bbox_utm": [
+      275966.0999809442,
+      4134808.776598039,
+      307950.2771675584,
+      4166754.217894117
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 5.101155842045283,
+    "intersection_density": 20.779296875,
+    "grid_entropy": 2.8381414853859135,
+    "osm_completeness": 0.553608662196776
+  },
+  {
+    "tile_id": "seoul_00192_00064",
+    "city": "seoul",
+    "region": "east_asia",
+    "i": 192,
+    "j": 64,
+    "bbox_utm": [
+      291958.1885742513,
+      4134808.776598039,
+      323942.3657608655,
+      4166754.217894117
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 9.167958346709234,
+    "intersection_density": 50.0888671875,
+    "grid_entropy": 2.874311729075909,
+    "osm_completeness": 0.9949629677187992
+  },
+  {
+    "tile_id": "seoul_00192_00128",
+    "city": "seoul",
+    "region": "east_asia",
+    "i": 192,
+    "j": 128,
+    "bbox_utm": [
+      307950.2771675584,
+      4134808.776598039,
+      339934.4543541726,
+      4166754.217894117
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 10.753225354185082,
+    "intersection_density": 68.072265625,
+    "grid_entropy": 2.8853184306429935,
+    "osm_completeness": 1.0
+  },
+  {
+    "tile_id": "seoul_00192_00192",
+    "city": "seoul",
+    "region": "east_asia",
+    "i": 192,
+    "j": 192,
+    "bbox_utm": [
+      323942.3657608655,
+      4134808.776598039,
+      355926.5429474797,
+      4166754.217894117
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 7.146958873347817,
+    "intersection_density": 40.1298828125,
+    "grid_entropy": 2.8841029207596773,
+    "osm_completeness": 0.7756317319376536
+  },
+  {
+    "tile_id": "seoul_00256_00000",
+    "city": "seoul",
+    "region": "east_asia",
+    "i": 256,
+    "j": 0,
+    "bbox_utm": [
+      275966.0999809442,
+      4118836.05595,
+      307950.2771675584,
+      4150781.4972460777
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 3.5270141140005506,
+    "intersection_density": 12.9931640625,
+    "grid_entropy": 2.859907342656879,
+    "osm_completeness": 0.38277316468302847
+  },
+  {
+    "tile_id": "seoul_00256_00064",
+    "city": "seoul",
+    "region": "east_asia",
+    "i": 256,
+    "j": 64,
+    "bbox_utm": [
+      291958.1885742513,
+      4118836.05595,
+      323942.3657608655,
+      4150781.4972460777
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 6.711948382549184,
+    "intersection_density": 29.625,
+    "grid_entropy": 2.874037171508502,
+    "osm_completeness": 0.728421730261634
+  },
+  {
+    "tile_id": "seoul_00256_00128",
+    "city": "seoul",
+    "region": "east_asia",
+    "i": 256,
+    "j": 128,
+    "bbox_utm": [
+      307950.2771675584,
+      4118836.05595,
+      339934.4543541726,
+      4150781.4972460777
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 7.478297869152481,
+    "intersection_density": 34.49609375,
+    "grid_entropy": 2.8801747025823183,
+    "osm_completeness": 0.8115906682808915
+  },
+  {
+    "tile_id": "seoul_00256_00192",
+    "city": "seoul",
+    "region": "east_asia",
+    "i": 256,
+    "j": 192,
+    "bbox_utm": [
+      323942.3657608655,
+      4118836.05595,
+      355926.5429474797,
+      4150781.4972460777
+    ],
+    "utm_crs": "EPSG:32652",
+    "road_density": 5.4919418474163795,
+    "intersection_density": 21.546875,
+    "grid_entropy": 2.8840068130285874,
+    "osm_completeness": 0.596019151963733
+  }
+]
