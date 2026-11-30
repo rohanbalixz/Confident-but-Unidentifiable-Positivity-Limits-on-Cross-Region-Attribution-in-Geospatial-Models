@@ -3,6 +3,7 @@
   1. absolute source/target FoM and MSE for all five architectures (are the non-degrading
      'controls' functional on the source?);
   2. relative MSE degradation (target / held-out CONUS), city-cluster bootstrap CIs;
+     the same for a scale-free error, RMSE over the mean reference built-up fraction;
   3. which covariates push the source surface's prediction up: partial-dependence slope of
      every covariate on the CONUS surface x the region's standardised mean shift;
   4. learner robustness of the wrong-sign prediction on the common support (HGB, random
@@ -108,6 +109,36 @@ out["architectures_on_common_support"] = arch
 # collinearity of the two terrain covariates that dominated the old linear attribution
 cc = np.corrcoef(Zc[:, COVARS.index("slope_mean")], Zc[:, COVARS.index("tri")])[0, 1]
 out["corr_slope_mean_tri_conus"] = float(cc)
+
+# ---- scale-free error: RMSE over the mean reference built-up fraction, targets vs held-out CONUS
+# (raw MSE grows with the amount of built-up land, which is larger in the dense target cities);
+# its bootstrap has its own generator, so every value above is unchanged
+import glob, json, os
+from common import DATA
+gt = {}
+for f in glob.glob(os.path.join(DATA, "*", "*", "eval_metrics.json")):
+    for rec in json.load(open(f)):
+        gt[rec["tile_id"]] = rec["gt_mean"]
+rng_n = np.random.default_rng(55)
+
+
+def nrmse(mse, g):
+    ok = np.isfinite(mse)
+    return float(np.sqrt(np.mean(mse[ok])) / np.mean(g[ok]))
+
+
+nrel = {}
+for m in ["cnn", "unet", "convlstm"]:
+    bm, bg = c[f"{m}_mse"][ho], np.array([gt[t] for t in c["tile_id"][ho]])
+    nrel[m] = {"heldout_conus_nrmse": nrmse(bm, bg)}
+    for r in TGT:
+        tm, tg = data[r][f"{m}_mse"], np.array([gt[t] for t in data[r]["tile_id"]])
+        bs = []
+        for _ in range(B):
+            it, ib = cluster_boot_idx(data[r]["city"], rng_n), cluster_boot_idx(c["group"][ho], rng_n)
+            bs.append(nrmse(tm[it], tg[it]) / nrmse(bm[ib], bg[ib]))
+        nrel[m][r] = {"nrmse": nrmse(tm, tg), "ratio": nrmse(tm, tg) / nrmse(bm, bg), "ci95": ci(bs)}
+out["nrmse_ratio_target_over_heldout_conus"] = nrel
 
 dump(out, "mechanisms.json")
 
