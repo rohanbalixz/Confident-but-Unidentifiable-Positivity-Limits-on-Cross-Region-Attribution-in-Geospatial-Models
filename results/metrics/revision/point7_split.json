@@ -363,5 +363,38 @@
         "wrong_sign_regions": 4
       }
     }
+  },
+  "surface_stability_training_vs_heldout": {
+    "n_training": 415,
+    "n_heldout": 85,
+    "n_heldout_blocks": 15,
+    "crossfit_heldout_mean_residual": 0.005402836914751581,
+    "crossfit_heldout_mean_residual_ci95": [
+      -0.03325259648021825,
+      0.04847040851127091
+    ],
+    "crossfit_training_mean_residual": 0.0007283405114732883,
+    "delta_mse_heldout_indicator": -0.000959508500062772,
+    "delta_mse_heldout_indicator_ci95": [
+      -0.0016020988928797187,
+      -0.00013025138865696185
+    ],
+    "calibration_slope": 0.8043831670935007,
+    "calibration_slope_ci95": [
+      0.46431307512399417,
+      1.0130849537615452
+    ],
+    "calibration_intercept": 0.12147714010431533,
+    "calibration_intercept_ci95": [
+      -0.026420446042447192,
+      0.305773126197311
+    ],
+    "heldout_residual_by_prediction_tercile": [
+      0.033658302068803124,
+      0.0069035825013032265,
+      -0.026291501740925545
+    ],
+    "crossfit_training_calibration_slope": 1.0828874973695821,
+    "crossfit_training_calibration_intercept": -0.04697830468091666
   }
 }

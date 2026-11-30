@@ -1,0 +1,548 @@
+{
+  "description": "Identified-set verdicts with the support and local slope re-estimated in every bootstrap draw, and with one target city left out.",
+  "B": 400,
+  "K95": 0.092,
+  "full_bootstrap": {
+    "tau_full_sample": 2.0544955190771232,
+    "tau_ci95": [
+      1.8878348841122015,
+      2.9579675951153916
+    ],
+    "regions": {
+      "andes": {
+        "K_inv": 0.05,
+        "share_in_support_ci95": [
+          0.023880769230769237,
+          0.27977958326854285
+        ],
+        "set_K95_lo_ci95": [
+          -0.3572678908935862,
+          -0.07256924335313113
+        ],
+        "set_K95_hi_ci95": [
+          0.22398964029133417,
+          0.3666246118997555
+        ]
+      },
+      "ssa": {
+        "K_inv": 1.0,
+        "share_in_support_ci95": [
+          0.3041809908998989,
+          0.801916282642089
+        ],
+        "set_K95_lo_ci95": [
+          -0.1293975602077208,
+          0.053630031728599925
+        ],
+        "set_K95_hi_ci95": [
+          0.07572417494178942,
+          0.23409193484035246
+        ]
+      },
+      "south_asia": {
+        "K_inv": 1.0,
+        "share_in_support_ci95": [
+          0.3417388627308946,
+          0.74538104543234
+        ],
+        "set_K95_lo_ci95": [
+          -0.18144174358433618,
+          0.016284212362180764
+        ],
+        "set_K95_hi_ci95": [
+          0.12021900396407999,
+          0.24510635721442572
+        ]
+      },
+      "east_asia": {
+        "K_inv": 0.67,
+        "share_in_support_ci95": [
+          0.39375757575757575,
+          0.8373441043083895
+        ],
+        "set_K95_lo_ci95": [
+          -0.19478719436595332,
+          0.04556124508010022
+        ],
+        "set_K95_hi_ci95": [
+          0.05446881758741483,
+          0.22261101296841884
+        ]
+      }
+    }
+  },
+  "leave_one_city_out": {
+    "andes": {
+      "cities": {
+        "arequipa": {
+          "observed_gap": -0.30176131104496445,
+          "set_K95": [
+            -0.20734654472838837,
+            0.2908552256254525
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": 0.265
+        },
+        "bogota": {
+          "observed_gap": -0.2890282465229567,
+          "set_K95": [
+            -0.22295504313385323,
+            0.29447536431648025
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": 0.195
+        },
+        "cali": {
+          "observed_gap": -0.29072436903350557,
+          "set_K95": [
+            -0.23285386690263887,
+            0.2988295369574231
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": 0.175
+        },
+        "caracas": {
+          "observed_gap": -0.29884645287398237,
+          "set_K95": [
+            -0.24075134234586215,
+            0.3027377912082331
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": 0.18
+        },
+        "cochabamba": {
+          "observed_gap": -0.2899344740873113,
+          "set_K95": [
+            -0.2015486551540362,
+            0.2943132060224932
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": 0.23
+        },
+        "cusco": {
+          "observed_gap": -0.2913500854241517,
+          "set_K95": [
+            -0.20046913980718828,
+            0.2899114919803877
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": 0.24
+        },
+        "la_paz": {
+          "observed_gap": -0.30084099419294624,
+          "set_K95": [
+            -0.19037138707731427,
+            0.2864795269701088
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": 0.29
+        },
+        "lima": {
+          "observed_gap": -0.28718368500581387,
+          "set_K95": [
+            -0.21359809035912664,
+            0.2938755965979557
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": 0.205
+        },
+        "medellin": {
+          "observed_gap": -0.28486399460919737,
+          "set_K95": [
+            -0.22992326901436477,
+            0.3058952396421639
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": 0.17
+        },
+        "quito": {
+          "observed_gap": -0.2866048714260756,
+          "set_K95": [
+            -0.20810159141138812,
+            0.28967977061497496
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": 0.235
+        },
+        "santiago": {
+          "observed_gap": -0.31948792610634813,
+          "set_K95": [
+            -0.19907599802933829,
+            0.29002350108424746
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": 0.34
+        }
+      },
+      "outside_at_K95_all": true,
+      "zero_in_set_K95_all": true,
+      "K_gap_enters_set_min": 0.17,
+      "n_cities_gap_never_enters": 0
+    },
+    "ssa": {
+      "cities": {
+        "abidjan": {
+          "observed_gap": -0.27353842666228456,
+          "set_K95": [
+            -0.045912803425964155,
+            0.16355705547179622
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": null
+        },
+        "accra": {
+          "observed_gap": -0.28578666644203415,
+          "set_K95": [
+            -0.048692148312694306,
+            0.16953956038359896
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": null
+        },
+        "addis_ababa": {
+          "observed_gap": -0.28080342645201434,
+          "set_K95": [
+            -0.03231375415258242,
+            0.14734166230492385
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": null
+        },
+        "dakar": {
+          "observed_gap": -0.2707460914405259,
+          "set_K95": [
+            -0.03257595002764002,
+            0.1505522233983887
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": null
+        },
+        "dar_es_salaam": {
+          "observed_gap": -0.2802985755266264,
+          "set_K95": [
+            -0.040557945001871154,
+            0.16882238764048352
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": null
+        },
+        "johannesburg": {
+          "observed_gap": -0.25938943042314894,
+          "set_K95": [
+            -0.012791845694152482,
+            0.12935406389741066
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": null
+        },
+        "kampala": {
+          "observed_gap": -0.2694372604800132,
+          "set_K95": [
+            -0.045482715770208904,
+            0.16301026937702578
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": null
+        },
+        "kinshasa": {
+          "observed_gap": -0.26859785167899947,
+          "set_K95": [
+            -0.04568809170006116,
+            0.1512938906904463
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": null
+        },
+        "lagos": {
+          "observed_gap": -0.2982007457117522,
+          "set_K95": [
+            -0.05272486753743377,
+            0.16423548777780994
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": null
+        },
+        "luanda": {
+          "observed_gap": -0.267063648924435,
+          "set_K95": [
+            -0.030415510021114422,
+            0.15400289360403818
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": null
+        },
+        "nairobi": {
+          "observed_gap": -0.26129574680329337,
+          "set_K95": [
+            -0.04316199022626632,
+            0.16237304714671996
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": null
+        }
+      },
+      "outside_at_K95_all": true,
+      "zero_in_set_K95_all": true,
+      "K_gap_enters_set_min": null,
+      "n_cities_gap_never_enters": 11
+    },
+    "south_asia": {
+      "cities": {
+        "ahmedabad": {
+          "observed_gap": -0.25989955529311326,
+          "set_K95": [
+            -0.12476239012963197,
+            0.20131526881389405
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": null
+        },
+        "bengaluru": {
+          "observed_gap": -0.26451928469273184,
+          "set_K95": [
+            -0.09181109167479451,
+            0.17897037767042823
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": null
+        },
+        "chennai": {
+          "observed_gap": -0.2748789338588392,
+          "set_K95": [
+            -0.10774570110873977,
+            0.19111376976384875
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": null
+        },
+        "delhi": {
+          "observed_gap": -0.2633644036943221,
+          "set_K95": [
+            -0.08672479855006687,
+            0.18735381350106373
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": null
+        },
+        "dhaka": {
+          "observed_gap": -0.25104912203461754,
+          "set_K95": [
+            -0.13629706414429255,
+            0.1965597572471759
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": null
+        },
+        "hyderabad": {
+          "observed_gap": -0.26763576198611727,
+          "set_K95": [
+            -0.0925116056742657,
+            0.18503168244395063
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": null
+        },
+        "karachi": {
+          "observed_gap": -0.2606195662976665,
+          "set_K95": [
+            -0.09518627088446951,
+            0.18780117417214293
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": null
+        },
+        "kolkata": {
+          "observed_gap": -0.2516442617657286,
+          "set_K95": [
+            -0.10138892645552777,
+            0.19195833482273172
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": null
+        },
+        "lahore": {
+          "observed_gap": -0.2646039857211799,
+          "set_K95": [
+            -0.1022697939604914,
+            0.19268047085894546
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": null
+        },
+        "mumbai": {
+          "observed_gap": -0.26136162484932485,
+          "set_K95": [
+            -0.113058312821743,
+            0.20968428636012448
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": null
+        },
+        "pune": {
+          "observed_gap": -0.2674205562415835,
+          "set_K95": [
+            -0.11798242418532012,
+            0.20280254736574732
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": null
+        }
+      },
+      "outside_at_K95_all": true,
+      "zero_in_set_K95_all": true,
+      "K_gap_enters_set_min": null,
+      "n_cities_gap_never_enters": 11
+    },
+    "east_asia": {
+      "cities": {
+        "beijing": {
+          "observed_gap": -0.194922822363095,
+          "set_K95": [
+            -0.07099390816775875,
+            0.13216316765939473
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": null
+        },
+        "busan": {
+          "observed_gap": -0.17063778847371408,
+          "set_K95": [
+            -0.06416705332939976,
+            0.1426522737881083
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": null
+        },
+        "chengdu": {
+          "observed_gap": -0.1912421535313702,
+          "set_K95": [
+            -0.08019670300418069,
+            0.14441142538443663
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": null
+        },
+        "chongqing": {
+          "observed_gap": -0.18525792872656804,
+          "set_K95": [
+            -0.0733333683535049,
+            0.1518092692477483
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": null
+        },
+        "osaka": {
+          "observed_gap": -0.16295270919336446,
+          "set_K95": [
+            -0.031138372384542312,
+            0.12706209098676424
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": null
+        },
+        "pearl_river_delta": {
+          "observed_gap": -0.197028362285535,
+          "set_K95": [
+            -0.06440659863174736,
+            0.16512948916684322
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": null
+        },
+        "seoul": {
+          "observed_gap": -0.18232220693790263,
+          "set_K95": [
+            -0.05417905691806402,
+            0.15396629246323523
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": null
+        },
+        "shanghai": {
+          "observed_gap": -0.205727015349852,
+          "set_K95": [
+            -0.1011738252599706,
+            0.12685817364057606
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": null
+        },
+        "taipei": {
+          "observed_gap": -0.17071746091475665,
+          "set_K95": [
+            -0.06719174573927411,
+            0.14590171576671496
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": null
+        },
+        "tokyo": {
+          "observed_gap": -0.16422322810880635,
+          "set_K95": [
+            -0.021003260937748625,
+            0.12090254947471024
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": null
+        },
+        "wuhan": {
+          "observed_gap": -0.18591996267333566,
+          "set_K95": [
+            -0.06700417340574605,
+            0.1628473939063656
+          ],
+          "outside_at_K95": true,
+          "zero_in_set_K95": true,
+          "K_gap_enters_set": null
+        }
+      },
+      "outside_at_K95_all": true,
+      "zero_in_set_K95_all": true,
+      "K_gap_enters_set_min": null,
+      "n_cities_gap_never_enters": 11
+    }
+  }
+}

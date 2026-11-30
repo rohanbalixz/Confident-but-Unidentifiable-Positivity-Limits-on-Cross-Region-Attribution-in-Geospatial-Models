@@ -117,6 +117,58 @@ for name, make in learners.items():
     hos["learners"][name] = {"block_cv_r2": float(r2_score(yh, cv)), "gaps": hg,
                              "wrong_sign_regions": int(sum(g["predicted_gap_in_support"] > 0 > g["actual_gap_vs_heldout"] for g in hg.values()))}
 out["heldout_only_surface"] = hos
+# ---- 7. is the source surface the same on model-training and held-out tiles, not only in the mean?
+#      (a) cross-fitted test: does a held-out indicator predict FoM beyond Z? Folds are whole spatial
+#          blocks; intervals resample the 15 held-out blocks.
+#      (b) calibration: held-out FoM regressed on the surface fitted to the training tiles alone
+#          (slope 1 and intercept 0 if the two surfaces agree).
+#      Own generator, so every value above is unchanged.
+rng_s = np.random.default_rng(7)
+blk = c["block"]
+XH = np.hstack([Z, ho.astype(float)[:, None]])
+resA, lossd = np.zeros((10, len(y))), np.zeros((10, len(y)))
+for rep in range(10):
+    ub = np.unique(blk)
+    fold_of = dict(zip(np.random.default_rng(rep).permutation(ub), np.arange(len(ub)) % 5))
+    f = np.array([fold_of[b] for b in blk])
+    pa, pb = np.empty_like(y), np.empty_like(y)
+    for q in range(5):
+        tr, te = f != q, f == q
+        pa[te] = fit_mu(Z[tr], y[tr]).predict(Z[te])
+        pb[te] = fit_mu(XH[tr], y[tr]).predict(XH[te])
+    resA[rep], lossd[rep] = y - pa, (y - pa) ** 2 - (y - pb) ** 2
+rA, ldm, hb = resA.mean(0), lossd.mean(0), blk[ho]
+m_tr = fit_mu(Z[~ho], y[~ho])
+ph, yh_ = m_tr.predict(Z[ho]), y[ho]
+
+
+def calib(idx):
+    s, i = np.polyfit(ph[idx], yh_[idx], 1)
+    return float(s), float(i)
+
+
+slope, icpt = calib(np.arange(ho.sum()))
+bsl, bic, bres, bld = [], [], [], []
+for _ in range(2000):
+    ib = cluster_boot_idx(hb, rng_s)
+    s, i = calib(ib)
+    bsl.append(s); bic.append(i)
+    bres.append(rA[ho][ib].mean()); bld.append(ldm[ho][ib].mean())
+terc = np.quantile(ph, [1 / 3, 2 / 3])
+grp = np.digitize(ph, terc)
+out["surface_stability_training_vs_heldout"] = {
+    "n_training": int((~ho).sum()), "n_heldout": int(ho.sum()), "n_heldout_blocks": int(len(np.unique(hb))),
+    "crossfit_heldout_mean_residual": float(rA[ho].mean()), "crossfit_heldout_mean_residual_ci95": ci(bres),
+    "crossfit_training_mean_residual": float(rA[~ho].mean()),
+    "delta_mse_heldout_indicator": float(ldm[ho].mean()), "delta_mse_heldout_indicator_ci95": ci(bld),
+    "calibration_slope": slope, "calibration_slope_ci95": ci(bsl),
+    "calibration_intercept": icpt, "calibration_intercept_ci95": ci(bic),
+    "heldout_residual_by_prediction_tercile": [float((yh_ - ph)[grp == k].mean()) for k in range(3)],
+    # benchmark: the same calibration on the training tiles' own spatially cross-fitted predictions,
+    # i.e. what out-of-sample prediction from the same population gives
+    "crossfit_training_calibration_slope": float(np.polyfit((y - rA)[~ho], y[~ho], 1)[0]),
+    "crossfit_training_calibration_intercept": float(np.polyfit((y - rA)[~ho], y[~ho], 1)[1])}
+
 dump(out, "point7_split.json")
 
 print(f"reference: {out['n_model_training']} model-training + {out['n_heldout']} held-out tiles")
@@ -128,4 +180,5 @@ for m in ["cnn", "unet", "convlstm"]:
           f"upstream-821 {up['per_tile_mean_fom'][m + '_seed42']:.3f}")
 print("CNN gaps (all500 | held-out85 | held-out821):",
       {r: [round(gaps['cnn'][r][k], 3) for k in ('gap_vs_all500', 'gap_vs_heldout85', 'gap_vs_heldout821')] for r in TGT})
+print("surface stability:", {k: (round(v, 4) if isinstance(v, float) else v) for k, v in out["surface_stability_training_vs_heldout"].items()})
 print("mu_hat check:", {k: round(v, 4) for k, v in out["mu_hat_check"].items() if isinstance(v, float)})

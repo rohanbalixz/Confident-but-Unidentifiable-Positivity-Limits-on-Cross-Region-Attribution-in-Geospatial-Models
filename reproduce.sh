@@ -50,6 +50,7 @@ echo "==> 12. Revision analyses (receipts in results/metrics/revision/, figures 
   python3 calibration_spatial.py    # spatial-fold recalibration of L_local, K, tau
   python3 identified_set.py         # identified set, breakdown values, bootstrap
   python3 tau_sweep.py              # identified set and breakdown values across tau = p50..p99
+  python3 uncertainty.py            # identified set with support and local slope re-estimated per draw; one city left out
   python3 surface_calibration.py    # cross-fitted residuals of the source surface by distance
   python3 wrongsign_tau.py          # wrong-sign analysis and frame-matched control on S_tau
   python3 settlement_excluded.py    # full chain without the GHSL-derived settlement covariates

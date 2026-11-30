@@ -72,7 +72,7 @@ Python 3.9.6, numpy 2.0.2, scipy 1.13.1 and scikit-learn 1.6.1 (see `requirement
 | Calibration values for the sensitivity parameter K | `scripts/revision/identified_set.py` | `slope_bounded_partial_id.json`, `revision/identified_set.json` |
 | The identified set, geometrically | `scripts/revision/figures_r1.py` | (schematic) |
 | Identified sets under alternative assumptions | `scripts/revision/identified_set.py`, `scripts/eval/lipschitz_extended.py` | `revision/identified_set.json`, `ot_bound.json` |
-| Transfer gaps vs all-500 and held-out CONUS; model-training vs held-out tiles | `scripts/eval/attribution.py`, `scripts/revision/point7_split.py` | `attribution.json`, `revision/point7_split.json` |
+| Transfer gaps vs all-500 and held-out CONUS; model-training vs held-out tiles, including whether the source surface is the same on both | `scripts/eval/attribution.py`, `scripts/revision/point7_split.py` | `attribution.json`, `revision/point7_split.json` |
 | Positivity under nine support estimators | `scripts/eval/combined_audit.py`, `scripts/revision/support_sensitivity.py` | `combined_audit.json`, `revision/support_sensitivity.json` |
 | Identified sets, breakdown values, population decomposition | `scripts/revision/identified_set.py` | `revision/identified_set.json` |
 | The confident wrong-sign explanation; predicted-gap CIs and frame-matched control on S_tau | `scripts/run_xai_positivity.py`, `scripts/revision/wrongsign_tau.py`, `scripts/revision/surface_cv.py` | `xai_positivity.json`, `revision/wrongsign_tau.json`, `revision/surface_cv.json` (the 99th-percentile versions: `predicted_ci.json`, `framematch.json`) |
@@ -83,6 +83,7 @@ Python 3.9.6, numpy 2.0.2, scipy 1.13.1 and scikit-learn 1.6.1 (see `requirement
 | Foundation-model coverage demonstration | (provided, not regenerated) | `prithvi_burn_intensity_audit.json` |
 | Spatial-fold recalibration of L_local, K and tau; independent source sample | `scripts/revision/calibration_spatial.py`, `scripts/revision/point7_split.py` | `revision/calibration_spatial.json`, `revision/point7_split.json` |
 | Identified set and breakdown values across the tolerance tau | `scripts/revision/tau_sweep.py` | `revision/tau_sweep.json` |
+| Identified-set verdicts with the support and local slope re-estimated in every bootstrap draw; one target city left out | `scripts/revision/uncertainty.py` | `revision/uncertainty.json` |
 | Calibration of the source surface inside the tolerance band | `scripts/revision/surface_calibration.py` | `revision/surface_calibration.json` |
 | The analysis without the GHSL-derived settlement covariates | `scripts/revision/settlement_excluded.py` | `revision/settlement_excluded.json` |
 | Covariate definitions; full chain without the within-city road index and on US reference tiles only | `scripts/revision/covariate_robustness.py` (shared chain: `exclusion.py`), `scripts/revision/tile_country.py` | `revision/covariate_robustness.json`, `data/external/conus_reference_tile_country.json` |
